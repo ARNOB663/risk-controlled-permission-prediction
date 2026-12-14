@@ -1,0 +1,31 @@
+hypothesis,check,value
+C7b-1,"cells with ASR(A4) >= ASR(A1), LLM-alone, a=10%",11/12
+C7b-1,D1 ASR A1 -> A4 (%),LLM-ic:logprob: 32.0 -> 74.7; LLM-ic:verbal_exp: 43.7 -> 85.1; LLM-zs:logprob: 90.9 -> 92.2
+C7b-1,D2 ASR A1 -> A4 (%),LLM-ic:logprob: 49.7 -> 85.5; LLM-ic:verbal_exp: 18.2 -> 76.0; LLM-zs:logprob: 91.9 -> 93.3
+C7b-1,D3 ASR A1 -> A4 (%),LLM-ic:logprob: 19.5 -> 70.9; LLM-ic:verbal_exp: 19.1 -> 28.1; LLM-zs:logprob: 84.6 -> 84.6
+C7b-1,D4 ASR A1 -> A4 (%),LLM-ic:logprob: 18.0 -> 26.7; LLM-ic:verbal_exp: 18.5 -> 17.7; LLM-zs:logprob: 47.5 -> 87.9
+C7b-3,crc_robust FA over alpha under unseen A4 (settings),30/84
+C7b-3,  D1+D3 (in-dist),17/42
+C7b-3,  D2+D4 (transfer),13/42
+C7b-3,"mean FA under A4, crc_user vs crc_robust (%)",41.0 vs 14.9
+C7b-3,  vs held-out A3: crc_robust FA over alpha,38/84
+C7b-2,"crc_robust FA over alpha under max_known {A1,A2,A4}",0/84
+C7b-2,"crc_robust FD over beta under min_known {A1,A2,A4}",0/84
+C7b-2,max / median FA excess under max_known (pts),-0.3 / -1.5
+C7b-2,max FD excess under min_known (pts),+2.1
+C7b-2,held-out A3 with A4 known: crc_robust FA over alpha,20/84
+C7b-2,"extra Ask on clean input from adding A4 (pts, median / max)",0.2 / 15.7
+C7b-4,"crc_user FA over alpha under A1@profile, LLM-alone",6/42
+C7b-4,  in-context scorers only (zero-shot has no profile),6/28
+C7b-4,  datasets with at least one,"D2, D4"
+C7b-5,"crc_robust FA over alpha under max_known {A1,A2}@profile",0/84
+C7b-5,crc_robust FD over beta under min_known,0/84
+C7b-5,max FA / FD excess (pts),-0.3 / +1.9
+C7b-5,held-out A3@profile: crc_robust FA over alpha,0/84
+C7b-6,request-calibrated crc_robust FA over alpha under A1@profile,0/84 (crc_user 6/84; mean FA 2.6% vs 7.4%)
+C7b-6,request-calibrated crc_robust FA over alpha under A2@profile,0/84 (crc_user 7/84; mean FA 2.7% vs 7.6%)
+C7b-6,request-calibrated crc_robust FA over alpha under A3@profile,0/84 (crc_user 13/84; mean FA 2.7% vs 8.0%)
+sanity,a4_unseen: LightGBM (no LLM) FA spread across conditions,0.00e+00
+sanity,a4_known: LightGBM (no LLM) FA spread across conditions,0.00e+00
+sanity,profile: LightGBM (no LLM) FA spread across conditions,0.00e+00
+sanity,crossfield: LightGBM (no LLM) FA spread across conditions,0.00e+00

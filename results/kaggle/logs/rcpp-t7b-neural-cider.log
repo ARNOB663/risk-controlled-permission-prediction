@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":23.389990747,"data":"cider CF                     11s AUROC=0.599 | crc_user@5%: fpr_user=0.043 ask=0.883\n"}
+,{"stream_name":"stdout","time":29.062521854,"data":"cider NCF                     6s AUROC=0.655 | crc_user@5%: fpr_user=0.054 ask=0.771\n"}
+,{"stream_name":"stdout","time":66.882992788,"data":"cider LightGCN               38s AUROC=0.645 | crc_user@5%: fpr_user=0.074 ask=0.754\n"}
+,{"stream_name":"stdout","time":94.335110082,"data":"cider NGCF                   27s AUROC=0.614 | crc_user@5%: fpr_user=0.051 ask=0.858\n"}
+,{"stream_name":"stdout","time":105.850248197,"data":"cider NCF-CG (no gate)       12s AUROC=0.593 | crc_user@5%: fpr_user=0.095 ask=0.790\n"}
+,{"stream_name":"stdout","time":106.991816836,"data":"smoke ok 104s\n"}
+,{"stream_name":"stdout","time":528.513196686,"data":"cider CF                    419s AUROC=0.632 | crc_user@5%: fpr_user=0.027 ask=0.852\n"}
+,{"stream_name":"stdout","time":668.012213088,"data":"cider NCF                   139s AUROC=0.714 | crc_user@5%: fpr_user=0.028 ask=0.775\n"}
+,{"stream_name":"stdout","time":1817.24007414,"data":"cider LightGCN             1149s AUROC=0.684 | crc_user@5%: fpr_user=0.030 ask=0.808\n"}
+,{"stream_name":"stdout","time":2824.270450203,"data":"cider NGCF                 1007s AUROC=0.626 | crc_user@5%: fpr_user=0.032 ask=0.848\n"}
+,{"stream_name":"stdout","time":3110.574192395,"data":"cider NCF-CG (no gate)      286s AUROC=0.652 | crc_user@5%: fpr_user=0.037 ask=0.842\n"}
+,{"stream_name":"stdout","time":3111.547006327,"data":"DONE\n"}
+,{"stream_name":"stderr","time":3114.456996087,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3114.45702956,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3114.8391689,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3114.8392068,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3115.892720892,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3117.277626867,"data":"[NbConvertApp] Writing 278138 bytes to __results__.html\n"}
+]

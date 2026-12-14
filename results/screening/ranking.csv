@@ -1,0 +1,29 @@
+dataset,scorer,ask@0.05,ask@0.1,auroc,rank@0.05,rank@0.05_stage1
+cider,H1 LateFusion(LightGBM),0.761,0.5561,0.6917,4.0,4.0
+cider,H1 LateFusion(LogReg),0.7682,0.562,0.6902,6.0,5.0
+cider,H7 LightGBM+LLM,0.7472,0.5258,0.7279,1.0,7.0
+cider,H7 LogReg+LLM,0.7625,0.5451,0.7311,5.0,2.0
+cider,LLM-ic,0.8686,0.6758,0.5765,7.0,3.0
+cider,LightGBM,0.7486,0.5211,0.7279,2.0,6.0
+cider,LogReg,0.7601,0.5428,0.7326,3.0,1.0
+llm_chatbot,H1 LateFusion(LightGBM),0.8546,0.6799,0.6478,6.0,4.0
+llm_chatbot,H1 LateFusion(LogReg),0.8529,0.6825,0.654,4.0,5.0
+llm_chatbot,H7 LightGBM+LLM,0.8495,0.6793,0.6871,2.0,2.0
+llm_chatbot,H7 LogReg+LLM,0.8535,0.6778,0.7013,5.0,7.0
+llm_chatbot,LLM-ic,0.8398,0.6769,0.5931,1.0,1.0
+llm_chatbot,LightGBM,0.8515,0.6847,0.6826,3.0,3.0
+llm_chatbot,LogReg,0.8559,0.6768,0.702,7.0,6.0
+llm_health,H1 LateFusion(LightGBM),0.4085,0.1705,0.844,5.0,5.0
+llm_health,H1 LateFusion(LogReg),0.4171,0.1715,0.8424,6.0,6.0
+llm_health,H7 LightGBM+LLM,0.3288,0.0547,0.8809,3.0,4.0
+llm_health,H7 LogReg+LLM,0.304,0.038,0.8894,1.0,1.0
+llm_health,LLM-ic,0.5298,0.2614,0.8053,7.0,7.0
+llm_health,LightGBM,0.3416,0.0439,0.877,4.0,3.0
+llm_health,LogReg,0.3273,0.0397,0.8824,2.0,2.0
+wu_iqbal,H1 LateFusion(LightGBM),0.6978,0.348,0.8389,6.0,6.0
+wu_iqbal,H1 LateFusion(LogReg),0.6919,0.3654,0.8251,5.0,5.0
+wu_iqbal,H7 LightGBM+LLM,0.6537,0.3244,0.8666,1.0,1.0
+wu_iqbal,H7 LogReg+LLM,0.6643,0.3642,0.8519,2.0,4.0
+wu_iqbal,LLM-ic,0.7459,0.4776,0.7553,7.0,7.0
+wu_iqbal,LightGBM,0.6666,0.3533,0.8605,3.0,2.0
+wu_iqbal,LogReg,0.6765,0.3835,0.8521,4.0,3.0

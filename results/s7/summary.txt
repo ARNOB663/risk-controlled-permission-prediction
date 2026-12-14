@@ -1,0 +1,43 @@
+S7 dry run of docs/analysis_plan.md on the pilot scorers
+
+H1/H2/H3 (Holm-rejected settings per rule):
+                    settings  fpr_rejected  fdr_rejected
+rule                                                    
+chow_isotonic             56             0             0
+conf_cutoff               56            11            13
+conformal_sets            56            26            13
+crc_decision              56             0            12
+crc_user                  56             0             0
+crc_user_group            56             0             0
+crc_user_matchband        56             0            10
+crc_user_tail             56             0             0
+fixed_band                56            22            11
+ltt_user                  56             0             0
+mondrian_sets             56             0            12
+sgr                       56             3             0
+
+H4: sign agreement 53/56, one-sided binomial p = 4.07e-13
+
+CI width ratios for crc_user false allow (median [min, max]):
+  bootstrap / per-split SE : 1.54 [0.43, 2.10]
+  bootstrap / seed-level SE: 1.45 [0.23, 4.93]
+
+Family A (baseline leaks more than ours; Holm over all):
+                tests  significant  mean_diff_pts
+baseline                                         
+chow_isotonic      56            7          -3.90
+conf_cutoff        56           20          -1.40
+conformal_sets     56           40           5.89
+crc_decision       56           38           1.98
+fixed_band         56           34           2.93
+mondrian_sets      56           38           1.89
+sgr                56           10          -2.72
+
+Family B (valid alternative asks more than ours; Holm):
+               tests  significant  mean_diff_pts
+alternative                                     
+chow_isotonic     56           54          24.12
+ltt_user          56           51           9.19
+sgr               53           53          32.65
+
+Family C (tail share of crc_user_tail > 10%): 0/56 rejected; max tail 0.124

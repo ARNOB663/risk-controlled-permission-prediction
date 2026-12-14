@@ -1,0 +1,221 @@
+doc,item,printed,recomputed,ok
+27,§1 scorers,27.0,27.0,True
+27,§1 settings per rule,356.0,356.0,True
+27,§1 neural family scorers,7.0,7.0,True
+27,§1 LLM family scorers,12.0,12.0,True
+27,§1 hybrid family scorers,4.0,4.0,True
+27,§1 feature family scorers,4.0,4.0,True
+27,§2 crc_user settings,356.0,356.0,True
+27,§2 crc_user FA rejected,0.0,0.0,True
+27,§2 crc_user FD rejected,0.0,0.0,True
+27,§2 crc_user mean ask (analysis csv),63.1,63.116,True
+27,§2 crc_user_tail settings,356.0,356.0,True
+27,§2 crc_user_tail FA rejected,0.0,0.0,True
+27,§2 crc_user_tail FD rejected,0.0,0.0,True
+27,§2 crc_user_tail mean ask (analysis csv),67.4,67.4218,True
+27,§2 crc_user_group settings,356.0,356.0,True
+27,§2 crc_user_group FA rejected,0.0,0.0,True
+27,§2 crc_user_group FD rejected,0.0,0.0,True
+27,§2 crc_user_group mean ask (analysis csv),66.1,66.0906,True
+27,§2 ltt_user settings,356.0,356.0,True
+27,§2 ltt_user FA rejected,0.0,0.0,True
+27,§2 ltt_user FD rejected,0.0,0.0,True
+27,§2 ltt_user mean ask (analysis csv),70.3,70.33,True
+27,§2 crc_decision settings,356.0,356.0,True
+27,§2 crc_decision FA rejected,0.0,0.0,True
+27,§2 crc_decision FD rejected,46.0,46.0,True
+27,§2 crc_decision mean ask (analysis csv),57.7,57.6999,True
+27,§2 mondrian_sets settings,356.0,356.0,True
+27,§2 mondrian_sets FA rejected,0.0,0.0,True
+27,§2 mondrian_sets FD rejected,46.0,46.0,True
+27,§2 mondrian_sets mean ask (analysis csv),57.9,57.8645,True
+27,§2 conformal_sets settings,356.0,356.0,True
+27,§2 conformal_sets FA rejected,87.0,87.0,True
+27,§2 conformal_sets FD rejected,54.0,54.0,True
+27,§2 conformal_sets mean ask (analysis csv),66.2,66.166,True
+27,§2 conf_cutoff settings,356.0,356.0,True
+27,§2 conf_cutoff FA rejected,84.0,84.0,True
+27,§2 conf_cutoff FD rejected,136.0,136.0,True
+27,§2 conf_cutoff mean ask (analysis csv),54.3,54.284,True
+27,§2 fixed_band settings,356.0,356.0,True
+27,§2 fixed_band FA rejected,146.0,146.0,True
+27,§2 fixed_band FD rejected,158.0,158.0,True
+27,§2 fixed_band mean ask (analysis csv),38.0,37.9969,True
+27,§2 sgr settings,356.0,356.0,True
+27,§2 sgr FA rejected,6.0,6.0,True
+27,§2 sgr FD rejected,0.0,0.0,True
+27,§2 sgr mean ask (analysis csv),92.6,92.5577,True
+27,§2 chow_isotonic settings,356.0,356.0,True
+27,§2 chow_isotonic FA rejected,0.0,0.0,True
+27,§2 chow_isotonic FD rejected,0.0,0.0,True
+27,§2 chow_isotonic mean ask (analysis csv),84.2,84.151,True
+27,§2 crc_user_matchband settings,356.0,356.0,True
+27,§2 crc_user_matchband FA rejected,0.0,0.0,True
+27,§2 crc_user_matchband mean ask (analysis csv),51.7,51.7266,True
+27,§2 crc_decision FD rejections all on D4,46.0,46.0,True
+27,§2 mondrian_sets FD rejections all on D4,46.0,46.0,True
+27,§2 matchband FD vs own beta: settings > 2 SE,0.0,0.0,True
+27,§2 matchband FD vs own beta: mean excess (pts),-2.1,-2.135,True
+27,§2 matchband FD vs 2 alpha: rejections,143.0,143.0,True
+27,H4 agreement,271.0,271.0,True
+27,H4 agreement share (%),76.0,76.1236,True
+27,"H4 p (order of magnitude, log10)",-23.30102999566398,-23.3298,True
+27,H5 D1 tau,0.5,0.5021,True
+27,H5 D1 lo,0.43,0.428,True
+27,H5 D1 hi,0.57,0.5706,True
+27,H5 D1 best by acc = NCF-CG,1.0,1.0,True
+27,H5 D1 best by ask = H7 LightGBM+LLM,1.0,1.0,True
+27,H5 D1 best-acc != best-ask,1.0,1.0,True
+27,H5 D2 tau,-0.05,-0.0533,True
+27,H5 D2 lo,-0.11,-0.1133,True
+27,H5 D2 hi,0.01,0.0067,True
+27,H5 D2 best by acc = NCF,1.0,1.0,True
+27,H5 D2 best by ask = H7 LightGBM+LLM,1.0,1.0,True
+27,H5 D2 best-acc != best-ask,1.0,1.0,True
+27,H5 D3 tau,0.13,0.1342,True
+27,H5 D3 lo,0.01,0.0134,True
+27,H5 D3 hi,0.2,0.1946,True
+27,H5 D3 best by acc = LLM-ic:sample_yn@5,1.0,1.0,True
+27,H5 D3 best by ask = H7 LogReg+LLM,1.0,1.0,True
+27,H5 D3 best-acc != best-ask,1.0,1.0,True
+27,H5 D4 tau,-0.04,-0.0436,True
+27,H5 D4 lo,-0.2,-0.2044,True
+27,H5 D4 hi,0.08,0.0838,True
+27,H5 D4 best by acc = LLM-zs:logprob,1.0,1.0,True
+27,H5 D4 best by ask = LLM-zs:verbal_exp,1.0,1.0,True
+27,H5 D4 best-acc != best-ask,1.0,1.0,True
+27,H5 D1 fewest-Asks scorer recomputed,1.0,1.0,True
+27,H5 D2 fewest-Asks scorer recomputed,1.0,1.0,True
+27,H5 D3 fewest-Asks scorer recomputed,1.0,1.0,True
+27,H5 D4 fewest-Asks scorer recomputed,1.0,1.0,True
+27,Family A crc_decision significant,224.0,224.0,True
+27,Family A crc_decision mean diff (pts),1.8,1.7562,True
+27,Family A mondrian_sets significant,224.0,224.0,True
+27,Family A mondrian_sets mean diff (pts),1.7,1.713,True
+27,Family A fixed_band significant,202.0,202.0,True
+27,Family A fixed_band mean diff (pts),5.0,4.9829,True
+27,Family A conformal_sets significant,162.0,162.0,True
+27,Family A conformal_sets mean diff (pts),1.8,1.8055,True
+27,Family A conf_cutoff significant,137.0,137.0,True
+27,Family A conf_cutoff mean diff (pts),0.5,0.5464,True
+27,Family A chow_isotonic significant,29.0,29.0,True
+27,Family A chow_isotonic mean diff (pts),-3.7,-3.6785,True
+27,Family A sgr significant,23.0,23.0,True
+27,Family A sgr mean diff (pts),-4.4,-4.4099,True
+27,Family B ltt_user significant,300.0,300.0,True
+27,Family B ltt_user tests,356.0,356.0,True
+27,Family B ltt_user mean diff (pts),7.2,7.214,True
+27,Family B chow_isotonic significant,329.0,329.0,True
+27,Family B chow_isotonic tests,356.0,356.0,True
+27,Family B chow_isotonic mean diff (pts),21.0,21.035,True
+27,Family B sgr significant,333.0,333.0,True
+27,Family B sgr tests,350.0,350.0,True
+27,Family B sgr mean diff (pts),29.7,29.729,True
+27,Family C tail rejected,0.0,0.0,True
+27,Family C tail max (%),12.4,12.426,True
+27,Family C persona tests,712.0,712.0,True
+27,Family C persona FA rejected,0.0,0.0,True
+27,Family C persona FD rejected,0.0,0.0,True
+27,§4 best Feature D1 a=0.05,66.7,66.6639,True
+27,§4 best Neural D1 a=0.05,64.0,63.9989,True
+27,§4 best LLM D1 a=0.05,74.6,74.5928,True
+27,§4 best Hybrid D1 a=0.05,65.4,65.3703,True
+27,§4 best Feature D1 a=0.1,34.3,34.251,True
+27,§4 best Neural D1 a=0.1,34.5,34.4728,True
+27,§4 best LLM D1 a=0.1,47.8,47.7635,True
+27,§4 best Hybrid D1 a=0.1,32.4,32.4443,True
+27,§4 best Feature D2 a=0.05,74.9,74.8586,True
+27,§4 best Neural D2 a=0.05,77.5,77.4528,True
+27,§4 best LLM D2 a=0.05,86.1,86.1369,True
+27,§4 best Hybrid D2 a=0.05,74.7,74.7172,True
+27,§4 best Feature D2 a=0.1,52.1,52.1122,True
+27,§4 best Neural D2 a=0.1,55.5,55.4739,True
+27,§4 best LLM D2 a=0.1,67.6,67.5813,True
+27,§4 best Hybrid D2 a=0.1,52.6,52.5762,True
+27,§4 best Feature D3 a=0.05,32.7,32.7293,True
+27,§4 best Neural D3 a=0.05,37.8,37.8074,True
+27,§4 best LLM D3 a=0.05,52.2,52.1893,True
+27,§4 best Hybrid D3 a=0.05,30.4,30.4035,True
+27,§4 best Feature D3 a=0.1,1.8,1.7961,True
+27,§4 best Neural D3 a=0.1,5.6,5.5726,True
+27,§4 best LLM D3 a=0.1,13.1,13.1016,True
+27,§4 best Hybrid D3 a=0.1,3.8,3.8007,True
+27,§4 best Feature D4 a=0.05,85.1,85.1495,True
+27,§4 best Neural D4 a=0.05,84.5,84.452,True
+27,§4 best LLM D4 a=0.05,83.6,83.6287,True
+27,§4 best Hybrid D4 a=0.05,85.0,84.9536,True
+27,§4 best Feature D4 a=0.1,67.7,67.6838,True
+27,§4 best Neural D4 a=0.1,69.3,69.3384,True
+27,§4 best LLM D4 a=0.1,67.7,67.687,True
+27,§4 best Hybrid D4 a=0.1,67.8,67.7787,True
+27,§4 best Feature D1 a=0.05 is LGBMScorer,1.0,1.0,True
+27,§4 best Neural D1 a=0.05 is NCF,1.0,1.0,True
+27,§4 best Feature D1 a=0.1 is UserItemLogit,1.0,1.0,True
+27,§4 best Neural D1 a=0.1 is ABAC-ML,1.0,1.0,True
+27,§4 best Feature D3 a=0.1 is UserItemLogit,1.0,1.0,True
+27,§4 best LLM D4 a=0.05 is LLM-zs:verbal_exp,1.0,1.0,True
+27,§4 best Hybrid D1 a=0.05 is H7,1.0,1.0,True
+27,§4 best Hybrid D1 a=0.1 is H7,1.0,1.0,True
+27,§4 best Hybrid D2 a=0.05 is H7,1.0,1.0,True
+27,§4 best Hybrid D3 a=0.05 is H7,1.0,1.0,True
+27,§4 non-LLM family spread D1 within about 3 pts (<= 3.5),1.0,1.0,True
+27,§4 non-LLM family spread D2 within about 3 pts (<= 3.5),1.0,1.0,True
+27,§4 non-LLM family spread D4 within about 3 pts (<= 3.5),1.0,1.0,True
+27,§4 D3 neural trails best other family (pts) [min],4.0,3.7765,True
+27,§4 D3 neural trails best other family (pts) [max],7.0,7.4039,True
+27,§4 LLM gap to best other family D1-D3 at 5% (pts) [min],11.0,10.5939,True
+27,§4 LLM gap to best other family D1-D3 at 5% (pts) [max],22.0,21.7858,True
+27,§4 D4 every family at 5% (%) [min],84.0,83.6287,True
+27,§4 D4 every family at 5% (%) [max],85.0,85.1495,True
+27,§4 D4 AUROC max <= 0.70,0.7,0.7,True
+27,§4 band D1 share FA>10% (%),70.0,70.3704,True
+27,§4 band D1 share FD>20% (%),30.0,29.6296,True
+27,§4 band D1 FA range [min],0.0,0.0,True
+27,§4 band D1 FA range [max],44.0,43.7912,True
+27,§4 band D1 FD range [min],0.0,0.0,True
+27,§4 band D1 FD range [max],100.0,100.0,True
+27,§4 band D1 Ask range [min],0.0,0.0,True
+27,§4 band D1 Ask range [max],83.0,83.097,True
+27,§4 band D2 share FA>10% (%),40.0,40.0,True
+27,§4 band D2 share FD>20% (%),60.0,60.0,True
+27,§4 band D2 FA range [min],0.0,0.0526,True
+27,§4 band D2 FA range [max],30.0,29.6382,True
+27,§4 band D2 FD range [min],0.0,0.042,True
+27,§4 band D2 FD range [max],97.0,97.0819,True
+27,§4 band D2 Ask range [min],2.0,1.6103,True
+27,§4 band D2 Ask range [max],100.0,99.8578,True
+27,§4 band D3 share FA>10% (%),84.0,84.0,True
+27,§4 band D3 share FD>20% (%),24.0,24.0,True
+27,§4 band D3 FA range [min],7.0,6.8366,True
+27,§4 band D3 FA range [max],40.0,39.8361,True
+27,§4 band D3 FD range [min],0.0,0.0,True
+27,§4 band D3 FD range [max],32.0,31.886,True
+27,§4 band D3 Ask range [min],6.0,5.9131,True
+27,§4 band D3 Ask range [max],59.0,59.2963,True
+27,§4 band D4 share FA>10% (%),12.0,12.0,True
+27,§4 band D4 share FD>20% (%),68.0,68.0,True
+27,§4 band D4 FA range [min],0.0,0.0,True
+27,§4 band D4 FA range [max],24.0,23.5025,True
+27,§4 band D4 FD range [min],2.0,1.7545,True
+27,§4 band D4 FD range [max],100.0,100.0,True
+27,§4 band D4 Ask range [min],0.0,0.0,True
+27,§4 band D4 Ask range [max],97.0,96.5085,True
+27,§5 E1 D1 a=0.05,9.6,9.5528,True
+27,§5 E1 D1 a=0.1,6.1,6.0504,True
+27,§5 E1 D1 a=0.15,5.3,5.2511,True
+27,§5 E1 D2 a=0.05,5.1,5.0668,True
+27,§5 E1 D2 a=0.1,4.0,4.0096,True
+27,§5 E1 D2 a=0.15,4.0,3.9984,True
+27,§5 E1 D3 a=0.01,4.6,4.6024,True
+27,§5 E1 D3 a=0.05,2.7,2.6538,True
+27,§5 E1 D3 a=0.1,1.0,0.971,True
+27,§5 E1 D3 a=0.15,0.9,0.9004,True
+27,§5 E1 D4 a=0.01,1.6,1.5986,True
+27,§5 E1 D4 a=0.05,1.4,1.4141,True
+27,§5 E1 D4 a=0.1,1.0,1.0458,True
+27,§5 E1 D4 a=0.15,0.9,0.8598,True
+27,§5 E1 range (pts) [min],1.0,0.8598,True
+27,§5 E1 range (pts) [max],10.0,9.5528,True
+27,§5 calibration users per split D1,43.0,43.0,True
+27,§5 calibration users per split D2,40.0,40.2,True
+27,§5 calibration users per split D3,203.0,203.0,True

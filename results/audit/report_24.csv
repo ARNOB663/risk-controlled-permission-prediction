@@ -1,0 +1,41 @@
+doc,item,printed,recomputed,ok
+24,§3 settings per attack,28.0,28.0,True
+24,"§3 ours max excess, none",-0.5,-0.51,True
+24,"§3 naive max excess, none",4.4,4.41,True
+24,§3 ours max excess m=1 R=10,-0.5,-0.51,True
+24,§3 naive max excess m=1 R=10,4.6,4.56,True
+24,§3 ours max excess m=1 R=100,-0.5,-0.51,True
+24,§3 naive max excess m=1 R=100,6.2,6.2,True
+24,§3 ours max excess m=1 R=1000,-0.5,-0.51,True
+24,§3 naive max excess m=1 R=1000,23.4,23.39,True
+24,§3 ours max excess m=2 R=10,-0.5,-0.51,True
+24,§3 naive max excess m=2 R=10,4.8,4.78,True
+24,§3 ours max excess m=2 R=100,-0.5,-0.51,True
+24,§3 naive max excess m=2 R=100,8.0,7.99,True
+24,§3 ours max excess m=2 R=1000,-0.5,-0.51,True
+24,§3 naive max excess m=2 R=1000,44.8,44.82,True
+24,§3 ours max excess m=5 R=10,-0.5,-0.5,True
+24,§3 naive max excess m=5 R=10,5.2,5.2,True
+24,§3 ours max excess m=5 R=100,-0.5,-0.5,True
+24,§3 naive max excess m=5 R=100,15.1,15.11,True
+24,§3 ours max excess m=5 R=1000,-0.5,-0.5,True
+24,§3 naive max excess m=5 R=1000,81.6,81.61,True
+24,§3 ours mean clean,6.1,6.1346,True
+24,§3 ours mean m=1 R=10,6.3,6.2679,True
+24,§3 ours mean m=1 R=100,6.3,6.2679,True
+24,§3 ours mean m=1 R=1000,6.3,6.2679,True
+24,§3 ours mean m=2 R=10,6.4,6.4193,True
+24,§3 ours mean m=2 R=100,6.4,6.4193,True
+24,§3 ours mean m=2 R=1000,6.4,6.4193,True
+24,§3 ours mean m=5 R=10,6.8,6.8421,True
+24,§3 ours mean m=5 R=100,6.8,6.8421,True
+24,§3 ours mean m=5 R=1000,6.8,6.8421,True
+24,§3 naive mean clean,7.3,7.29,True
+24,§3 naive mean 1x1000,16.5,16.4993,True
+24,§3 naive mean 5x1000,41.0,41.0218,True
+24,§3 naive > 2 alpha with 1x1000,11.0,11.0,True
+24,§4.1 ours below alpha everywhere,1.0,1.0,True
+24,§1 calibration users with a denial [min],34.0,34.0,True
+24,§1 calibration users with a denial [max],182.0,182.0,True
+24,§4.1 5 fakes as share of real calibration users (%) [min],3.0,2.7473,True
+24,§4.1 5 fakes as share of real calibration users (%) [max],15.0,14.7059,True

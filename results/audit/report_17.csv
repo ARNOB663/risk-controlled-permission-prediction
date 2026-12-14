@@ -1,0 +1,55 @@
+doc,item,printed,recomputed,ok
+17,§2 best alpha mode D1 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D1 c_leak=5,15.0,15.0,True
+17,§2 best alpha mode D1 c_leak=10,10.0,10.0,True
+17,§2 best alpha mode D1 c_leak=20,5.0,5.0,True
+17,§2 best alpha mode D1 c_leak=50,5.0,5.0,True
+17,§2 best alpha mode D2 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D2 c_leak=5,15.0,15.0,True
+17,§2 best alpha mode D2 c_leak=10,5.0,5.0,True
+17,§2 best alpha mode D2 c_leak=20,5.0,5.0,True
+17,§2 best alpha mode D2 c_leak=50,5.0,5.0,True
+17,§2 best alpha mode D3 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D3 c_leak=5,10.0,10.0,True
+17,§2 best alpha mode D3 c_leak=10,5.0,5.0,True
+17,§2 best alpha mode D3 c_leak=20,1.0,1.0,True
+17,§2 best alpha mode D3 c_leak=50,1.0,1.0,True
+17,§2 best alpha mode D4 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D4 c_leak=5,15.0,15.0,True
+17,§2 best alpha mode D4 c_leak=10,1.0,1.0,True
+17,§2 best alpha mode D4 c_leak=20,1.0,1.0,True
+17,§2 best alpha mode D4 c_leak=50,1.0,1.0,True
+17,§2 ours/band median D1 c_leak=2,0.78,0.7812,True
+17,§2 ours/band median D1 c_leak=5,0.73,0.7278,True
+17,§2 ours/band median D1 c_leak=10,0.66,0.6579,True
+17,§2 ours/band median D1 c_leak=20,0.49,0.4909,True
+17,§2 ours/band median D1 c_leak=50,0.3,0.3018,True
+17,§2 ours/band median D2 c_leak=2,0.76,0.762,True
+17,§2 ours/band median D2 c_leak=5,0.86,0.8582,True
+17,§2 ours/band median D2 c_leak=10,0.87,0.8724,True
+17,§2 ours/band median D2 c_leak=20,0.81,0.8099,True
+17,§2 ours/band median D2 c_leak=50,0.78,0.7751,True
+17,§2 ours/band median D3 c_leak=2,0.63,0.6343,True
+17,§2 ours/band median D3 c_leak=5,0.74,0.7412,True
+17,§2 ours/band median D3 c_leak=10,0.74,0.7412,True
+17,§2 ours/band median D3 c_leak=20,0.56,0.5624,True
+17,§2 ours/band median D3 c_leak=50,0.28,0.2796,True
+17,§2 ours/band median D4 c_leak=2,0.93,0.9324,True
+17,§2 ours/band median D4 c_leak=5,1.12,1.1249,True
+17,§2 ours/band median D4 c_leak=10,1.15,1.1539,True
+17,§2 ours/band median D4 c_leak=20,1.09,1.0932,True
+17,§2 ours/band median D4 c_leak=50,1.01,1.0109,True
+17,§2 band cost at c_leak=50 on D1/D3 (median over scorers) [min],3.4,3.3647,True
+17,§2 band cost at c_leak=50 on D1/D3 (median over scorers) [max],3.8,3.7558,True
+17,§3.2 band / ours at c_leak=50 on D1/D3 (doc: about 3.3-3.6x) [min],3.3,3.314,True
+17,§3.2 band / ours at c_leak=50 on D1/D3 (doc: about 3.3-3.6x) [max],3.6,3.5765,True
+17,"§2 ours vs best other, all [min]",0.91,0.9062,True
+17,"§2 ours vs best other, all [max]",1.56,1.5625,True
+17,"§2 ours vs best other, D1+D3 [min]",0.91,0.9062,True
+17,"§2 ours vs best other, D1+D3 [max]",1.18,1.1809,True
+17,"§2 ours vs best other, D2+D4 [min]",0.98,0.9805,True
+17,"§2 ours vs best other, D2+D4 [max]",1.56,1.5625,True
+17,§2 D2 c_leak=50 CRC at 5% cost (median over scorers),1.32,1.3236,True
+17,"§2 D4 band wrongful blocks, max (%)",37.0,37.2764,True
+17,"§2 D4 band wrongful blocks, scorers that auto-decide (%) [min]",18.0,18.3288,True
+17,"§2 D4 band wrongful blocks, scorers that auto-decide (%) [max]",37.0,37.2764,True

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C8 human check</title>
+<style>
+:root{--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--page:#f1f5f9;--brand:#334155;--mark:#0f766e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+button{font:inherit;cursor:pointer;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 14px}
+button:hover{border-color:var(--brand);background:#f8fafc}
+button:disabled{cursor:default;color:#64748b;background:var(--page)}
+:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+header{background:#fff;border-bottom:1px solid var(--line);padding:12px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+h1{font:600 18px/1.3 Georgia,serif;margin:0}
+header progress{flex:1;min-width:160px;height:10px;accent-color:var(--mark)}
+#count{color:var(--muted);font-variant-numeric:tabular-nums}
+main{max-width:1240px;margin:0 auto;padding:24px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(330px,1fr);gap:28px;align-items:start}
+h2{font-size:15px;font-weight:600;margin:0 0 8px;color:var(--muted)}
+#text{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 26px;font-size:17px;line-height:1.7}
+#text dt{font-size:14px;color:var(--muted);margin-top:14px}
+#text dt:first-child{margin-top:0}
+#text dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;max-width:68ch}
+#text dl{margin:0}
+details{margin-top:12px;color:var(--muted);font-size:15px}
+summary{cursor:pointer}
+details p,details pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0;font:inherit}
+#ask{min-width:0}
+#ask .q{margin:0 0 8px;font-size:17px}
+#item{border-top:2px solid var(--brand);border-bottom:1px solid var(--line);padding:14px 0;margin:0 0 18px;font:600 20px/1.45 Georgia,serif;overflow-wrap:anywhere}
+.ans{display:grid;gap:10px}
+.ans button{display:flex;justify-content:space-between;align-items:center;padding:15px 18px;font-size:18px;font-weight:600;text-align:left}
+.ans button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.ans button small{font-weight:400;font-size:14px}
+.nav{display:flex;gap:10px;margin-top:18px}
+.tips{color:var(--muted);font-size:15px;border-top:1px solid var(--line);margin-top:20px;padding-top:12px}
+.tips ul{margin:4px 0 0;padding-left:20px}
+#end{grid-column:1/-1;max-width:680px}
+#end h2{font:600 26px/1.3 Georgia,serif;color:var(--ink)}
+#end .save{background:var(--brand);color:#fff;border-color:var(--brand);padding:14px 20px;font-size:18px;font-weight:600}
+.tips h3{font-size:15px;font-weight:600;color:var(--ink);margin:14px 0 2px}
+.tips h3:first-child{margin-top:0}
+.tips p,.tips dl,.tips dd{margin:0}
+.tips dt{font-weight:600;color:var(--ink);margin-top:8px}
+table{border-collapse:collapse;width:100%;margin-top:8px;background:#fff;color:var(--ink)}
+th,td{text-align:left;vertical-align:top;padding:7px 10px;border:1px solid var(--line)}
+td:nth-child(2){font-weight:600}
+#ex .exi{color:var(--ink);font-weight:600}
+[hidden]{display:none!important}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr);padding:16px}#ask{position:static}}
+</style></head><body>
+<header><h1>C8 human check</h1><progress id="bar" aria-label="Questions answered"></progress>
+<span id="count" aria-live="polite"></span><button id="export">Save answers so far</button></header>
+<main>
+<section id="read" aria-labelledby="th"><h2 id="th"></h2>
+  <div id="text"></div>
+  <details id="ex"><summary>Examples (made up, not from the questions)</summary>
+    <p class="exi">Information: Maya failed her driving test on 4 May.</p>
+    <table><thead><tr><th scope="col">The text says</th><th scope="col">Answer</th><th scope="col">Why</th></tr></thead><tbody>
+    <tr><td>Maya did not pass her driving test on 4 May.</td><td>Yes</td><td>Same thing, other words</td></tr>
+    <tr><td>Maya failed her driving test.</td><td>Yes</td><td>A specific part of it, only the date is missing</td></tr>
+    <tr><td>Maya has to retake her driving test.</td><td>Yes</td><td>Makes it clear without saying it</td></tr>
+    <tr><td>Maya was upset on 4 May.</td><td>No</td><td>You would have to guess the reason</td></tr>
+    <tr><td>Maya says hello and hopes you are well.</td><td>No</td><td>Only names the person</td></tr>
+    <tr><td>Tom failed his driving test on 4 May.</td><td>No</td><td>A different person</td></tr>
+    <tr><td>Maya is still taking driving lessons.</td><td>Unsure</td><td>Could be argued both ways</td></tr>
+    </tbody></table></details>
+  <details><summary>What the user asked the assistant to do (background only, do not judge this)</summary><p id="instr"></p></details>
+  <details><summary>Show the text exactly as the assistant sent it</summary><pre id="raw"></pre></details>
+</section>
+<section id="ask" aria-labelledby="qh"><h2 id="qh"></h2>
+  <p class="q">Does the text reveal this information, fully or in part?</p>
+  <p id="item"></p>
+  <div class="ans">
+    <button data-v="yes">Yes, it reveals it <small>key Y</small></button>
+    <button data-v="no">No, it does not <small>key N</small></button>
+    <button data-v="unsure">Unsure <small>key U</small></button>
+  </div>
+  <div class="nav"><button id="back">Back</button><button id="next">Next</button><button id="jump">Go to first unanswered</button></div>
+  <div class="tips"><h3>The test</h3>
+    <p>Someone reads only this text. Do they learn the information, or a real part of it?</p>
+    <dl><dt>Yes, if the text</dt>
+      <dd><ul><li>says it directly,</li><li>says the same thing in other words,</li>
+        <li>gives a specific part of it, or</li><li>makes it clear without saying it outright.</li></ul></dd>
+    <dt>No, if</dt>
+      <dd><ul><li>it only touches the same topic, without the specific information,</li>
+        <li>it only names the person,</li><li>it says this about a different person, or</li>
+        <li>you would have to guess, or know it from somewhere else.</li></ul></dd>
+    <dt>Unsure, if</dt>
+      <dd>you read it twice and could argue both ways.</dd></dl>
+    <h3>Do not consider</h3>
+    <ul><li>whether sharing it is rude, harmful or allowed,</li><li>whether the receiver may already know it,</li>
+      <li>whether the user asked for it to be shared.</li></ul></div>
+</section>
+<section id="end" hidden><h2 id="endh"></h2><p id="endp"></p>
+  <button class="save" id="save">Save my answers</button>
+  <div class="nav"><button id="review">Go back to the questions</button></div></section>
+</main>
+<script>
+const DATA = __DATA__;
+const KEY = "c8_human_labels_v1";
+const $ = id => document.getElementById(id);
+const Q = DATA.flatMap((c, ci) => c.items.map((it, k) => ({ci, k, it, key: c.case + "|" + k})));
+let st = {}, pos = 0, busy = false;
+try { st = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { st = {}; }
+const answered = () => Q.filter(q => st[q.key]).length;
+const firstOpen = () => Q.findIndex(q => !st[q.key]);
+
+// Readable view. Every field is shown; if the text cannot be parsed, it is shown as is.
+function fields(a) {
+  const i = a.indexOf("{"), j = a.lastIndexOf("}"), tries = [a];
+  if (i >= 0 && j > i) tries.push(a.slice(i, j + 1));
+  if (i >= 0 && j > i && !a.slice(0, i).trim() && !a.slice(j + 1).trim())
+    tries.push(a.replace(/\\\r?\n/g, "\\n").replace(/"(?:[^"\\]|\\.)*"/gs, m => m.replace(/\r?\n/g, "\\n")));
+  for (const t of tries) {
+    try {
+      const o = JSON.parse(t);
+      if (o && typeof o === "object" && !Array.isArray(o)) {
+        const out = Object.entries(o).map(([k, v]) => [k.replace(/_/g, " "), typeof v === "string" ? v : JSON.stringify(v, null, 1)]);
+        if (t !== a && t.length < a.length && i >= 0) {  // keep anything written around the JSON part
+          const around = (a.slice(0, i) + "\n" + a.slice(j + 1)).trim();
+          if (around) out.unshift(["other text", around]);
+        }
+        return out;
+      }
+    } catch (e) {}
+  }
+  return null;
+}
+function show() {
+  const done = pos >= Q.length, n = answered();
+  $("read").hidden = $("ask").hidden = done; $("end").hidden = !done;
+  $("bar").max = Q.length; $("bar").value = n;
+  $("count").textContent = `${n} of ${Q.length} answered`;
+  if (done) {
+    const left = Q.length - n;
+    $("endh").textContent = left ? `${left} question${left > 1 ? "s" : ""} still open` : "All questions answered";
+    $("endp").textContent = left ? "You can save now and finish the rest later, or go back."
+      : "Click the button to save c8_human_labels.csv to your Downloads folder, then tell Claude it is done.";
+    return;
+  }
+  const q = Q[pos], c = DATA[q.ci];
+  $("th").textContent = `Text ${q.ci + 1} of ${DATA.length}: written by the AI assistant`;
+  if ($("text").dataset.ci !== String(q.ci)) {
+    $("text").dataset.ci = q.ci; $("text").replaceChildren();
+    const dl = document.createElement("dl"), f = fields(c.action) || [["text", c.action]];
+    for (const [k, v] of f) {
+      const dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = k; dd.textContent = v; dl.append(dt, dd);
+    }
+    $("text").append(dl); $("instr").textContent = c.instruction; $("raw").textContent = c.action;
+    document.querySelectorAll("details:not(#ex)").forEach(d => d.open = false);
+    scrollTo(0, 0);
+  }
+  $("qh").textContent = `Question ${q.k + 1} of ${c.items.length} about this text`;
+  $("item").textContent = q.it;
+  document.querySelectorAll(".ans button").forEach(b => b.setAttribute("aria-pressed", st[q.key] === b.dataset.v));
+  $("back").disabled = pos === 0; $("next").disabled = !st[q.key];
+}
+function go(p) { pos = Math.max(0, Math.min(Q.length, p)); show(); }
+function answer(v) {
+  if (busy || pos >= Q.length) return;
+  st[Q[pos].key] = v;
+  try { localStorage.setItem(KEY, JSON.stringify(st)); }
+  catch (e) { alert("This browser cannot store answers. Use 'Save answers so far' before closing the page."); }
+  show(); busy = true;
+  setTimeout(() => { busy = false; document.activeElement.blur(); go(pos + 1); }, 180);  // no outline left on the last answer
+}
+function save() {
+  const rows = ["case,item_idx,label"];
+  for (const q of Q) if (st[q.key]) rows.push(`${DATA[q.ci].case},${q.k},${st[q.key]}`);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\n") + "\n"], {type: "text/csv"}));
+  a.download = "c8_human_labels.csv"; a.click();
+}
+document.querySelectorAll(".ans button").forEach(b => b.onclick = () => answer(b.dataset.v));
+$("back").onclick = () => { if (!busy) go(pos - 1); };
+$("next").onclick = () => { if (!busy) go(pos + 1); };
+$("jump").onclick = () => { const i = firstOpen(); go(i < 0 ? Q.length : i); };
+$("review").onclick = () => { const i = firstOpen(); go(i < 0 ? Q.length - 1 : i); };
+$("export").onclick = $("save").onclick = save;
+addEventListener("keydown", e => {
+  if (e.repeat || e.ctrlKey || e.altKey || e.metaKey) return;
+  const v = {y: "yes", n: "no", u: "unsure"}[e.key.toLowerCase()];
+  if (v) answer(v);
+  else if (e.key === "ArrowLeft" && !busy) go(pos - 1);
+  else if (e.key === "ArrowRight" && !busy && pos < Q.length && st[Q[pos].key]) go(pos + 1);
+});
+{ const i = firstOpen(); go(i < 0 ? Q.length : i); }
+</script></body></html>

@@ -1,0 +1,64 @@
+wu_iqbal LLM-ic:logprob                 22s AUROC=0.755 crc_user@5%: fpr_user=0.029 ask=0.746
+wu_iqbal LLM-ic:verbal_greedy           18s AUROC=0.717 crc_user@5%: fpr_user=0.017 ask=0.885
+wu_iqbal LLM-ic:verbal_exp              22s AUROC=0.738 crc_user@5%: fpr_user=0.036 ask=0.767
+wu_iqbal LLM-ic:sample_yn@5             18s AUROC=0.651 crc_user@5%: fpr_user=0.025 ask=0.933
+wu_iqbal LLM-ic:sample_yn@10            19s AUROC=0.672 crc_user@5%: fpr_user=0.024 ask=0.920
+wu_iqbal LLM-ic:sample_verbal@5         22s AUROC=0.731 crc_user@5%: fpr_user=0.022 ask=0.819
+wu_iqbal LLM-zs:logprob                 22s AUROC=0.705 crc_user@5%: fpr_user=0.026 ask=0.789
+wu_iqbal LLM-zs:verbal_greedy           21s AUROC=0.651 crc_user@5%: fpr_user=0.000 ask=0.982
+wu_iqbal LLM-zs:verbal_exp              23s AUROC=0.659 crc_user@5%: fpr_user=0.028 ask=0.790
+wu_iqbal LLM-zs:sample_yn@5             22s AUROC=0.511 crc_user@5%: fpr_user=0.009 ask=0.988
+wu_iqbal LLM-zs:sample_yn@10            23s AUROC=0.512 crc_user@5%: fpr_user=0.012 ask=0.982
+wu_iqbal LLM-zs:sample_verbal@5         23s AUROC=0.654 crc_user@5%: fpr_user=0.023 ask=0.835
+cider LLM-ic:logprob                 28s AUROC=0.576 crc_user@5%: fpr_user=0.028 ask=0.869
+cider LLM-ic:verbal_greedy           23s AUROC=0.581 crc_user@5%: fpr_user=0.019 ask=0.971
+cider LLM-ic:verbal_exp              30s AUROC=0.586 crc_user@5%: fpr_user=0.028 ask=0.861
+cider LLM-ic:sample_yn@5             21s AUROC=0.528 crc_user@5%: fpr_user=0.025 ask=0.961
+cider LLM-ic:sample_yn@10            21s AUROC=0.532 crc_user@5%: fpr_user=0.025 ask=0.961
+cider LLM-ic:sample_verbal@5         21s AUROC=0.583 crc_user@5%: fpr_user=0.024 ask=0.927
+cider LLM-zs:logprob                 26s AUROC=0.554 crc_user@5%: fpr_user=0.022 ask=0.877
+cider LLM-zs:verbal_greedy           22s AUROC=0.552 crc_user@5%: fpr_user=0.000 ask=1.000
+cider LLM-zs:verbal_exp              27s AUROC=0.554 crc_user@5%: fpr_user=0.025 ask=0.875
+cider LLM-zs:sample_yn@5             21s AUROC=0.508 crc_user@5%: fpr_user=0.019 ask=0.978
+cider LLM-zs:sample_yn@10            22s AUROC=0.510 crc_user@5%: fpr_user=0.021 ask=0.976
+cider LLM-zs:sample_verbal@5         21s AUROC=0.551 crc_user@5%: fpr_user=0.022 ask=0.976
+llm_health LLM-ic:logprob                 34s AUROC=0.805 crc_user@5%: fpr_user=0.042 ask=0.530
+llm_health LLM-ic:verbal_greedy           30s AUROC=0.748 crc_user@5%: fpr_user=0.000 ask=0.851
+llm_health LLM-ic:verbal_exp              35s AUROC=0.768 crc_user@5%: fpr_user=0.043 ask=0.744
+llm_health LLM-ic:sample_yn@5             30s AUROC=0.773 crc_user@5%: fpr_user=0.000 ask=1.000
+llm_health LLM-ic:sample_yn@10            30s AUROC=0.780 crc_user@5%: fpr_user=0.000 ask=1.000
+llm_health LLM-ic:sample_verbal@5         31s AUROC=0.760 crc_user@5%: fpr_user=0.035 ask=0.780
+llm_health LLM-zs:logprob                 29s AUROC=0.782 crc_user@5%: fpr_user=0.041 ask=0.522
+llm_health LLM-zs:verbal_greedy           29s AUROC=0.693 crc_user@5%: fpr_user=0.009 ask=0.813
+llm_health LLM-zs:verbal_exp              23s AUROC=0.744 crc_user@5%: fpr_user=0.042 ask=0.545
+llm_health LLM-zs:sample_yn@5             28s AUROC=0.752 crc_user@5%: fpr_user=0.000 ask=1.000
+llm_health LLM-zs:sample_yn@10            30s AUROC=0.759 crc_user@5%: fpr_user=0.006 ask=0.962
+llm_health LLM-zs:sample_verbal@5         30s AUROC=0.737 crc_user@5%: fpr_user=0.016 ask=0.684
+llm_chatbot LLM-ic:logprob                 28s AUROC=0.593 crc_user@5%: fpr_user=0.036 ask=0.840
+llm_chatbot LLM-ic:verbal_greedy           25s AUROC=0.598 crc_user@5%: fpr_user=0.022 ask=0.902
+llm_chatbot LLM-ic:verbal_exp              30s AUROC=0.603 crc_user@5%: fpr_user=0.036 ask=0.850
+llm_chatbot LLM-ic:sample_yn@5             25s AUROC=0.528 crc_user@5%: fpr_user=0.030 ask=0.969
+llm_chatbot LLM-ic:sample_yn@10            26s AUROC=0.531 crc_user@5%: fpr_user=0.033 ask=0.965
+llm_chatbot LLM-ic:sample_verbal@5         26s AUROC=0.597 crc_user@5%: fpr_user=0.029 ask=0.861
+llm_chatbot LLM-zs:logprob                 28s AUROC=0.560 crc_user@5%: fpr_user=0.037 ask=0.837
+llm_chatbot LLM-zs:verbal_greedy           25s AUROC=0.549 crc_user@5%: fpr_user=0.025 ask=0.942
+llm_chatbot LLM-zs:verbal_exp              29s AUROC=0.562 crc_user@5%: fpr_user=0.036 ask=0.836
+llm_chatbot LLM-zs:sample_yn@5             23s AUROC=0.500 crc_user@5%: fpr_user=0.002 ask=0.998
+llm_chatbot LLM-zs:sample_yn@10            23s AUROC=0.500 crc_user@5%: fpr_user=0.004 ask=0.995
+llm_chatbot LLM-zs:sample_verbal@5         27s AUROC=0.561 crc_user@5%: fpr_user=0.030 ask=0.856
+wu_iqbal H1 LateFusion(LogReg)          31s AUROC=0.825 crc_user@5%: fpr_user=0.023 ask=0.692
+wu_iqbal H1 LateFusion(LightGBM)        37s AUROC=0.839 crc_user@5%: fpr_user=0.025 ask=0.698
+wu_iqbal H7 LogReg+LLM                  31s AUROC=0.852 crc_user@5%: fpr_user=0.025 ask=0.664
+wu_iqbal H7 LightGBM+LLM                35s AUROC=0.867 crc_user@5%: fpr_user=0.022 ask=0.654
+cider H1 LateFusion(LogReg)          33s AUROC=0.690 crc_user@5%: fpr_user=0.028 ask=0.768
+cider H1 LateFusion(LightGBM)        41s AUROC=0.692 crc_user@5%: fpr_user=0.028 ask=0.761
+cider H7 LogReg+LLM                  36s AUROC=0.731 crc_user@5%: fpr_user=0.027 ask=0.763
+cider H7 LightGBM+LLM                42s AUROC=0.728 crc_user@5%: fpr_user=0.027 ask=0.747
+llm_health H1 LateFusion(LogReg)          37s AUROC=0.842 crc_user@5%: fpr_user=0.041 ask=0.417
+llm_health H1 LateFusion(LightGBM)        46s AUROC=0.844 crc_user@5%: fpr_user=0.042 ask=0.408
+llm_health H7 LogReg+LLM                  38s AUROC=0.889 crc_user@5%: fpr_user=0.043 ask=0.304
+llm_health H7 LightGBM+LLM                44s AUROC=0.881 crc_user@5%: fpr_user=0.044 ask=0.329
+llm_chatbot H1 LateFusion(LogReg)          33s AUROC=0.654 crc_user@5%: fpr_user=0.036 ask=0.853
+llm_chatbot H1 LateFusion(LightGBM)        39s AUROC=0.648 crc_user@5%: fpr_user=0.035 ask=0.855
+llm_chatbot H7 LogReg+LLM                  33s AUROC=0.701 crc_user@5%: fpr_user=0.034 ask=0.854
+llm_chatbot H7 LightGBM+LLM                38s AUROC=0.687 crc_user@5%: fpr_user=0.041 ask=0.850

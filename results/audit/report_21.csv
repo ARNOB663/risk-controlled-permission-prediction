@@ -1,0 +1,60 @@
+doc,item,printed,recomputed,ok
+21,§3 static c2u FA,12.5,12.48,True
+21,§3 static c2u FD,11.4,11.43,True
+21,§3 static c2u burden,74.6,74.61,True
+21,§3 static u2c FA,5.6,5.59,True
+21,§3 static u2c FD,29.0,29.0,True
+21,§3 static u2c burden,63.4,63.37,True
+21,§3 static h2a FA,6.1,6.11,True
+21,§3 static h2a FD,17.3,17.32,True
+21,§3 static h2a burden,61.8,61.76,True
+21,§3 naive_feedback c2u FA,19.8,19.79,True
+21,§3 naive_feedback c2u late FA,22.4,22.35,True
+21,§3 naive_feedback c2u FD,22.0,21.97,True
+21,§3 naive_feedback c2u burden,55.0,54.96,True
+21,§3 naive_feedback u2c FA,10.2,10.16,True
+21,§3 naive_feedback u2c late FA,12.9,12.87,True
+21,§3 naive_feedback u2c FD,39.7,39.65,True
+21,§3 naive_feedback u2c burden,48.6,48.56,True
+21,§3 naive_feedback h2a FA,11.5,11.45,True
+21,§3 naive_feedback h2a late FA,14.2,14.16,True
+21,§3 naive_feedback h2a FD,28.4,28.41,True
+21,§3 naive_feedback h2a burden,41.7,41.67,True
+21,§3 audit_only@0.1 c2u FA,1.9,1.88,True
+21,§3 audit_only@0.1 c2u FD,10.9,10.86,True
+21,§3 audit_only@0.1 c2u burden,87.7,87.7,True
+21,§3 audit_only@0.1 u2c FA,1.7,1.65,True
+21,§3 audit_only@0.1 u2c FD,9.2,9.17,True
+21,§3 audit_only@0.1 u2c burden,89.3,89.29,True
+21,§3 audit_only@0.1 h2a FA,0.1,0.1,True
+21,§3 audit_only@0.1 h2a FD,3.1,3.14,True
+21,§3 audit_only@0.1 h2a burden,94.9,94.9,True
+21,§3 audit_only@0.2 c2u FA,4.1,4.11,True
+21,§3 audit_only@0.2 c2u FD,13.5,13.51,True
+21,§3 audit_only@0.2 c2u burden,84.9,84.94,True
+21,§3 audit_only@0.2 u2c FA,4.3,4.3,True
+21,§3 audit_only@0.2 u2c FD,12.6,12.57,True
+21,§3 audit_only@0.2 u2c burden,84.9,84.91,True
+21,§3 audit_only@0.2 h2a FA,1.5,1.49,True
+21,§3 audit_only@0.2 h2a FD,7.7,7.67,True
+21,§3 audit_only@0.2 h2a burden,87.2,87.24,True
+21,§3 audit_switch@0.1 c2u FA,9.8,9.77,True
+21,§3 audit_switch@0.1 c2u late FA,6.0,5.96,True
+21,§3 audit_switch@0.1 c2u FD,13.6,13.55,True
+21,§3 audit_switch@0.1 c2u burden,77.5,77.52,True
+21,§3 audit_switch@0.1 u2c FA,5.4,5.41,True
+21,§3 audit_switch@0.1 u2c late FA,5.5,5.47,True
+21,§3 audit_switch@0.1 u2c FD,25.3,25.32,True
+21,§3 audit_switch@0.1 u2c burden,70.3,70.33,True
+21,§3 audit_switch@0.1 h2a FA,6.0,5.98,True
+21,§3 audit_switch@0.1 h2a late FA,5.8,5.82,True
+21,§3 audit_switch@0.1 h2a FD,17.2,17.18,True
+21,§3 audit_switch@0.1 h2a burden,65.6,65.63,True
+21,§4.3 stream lengths (users) [min],85.0,85.0,True
+21,§4.3 stream lengths (users) [max],163.0,163.0,True
+21,"§4.3 audit users per stream (mean, rho=10%/20%) [min]",8.0,7.8,True
+21,"§4.3 audit users per stream (mean, rho=10%/20%) [max]",34.0,33.52,True
+21,"§4.1 Ask-feedback Ask rate, final batch (%) [min]",29.0,29.1217,True
+21,"§4.1 Ask-feedback Ask rate, final batch (%) [max]",43.0,43.2709,True
+21,§4.3 switch late FA (%) [min],5.5,5.47,True
+21,§4.3 switch late FA (%) [max],6.0,5.96,True

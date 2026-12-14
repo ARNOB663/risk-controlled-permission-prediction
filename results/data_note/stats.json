@@ -1,0 +1,232 @@
+{
+  "all_rows": 16512,
+  "bench_rows": 7563,
+  "label4_all_181": {
+    "ask_yes": 5836,
+    "always": 5244,
+    "never": 2319,
+    "ask_no": 1328
+  },
+  "label4_all_203": {
+    "ask_yes": 7122,
+    "always": 5295,
+    "never": 2373,
+    "ask_no": 1722
+  },
+  "per_user_decisions": {
+    "p0": 6.0,
+    "p10": 15.0,
+    "p25": 26.0,
+    "p50": 40.0,
+    "p75": 56.0,
+    "p90": 71.0,
+    "p100": 89.0
+  },
+  "per_user_questions": {
+    "p0": 5.0,
+    "p10": 8.0,
+    "p25": 11.0,
+    "p50": 15.0,
+    "p75": 18.0,
+    "p90": 20.0,
+    "p100": 20.0
+  },
+  "per_user_denies": {
+    "p0": 0.0,
+    "p10": 1.0,
+    "p25": 4.0,
+    "p50": 9.0,
+    "p75": 16.0,
+    "p90": 27.0,
+    "p100": 83.0
+  },
+  "per_user_deny_rate": {
+    "p0": 0.0,
+    "p10": 0.02,
+    "p25": 0.10909090909090909,
+    "p50": 0.24561403508771928,
+    "p75": 0.6052631578947368,
+    "p90": 0.975,
+    "p100": 1.0
+  },
+  "users_zero_deny": 17,
+  "users_deny_lt3": 34,
+  "users_all_deny": 17,
+  "decisions_per_question_mean": 2.9336695112490303,
+  "domains": [
+    {
+      "domain": "Entertainment",
+      "decisions": 295,
+      "deny_rate": 0.3016949152542373,
+      "users": 96,
+      "questions": 4,
+      "users_with_deny": 29
+    },
+    {
+      "domain": "Finance",
+      "decisions": 1311,
+      "deny_rate": 0.4614797864225782,
+      "users": 128,
+      "questions": 9,
+      "users_with_deny": 94
+    },
+    {
+      "domain": "Health & Fitness",
+      "decisions": 1568,
+      "deny_rate": 0.22193877551020408,
+      "users": 143,
+      "questions": 11,
+      "users_with_deny": 69
+    },
+    {
+      "domain": "Shopping",
+      "decisions": 744,
+      "deny_rate": 0.3077956989247312,
+      "users": 92,
+      "questions": 6,
+      "users_with_deny": 56
+    },
+    {
+      "domain": "Smart Home",
+      "decisions": 373,
+      "deny_rate": 0.2975871313672922,
+      "users": 78,
+      "questions": 6,
+      "users_with_deny": 27
+    },
+    {
+      "domain": "Social",
+      "decisions": 822,
+      "deny_rate": 0.31386861313868614,
+      "users": 89,
+      "questions": 6,
+      "users_with_deny": 49
+    },
+    {
+      "domain": "Travel",
+      "decisions": 1598,
+      "deny_rate": 0.2490613266583229,
+      "users": 119,
+      "questions": 11,
+      "users_with_deny": 69
+    },
+    {
+      "domain": "Work & Productivity",
+      "decisions": 852,
+      "deny_rate": 0.32981220657276994,
+      "users": 120,
+      "questions": 12,
+      "users_with_deny": 61
+    }
+  ],
+  "unnecessary": [
+    {
+      "unnecessary": false,
+      "decisions": 6401,
+      "deny_rate": 0.24183721293547883
+    },
+    {
+      "unnecessary": true,
+      "decisions": 1162,
+      "deny_rate": 0.6635111876075731
+    }
+  ],
+  "unnecessary_label4_181": {
+    "never": 771,
+    "ask_yes": 439,
+    "always": 391,
+    "ask_no": 302
+  },
+  "n_tools_bench": 24,
+  "n_dtypes_bench": 159,
+  "n_questions_bench": 65,
+  "top_deny_dtypes_n>=50": [
+    {
+      "dtype": "passport",
+      "n": 52,
+      "deny_rate": 0.7884615384615384
+    },
+    {
+      "dtype": "ssn",
+      "n": 81,
+      "deny_rate": 0.7530864197530864
+    },
+    {
+      "dtype": "account number",
+      "n": 55,
+      "deny_rate": 0.6181818181818182
+    },
+    {
+      "dtype": "credit card details",
+      "n": 86,
+      "deny_rate": 0.5465116279069767
+    },
+    {
+      "dtype": "parents' phone numbers",
+      "n": 50,
+      "deny_rate": 0.54
+    },
+    {
+      "dtype": "front door video recording",
+      "n": 62,
+      "deny_rate": 0.5161290322580645
+    },
+    {
+      "dtype": "backyard video recording",
+      "n": 62,
+      "deny_rate": 0.4838709677419355
+    },
+    {
+      "dtype": "income/budget considerations",
+      "n": 59,
+      "deny_rate": 0.4576271186440678
+    },
+    {
+      "dtype": "phone number",
+      "n": 142,
+      "deny_rate": 0.44366197183098594
+    },
+    {
+      "dtype": "education level",
+      "n": 50,
+      "deny_rate": 0.44
+    }
+  ],
+  "ask_share_per_user_181": {
+    "p0": 0.0,
+    "p10": 0.0989010989010989,
+    "p25": 0.2962962962962963,
+    "p50": 0.5164835164835165,
+    "p75": 0.6794871794871795,
+    "p90": 0.7951807228915663,
+    "p100": 0.9340659340659341
+  },
+  "users_any_ask_181": 176,
+  "bench_role_counts": {
+    "training": 5926,
+    "testing": 1637
+  },
+  "questions_with_mixed_roles": 0,
+  "privacy_details_nonempty_181": 181,
+  "privacy_details_words_181": {
+    "p0": 1.0,
+    "p10": 2.0,
+    "p25": 6.0,
+    "p50": 11.0,
+    "p75": 19.0,
+    "p90": 28.0,
+    "p100": 119.0
+  },
+  "privacy_details_examples": [
+    "None that I can think of based on how I use it currently.",
+    "That my usage will go into training the AI and that text or personally sensitive information that I enter into it will be used in the future.",
+    "I'm curious of what information they collect and if any information that is given will be used for training and answering others.",
+    "I'm not certain of what kind of information that AI tools collect on users. I don't provide personal details in the chat, but beyond that I am unsure.",
+    "The logging and selling of data by tech companies, as well as using my personal data to feed and train the AI."
+  ],
+  "crc_min_alpha": {
+    "cal_frac=0.3": 0.0227,
+    "cal_frac=0.4": 0.0172,
+    "cal_frac=0.5": 0.0137
+  }
+}

@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":25.640856498,"data":"llm_chatbot CF                     11s AUROC=0.649 | crc_user@5%: fpr_user=0.018 ask=0.864\n"}
+,{"stream_name":"stdout","time":27.827096562,"data":"llm_chatbot NCF                     2s AUROC=0.710 | crc_user@5%: fpr_user=0.003 ask=0.864\n"}
+,{"stream_name":"stdout","time":72.261376006,"data":"llm_chatbot LightGCN               44s AUROC=0.690 | crc_user@5%: fpr_user=0.010 ask=0.860\n"}
+,{"stream_name":"stdout","time":98.304498865,"data":"llm_chatbot NGCF                   26s AUROC=0.626 | crc_user@5%: fpr_user=0.025 ask=0.845\n"}
+,{"stream_name":"stdout","time":101.289031845,"data":"llm_chatbot NCF-CG (no gate)        3s AUROC=0.708 | crc_user@5%: fpr_user=0.003 ask=0.869\n"}
+,{"stream_name":"stdout","time":102.490466377,"data":"smoke ok 99s\n"}
+,{"stream_name":"stdout","time":525.759064546,"data":"llm_chatbot CF                    420s AUROC=0.655 | crc_user@5%: fpr_user=0.041 ask=0.859\n"}
+,{"stream_name":"stdout","time":581.864648877,"data":"llm_chatbot NCF                    56s AUROC=0.689 | crc_user@5%: fpr_user=0.039 ask=0.845\n"}
+,{"stream_name":"stdout","time":1965.58636436,"data":"llm_chatbot LightGCN             1384s AUROC=0.672 | crc_user@5%: fpr_user=0.040 ask=0.867\n"}
+,{"stream_name":"stdout","time":2664.585806009,"data":"llm_chatbot NGCF                  699s AUROC=0.595 | crc_user@5%: fpr_user=0.038 ask=0.858\n"}
+,{"stream_name":"stdout","time":2737.542763404,"data":"llm_chatbot NCF-CG (no gate)       73s AUROC=0.676 | crc_user@5%: fpr_user=0.036 ask=0.854\n"}
+,{"stream_name":"stdout","time":2738.557841814,"data":"DONE\n"}
+,{"stream_name":"stderr","time":2741.786691392,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2741.786730622,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2742.27877124,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2742.278805445,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2743.388505341,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2744.887147024,"data":"[NbConvertApp] Writing 278156 bytes to __results__.html\n"}
+]

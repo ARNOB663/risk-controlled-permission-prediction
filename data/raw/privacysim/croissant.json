@@ -1,0 +1,490 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataBiases": "cr:dataBiases",
+    "dataCollection": "cr:dataCollection",
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "personalSensitiveInformation": "cr:personalSensitiveInformation",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "prov": "http://www.w3.org/ns/prov#"
+  },
+  "@type": "sc:Dataset",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "repo",
+      "name": "repo",
+      "description": "The Hugging Face git repository.",
+      "contentUrl": "https://huggingface.co/datasets/jamesflemings/PrivacySIM/tree/refs%2Fconvert%2Fparquet",
+      "encodingFormat": "git+https",
+      "sha256": "https://github.com/mlcommons/croissant/issues/80"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "parquet-files-for-config-full_dataset",
+      "containedIn": {
+        "@id": "repo"
+      },
+      "encodingFormat": "application/x-parquet",
+      "includes": "full_dataset/*/*.parquet"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "parquet-files-for-config-sampled",
+      "containedIn": {
+        "@id": "repo"
+      },
+      "encodingFormat": "application/x-parquet",
+      "includes": "sampled/*/*.parquet"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "dataType": "cr:Split",
+      "key": {
+        "@id": "full_dataset_splits/split_name"
+      },
+      "@id": "full_dataset_splits",
+      "name": "full_dataset_splits",
+      "description": "Splits for the full_dataset config.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset_splits/split_name",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "full_dataset_splits/split_name": "train"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "full_dataset",
+      "description": "jamesflemings/PrivacySIM - 'full_dataset' subset",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "fileProperty": "fullpath"
+            },
+            "transform": {
+              "regex": "full_dataset/(?:partial-)?(train)/.+parquet$"
+            }
+          },
+          "references": {
+            "field": {
+              "@id": "full_dataset_splits/split_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/uuid",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "uuid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/user_id",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "user_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/domain",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "domain"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/demographics",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "demographics"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/previous_experiences",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "previous_experiences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/privacy_attitudes",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "privacy_attitudes"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/questionnaire",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "questionnaire"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/responses",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "responses"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "full_dataset/preferences",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-full_dataset"
+            },
+            "extract": {
+              "column": "preferences"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "dataType": "cr:Split",
+      "key": {
+        "@id": "sampled_splits/split_name"
+      },
+      "@id": "sampled_splits",
+      "name": "sampled_splits",
+      "description": "Splits for the sampled config.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "sampled_splits/split_name",
+          "dataType": "sc:Text"
+        }
+      ],
+      "data": [
+        {
+          "sampled_splits/split_name": "train"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "sampled",
+      "description": "jamesflemings/PrivacySIM - 'sampled' subset",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "fileProperty": "fullpath"
+            },
+            "transform": {
+              "regex": "sampled/(?:partial-)?(train)/.+parquet$"
+            }
+          },
+          "references": {
+            "field": {
+              "@id": "sampled_splits/split_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/uuid",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "uuid"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/user_id",
+          "dataType": "cr:Int64",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "user_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/domain",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "domain"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/demographics",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "demographics"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/previous_experiences",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "previous_experiences"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/privacy_attitudes",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "privacy_attitudes"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/questionnaire",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "questionnaire"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/responses",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "responses"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sampled/preferences",
+          "dataType": "sc:Text",
+          "source": {
+            "fileSet": {
+              "@id": "parquet-files-for-config-sampled"
+            },
+            "extract": {
+              "column": "preferences"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "name": "PrivacySIM",
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tPrivacySIM: An Evaluation Suite for LLM Simulation of User Privacy Behavior\n\t\n\nPrivacySIM aggregates user privacy preferences from five published user\nstudies into a unified evaluation suite for LLM simulation of user\nprivacy behavior. Each row represents one participant's responses to a\nstudy-specific questionnaire about whether data-sharing involving an LLM\nis appropriate, plus persona facets (demographics, previous experience, privacy attitudes).\nThe five contributing studies… See the full description on the dataset page: https://huggingface.co/datasets/jamesflemings/PrivacySIM.",
+  "alternateName": [
+    "jamesflemings/PrivacySIM"
+  ],
+  "creator": {
+    "@type": "Person",
+    "name": "James Flemings",
+    "url": "https://huggingface.co/jamesflemings"
+  },
+  "keywords": [
+    "English",
+    "cc-by-4.0",
+    "1K<n<10K",
+    "🇺🇸 Region: US",
+    "privacy",
+    "llm-evaluation",
+    "llm-simulation",
+    "alignment"
+  ],
+  "license": "https://choosealicense.com/licenses/cc-by-4.0/",
+  "url": "https://huggingface.co/datasets/jamesflemings/PrivacySIM",
+  "rai:dataLimitations": "(1) Participants are predominantly English-speaking and skew toward Western, European, and East-Asian populations, so results may not generalize to other populations. (2) Responses are self-reported privacy preferences from questionnaires, not observed behavior, and may reflect the privacy paradox. (3) The data reflects privacy attitudes at a single point in time (2025-2026).",
+  "rai:dataBiases": "The combined dataset inherits the population skew of its five source studies. Four studies recruited mostly Western (U.S. and European) participants and one (LLM Healthcare Consultation) recruited Chinese adults, and two of the five studies did not release demographics.",
+  "rai:personalSensitiveInformation": "The dataset contains no identifiers that could link rows back to the original participants. Demographics, where released, are coarse (e.g., age ranges).",
+  "rai:dataUseCases": "Evaluating how well an LLM can simulate an individual participant's privacy preferences from their persona facets (demographics, previous AI experiences, stated privacy attitudes).",
+  "rai:dataSocialImpact": "Positive impact: enables evaluation of whether LLMs can faithfully simulate individual users' privacy preferences, supporting privacy-aware AI systems and reproducible LLM evaluation. Risks: overestimating LLM capability for production privacy automation, using the dataset to justify skipping user studies, and extrapolating privacy norms to populations not represented.",
+  "rai:hasSyntheticData": false,
+  "prov:wasDerivedFrom": [
+    {
+      "@id": "https://github.com/Cristliu/LLMHealthPrivacy_UserStudy",
+      "prov:label": "LLM Healthcare Consultation user study (Liu et al., IEEE S&P 2025)",
+      "sc:license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@id": "https://github.com/llm-platform-security/ai-agent-permissions",
+      "prov:label": "AI Agent Permissions user study (Wu et al., 2025)",
+      "sc:license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@id": "https://doi.org/10.7910/DVN/M6ABJ3",
+      "prov:label": "Replication Data for: Understanding Privacy Norms Around LLM-Based Chatbots (Tran et al., AIES 2025)",
+      "sc:license": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "@id": "https://github.com/csienslab/bot-among-us",
+      "prov:label": "Chatbot Group Chat user study (Chou et al., PoPETs 2026)",
+      "sc:license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@id": "https://osf.io/2vqws/",
+      "prov:label": "LLM Conversational Agents user study (Zufferey et al., PoPETs 2025)",
+      "sc:license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "prov:wasGeneratedBy": [
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q4929239"
+      },
+      "prov:label": "Original user-study data collection",
+      "sc:description": "Each of the five upstream studies independently recruited participants and elicited responses to its own privacy-focused questionnaire. PrivacySIM does not collect any new participant data; all responses are inherited verbatim from the upstream studies. See THIRD_PARTY_LICENSES.md and the upstream publications for per-study recruitment, ethics-review, and compensation details."
+    },
+    {
+      "@type": "prov:Activity",
+      "prov:type": {
+        "@id": "https://www.wikidata.org/wiki/Q5227332"
+      },
+      "prov:label": "Schema unification and prompt expansion",
+      "sc:description": "Per-study CSVs are reshaped into a single unified schema (user_id, domain, demographics, previous_experiences, privacy_attitudes, questionnaire, responses, preferences). A deterministic uuid5(NAMESPACE_URL, '<user_id>||<domain>') identifier is added."
+    }
+  ]
+}

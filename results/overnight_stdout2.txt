@@ -1,0 +1,31 @@
+2026-11-28 01:23:17 overnight start; state: ['c7b_fetch', 'qwen_download']
+2026-11-28 01:23:17 [qwen_download] already done, skipped
+2026-11-28 01:23:17 [t16_caches] start
+2026-11-28 01:23:17 [c7b_fetch] already done, skipped
+2026-11-28 01:23:17 [c7b_analysis] start
+2026-11-28 01:23:17     queue| 2026-11-28 01:23:17 queue t16: 32 runs, model F:/models/olmo2-7b-instruct, quant nf4, batch 16, tol 0.05, gpu cap 6.4 GiB
+2026-11-28 01:23:17     queue| 2026-11-28 01:23:17 skip (done) wu_iqbal/zs
+2026-11-28 01:23:17     queue| 2026-11-28 01:23:17 start wu_iqbal/ic
+2026-11-28 01:23:37     c7b_a4_unseen|   wu_iqbal     LLM-ic:logprob       19s
+2026-11-28 01:23:56     c7b_a4_unseen|   wu_iqbal     LLM-ic:verbal_exp    19s
+2026-11-28 01:23:58     queue| 2026-11-28 01:23:58     [wu_iqbal/ic] resuming: 115/181 groups done, mode=reuse (from checkpoint)
+2026-11-28 01:23:58     queue| 2026-11-28 01:23:58     [wu_iqbal/ic] kv_budget=1626 tokens; groups=181 prompts=11311 yes=[7566, 9642, 9891, 14331] no=[2201, 2360, 2822, 9173] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+2026-11-28 01:23:58     queue| 2026-11-28 01:23:58     [wu_iqbal/ic] mode=reuse
+2026-11-28 01:24:12     c7b_a4_unseen|   wu_iqbal     LLM-zs:logprob       16s
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41 FAILED wu_iqbal/ic (exit 1); last lines:
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |     out = torch.ops.bitsandbytes.dequantize_4bit.default(
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |   File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\_ops.py", line 723, in __call__
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |     return self._op(*args, **kwargs)
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |   File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\_compile.py", line 32, in inner
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |     return disable_fn(*args, **kwargs)
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |   File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\_dynamo\eval_frame.py", line 745, in _fn
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |     return fn(*args, **kwargs)
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |   File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\library.py", line 597, in func_no_dynamo
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |     return func(*args, **kwargs)
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |   File "C:\Users\USER\AppData\Local\Programs\Python\Python310\lib\site-packages\bitsandbytes\backends\cuda\ops.py", line 363, in _
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     |     out = torch.empty(shape, dtype=dtype, device=A.device)
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41     | torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 86.00 MiB. GPU 0 has a total capacity of 8.00 GiB of which 479.82 MiB is free. 6.40 GiB allowed; Of the allocated memory 5.93 GiB is allocated by PyTorch, and 423.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+2026-11-28 01:24:41     queue| 2026-11-28 01:24:41 start llm_health/zs
+2026-11-28 01:24:46     c7b_a4_unseen|   wu_iqbal     H7 LightGBM+LLM      34s
+2026-11-28 01:25:17     c7b_a4_unseen|   wu_iqbal     H7 LogReg+LLM        31s
+2026-11-28 01:25:20     queue| 2026-11-28 01:25:20     [llm_health/zs] kv_budget=1626 tokens; groups=1 prompts=136 yes=[7566, 9642, 9891, 14331] no=[2201, 2360, 2822, 9173] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]

@@ -1,0 +1,65 @@
+T12 analysis: 280 settings per rule, 20 scorers, B = 5600
+
+Failed scorers: 0 
+
+H1/H2/H3 (Holm-rejected settings per rule):
+                    settings  fpr_rejected  fdr_rejected    ask
+rule                                                           
+chow_isotonic            280             0             0  0.858
+conf_cutoff              280            71           121  0.515
+conformal_sets           280            61            38  0.696
+crc_decision             280             0            28  0.612
+crc_user                 280             0             0  0.655
+crc_user_group           280             0             0  0.684
+crc_user_matchband       280             0           127  0.494
+crc_user_tail            280             0             0  0.694
+fixed_band               280           108           137  0.362
+ltt_user                 280             0             0  0.723
+mondrian_sets            280             0            28  0.613
+sgr                      280             5             0  0.934
+
+H3 per dataset (crc_decision rejections):
+             fpr_reject  fdr_reject
+dataset                            
+cider                 0           0
+llm_chatbot           0          28
+llm_health            0           0
+wu_iqbal              0           0
+
+H4: sign agreement 195/280, one-sided binomial p = 2.07e-11
+
+H5 (Kendall tau, Ask ranking vs accuracy ranking):
+       dataset  n_scorers  kendall_tau     lo     hi         best_by_acc        best_by_ask
+0        cider         20       -0.063 -0.147  0.000  LLM-ic:sample_yn@5    H7 LightGBM+LLM
+1  llm_chatbot         20       -0.090 -0.249  0.016      LLM-zs:logprob  LLM-zs:verbal_exp
+2   llm_health         20        0.053 -0.053  0.106  LLM-ic:sample_yn@5      H7 LogReg+LLM
+3     wu_iqbal         20        0.417  0.364  0.533     H7 LightGBM+LLM    H7 LightGBM+LLM
+
+Family A (baseline leaks more than ours; Holm):
+                tests  significant  mean_diff_pts
+baseline                                         
+chow_isotonic     280           23          -3.64
+conf_cutoff       280          107           0.70
+conformal_sets    280          110           1.05
+crc_decision      280          169           1.49
+fixed_band        280          150           4.15
+mondrian_sets     280          169           1.45
+sgr               280           16          -4.36
+
+Family B (valid alternative asks more than ours; Holm):
+               tests  significant  mean_diff_pts
+alternative                                     
+chow_isotonic    280          257          20.35
+ltt_user         280          231           6.77
+sgr              275          258          28.24
+
+Family C tail: 0/280 rejected; max tail 0.124
+Family C personas: false allow 0/560, false deny 0/560 rejected
+
+E1 price of the guarantee (crc_user Ask - oracle Ask, pts), by dataset and alpha:
+alpha        0.01  0.05  0.10  0.15
+dataset                            
+cider         NaN   5.0   4.0   4.0
+llm_chatbot   1.5   1.7   1.0   1.0
+llm_health    4.2   2.4   0.9   1.1
+wu_iqbal      NaN   8.9   5.7   5.1

@@ -1,0 +1,108 @@
+doc,item,printed,recomputed,ok
+20,§3 crc_user eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user eps=0.05 e2e holds,19.0,19.0,True
+20,§3 crc_user eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user eps=0.1 e2e holds,10.0,10.0,True
+20,§3 crc_user eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user eps=0.2 e2e holds,6.0,6.0,True
+20,§3 crc_user eps=0.2 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.05 e2e holds,24.0,24.0,True
+20,§3 crc_user_noisy eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.1 e2e holds,19.0,19.0,True
+20,§3 crc_user_noisy eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.2 e2e holds,14.0,14.0,True
+20,§3 crc_user_noisy eps=0.2 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.05 e2e holds,24.0,24.0,True
+20,§3 crc_user_noisy_hat10 eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.1 e2e holds,19.0,19.0,True
+20,§3 crc_user_noisy_hat10 eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.2 e2e holds,10.0,10.0,True
+20,§3 crc_user_noisy_hat10 eps=0.2 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.05 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.1 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.2 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.2 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.0 e2e holds,19.0,19.0,True
+20,§3 crc_decision eps=0.0 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.05 e2e holds,8.0,8.0,True
+20,§3 crc_decision eps=0.05 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.1 e2e holds,4.0,4.0,True
+20,§3 crc_decision eps=0.1 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.2 e2e holds,4.0,4.0,True
+20,§3 crc_decision eps=0.2 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.0 e2e holds,11.0,11.0,True
+20,§3 fixed_band eps=0.0 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.05 e2e holds,8.0,8.0,True
+20,§3 fixed_band eps=0.05 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.1 e2e holds,6.0,6.0,True
+20,§3 fixed_band eps=0.1 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.2 e2e holds,1.0,1.0,True
+20,§3 fixed_band eps=0.2 settings,28.0,28.0,True
+20,§3 plain excess mean eps=0.0,-2.0,-2.017,True
+20,§3 plain excess mean eps=0.05,0.2,0.2015,True
+20,§3 plain excess mean eps=0.1,2.4,2.4198,True
+20,§3 plain excess mean eps=0.2,6.9,6.8565,True
+20,§3 plain worst excess,18.6,18.613,True
+20,§3 noisy failures (eps>0),27.0,27.0,True
+20,§3 noisy failures that are infeasible,27.0,27.0,True
+20,§3 noisy holds (eps>0),57.0,57.0,True
+20,§3 noisy settings never at the floor,44.0,44.0,True
+20,§3 noisy holds where never at the floor,44.0,44.0,True
+20,§3 joint auto-decision FD excess mean eps=0.05,10.2,10.2497,True
+20,§3 joint end-to-end FD excess mean eps=0.05,12.6,12.6098,True
+20,§3 joint auto-decision FD excess mean eps=0.1,17.6,17.6024,True
+20,§3 joint end-to-end FD excess mean eps=0.1,21.8,21.8391,True
+20,§3 joint auto-decision FD excess mean eps=0.2,26.9,26.8675,True
+20,§3 joint end-to-end FD excess mean eps=0.2,34.4,34.3583,True
+20,§3 joint worst FD is 100%,100.0,100.0,True
+20,§3 joint worst on D4 at 1%,1.0,1.0,True
+20,§3 D4 calibration users,72.0,72.0,True
+20,§3 asks of the plain rule,50.1,50.1216,True
+20,§3 asks of joint at eps=20%,31.0,31.0414,True
+20,§3 asks of joint over eps=5-20%,36.0,36.0258,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.0 e2e FA,6.9,6.878,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.0 auto FD,19.8,19.832,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.0 ask,38.4,38.352,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.0 e2e FA,7.1,7.112,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.0 auto FD,18.1,18.101,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.0 ask,54.3,54.281,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.0 e2e FA,9.1,9.088,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.0 auto FD,20.3,20.339,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.0 ask,4.0,3.968,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.0 e2e FA,8.2,8.166,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.0 auto FD,21.4,21.431,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.0 ask,67.7,67.684,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.1 e2e FA,6.7,6.685,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.1 auto FD,19.8,19.832,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.1 ask,48.1,48.08,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.1 e2e FA,7.7,7.74,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.1 auto FD,18.1,18.101,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.1 ask,62.1,62.093,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.1 e2e FA,9.2,9.203,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.1 auto FD,20.3,20.339,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.1 ask,4.2,4.187,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.1 e2e FA,8.6,8.617,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.1 auto FD,21.4,21.431,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.1 ask,75.1,75.111,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.2 e2e FA,7.6,7.581,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.2 auto FD,20.8,20.816,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.2 ask,58.0,57.982,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.2 e2e FA,7.8,7.792,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.2 auto FD,32.9,32.947,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.2 ask,51.4,51.373,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.2 e2e FA,9.2,9.243,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.2 auto FD,20.3,20.339,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.2 ask,4.7,4.734,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.2 e2e FA,8.4,8.368,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.2 auto FD,54.6,54.605,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.2 ask,41.7,41.727,True
+20,§4.3 joint holds overall,112.0,112.0,True

@@ -1,0 +1,38 @@
+  cider        LLM-ic:logprob               16s
+  cider        LLM-ic:verbal_greedy         13s
+  cider        LLM-ic:verbal_exp            21s
+  cider        LLM-ic:sample_yn@5           13s
+  cider        LLM-ic:sample_yn@10          12s
+  cider        LLM-ic:sample_verbal@5       13s
+  cider        LLM-zs:logprob               15s
+  cider        LLM-zs:verbal_greedy         12s
+  cider        LLM-zs:verbal_exp            17s
+  cider        LLM-zs:sample_yn@5           11s
+  cider        LLM-zs:sample_yn@10          12s
+  cider        LLM-zs:sample_verbal@5       11s
+  llm_chatbot  LLM-ic:logprob               19s
+  llm_chatbot  LLM-ic:verbal_greedy         15s
+  llm_chatbot  LLM-ic:verbal_exp            18s
+  llm_chatbot  LLM-ic:sample_yn@5           14s
+  llm_chatbot  LLM-ic:sample_yn@10          14s
+  llm_chatbot  LLM-ic:sample_verbal@5       14s
+  llm_chatbot  LLM-zs:logprob               18s
+  llm_chatbot  LLM-zs:verbal_greedy         13s
+  llm_chatbot  LLM-zs:verbal_exp            17s
+  llm_chatbot  LLM-zs:sample_yn@5           13s
+  llm_chatbot  LLM-zs:sample_yn@10          14s
+  llm_chatbot  LLM-zs:sample_verbal@5       13s
+dataset                 cider  llm_chatbot  llm_health  wu_iqbal
+scorer                                                          
+LLM-ic:logprob          0.576        0.593       0.805     0.755
+LLM-ic:sample_verbal@5  0.583        0.597       0.760     0.731
+LLM-ic:sample_yn@10     0.532        0.531       0.780     0.672
+LLM-ic:sample_yn@5      0.528        0.528       0.773     0.651
+LLM-ic:verbal_exp       0.586        0.603       0.768     0.738
+LLM-ic:verbal_greedy    0.581        0.598       0.748     0.717
+LLM-zs:logprob          0.554        0.560       0.782     0.705
+LLM-zs:sample_verbal@5  0.551        0.561       0.737     0.654
+LLM-zs:sample_yn@10     0.510        0.500       0.759     0.512
+LLM-zs:sample_yn@5      0.508        0.500       0.752     0.511
+LLM-zs:verbal_exp       0.554        0.562       0.744     0.659
+LLM-zs:verbal_greedy    0.552        0.549       0.693     0.651

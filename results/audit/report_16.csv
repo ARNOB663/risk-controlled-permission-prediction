@@ -1,0 +1,86 @@
+doc,item,printed,recomputed,ok
+16,§2 crc_user settings,56.0,56.0,True
+16,§2 crc_user FA rejected,0.0,0.0,True
+16,§2 crc_user FD rejected,0.0,0.0,True
+16,§2 crc_user_tail settings,56.0,56.0,True
+16,§2 crc_user_tail FA rejected,0.0,0.0,True
+16,§2 crc_user_tail FD rejected,0.0,0.0,True
+16,§2 crc_user_group settings,56.0,56.0,True
+16,§2 crc_user_group FA rejected,0.0,0.0,True
+16,§2 crc_user_group FD rejected,0.0,0.0,True
+16,§2 ltt_user settings,56.0,56.0,True
+16,§2 ltt_user FA rejected,0.0,0.0,True
+16,§2 ltt_user FD rejected,0.0,0.0,True
+16,§2 chow_isotonic settings,56.0,56.0,True
+16,§2 chow_isotonic FA rejected,0.0,0.0,True
+16,§2 chow_isotonic FD rejected,0.0,0.0,True
+16,§2 sgr settings,56.0,56.0,True
+16,§2 sgr FA rejected,3.0,3.0,True
+16,§2 sgr FD rejected,0.0,0.0,True
+16,§2 crc_decision settings,56.0,56.0,True
+16,§2 crc_decision FA rejected,0.0,0.0,True
+16,§2 crc_decision FD rejected,12.0,12.0,True
+16,§2 mondrian_sets settings,56.0,56.0,True
+16,§2 mondrian_sets FA rejected,0.0,0.0,True
+16,§2 mondrian_sets FD rejected,12.0,12.0,True
+16,§2 crc_user_matchband settings,56.0,56.0,True
+16,§2 crc_user_matchband FA rejected,0.0,0.0,True
+16,§2 crc_user_matchband FD rejected,10.0,10.0,True
+16,§2 conf_cutoff settings,56.0,56.0,True
+16,§2 conf_cutoff FA rejected,11.0,11.0,True
+16,§2 conf_cutoff FD rejected,13.0,13.0,True
+16,§2 fixed_band settings,56.0,56.0,True
+16,§2 fixed_band FA rejected,22.0,22.0,True
+16,§2 fixed_band FD rejected,11.0,11.0,True
+16,§2 conformal_sets settings,56.0,56.0,True
+16,§2 conformal_sets FA rejected,26.0,26.0,True
+16,§2 conformal_sets FD rejected,13.0,13.0,True
+16,§2 sgr FA rejections on D1,3.0,3.0,True
+16,§2 crc_decision FD rejections on D4,12.0,12.0,True
+16,§2 mondrian_sets FD rejections on D4,12.0,12.0,True
+16,§2 ours smallest raw p FA,0.47,0.4678,True
+16,§2 ours smallest raw p FD,0.16,0.1629,True
+16,§2 naive raw p<0.05 FA settings,18.0,18.0,True
+16,§2 naive raw p<0.05 FA on D2,6.0,6.0,True
+16,§2 naive raw p<0.05 FA on D4,9.0,9.0,True
+16,§2 naive raw p<0.05 FA on D1,3.0,3.0,True
+16,§2 naive raw p<0.05 FA on D3,0.0,0.0,True
+16,§2 naive smallest raw p,0.0015,0.0015,True
+16,§2 naive smallest-p setting is D2,1.0,1.0,True
+16,§2 naive smallest-p excess (pts),6.7,6.7247,True
+16,§2 users per dataset [min],169.0,169.0,True
+16,§2 users per dataset [max],846.0,846.0,True
+16,H4 agreement 53/56,1.0,1.0,True
+16,H4 p = 4e-13,1.0,1.0,True
+16,§1 boot/split median,1.5,1.545,True
+16,§1 boot/split range [min],0.4,0.4319,True
+16,§1 boot/split range [max],2.1,2.1013,True
+16,§1 boot/seed median,1.45,1.4507,True
+16,§1 boot/seed range [min],0.2,0.2272,True
+16,§1 boot/seed range [max],4.9,4.9292,True
+16,Family A tests,392.0,392.0,True
+16,Family A conformal_sets significant,40.0,40.0,True
+16,Family A conformal_sets mean diff,5.9,5.8864,True
+16,Family A crc_decision significant,38.0,38.0,True
+16,Family A crc_decision mean diff,2.0,1.9766,True
+16,Family A mondrian_sets significant,38.0,38.0,True
+16,Family A mondrian_sets mean diff,1.9,1.8863,True
+16,Family A fixed_band significant,34.0,34.0,True
+16,Family A fixed_band mean diff,2.9,2.9348,True
+16,Family A conf_cutoff significant,20.0,20.0,True
+16,Family A conf_cutoff mean diff,-1.4,-1.398,True
+16,Family A sgr significant,10.0,10.0,True
+16,Family A sgr mean diff,-2.7,-2.7205,True
+16,Family A chow_isotonic significant,7.0,7.0,True
+16,Family A chow_isotonic mean diff,-3.9,-3.9031,True
+16,Family B sgr significant,53.0,53.0,True
+16,Family B sgr tests,53.0,53.0,True
+16,Family B sgr extra asks,32.7,32.6507,True
+16,Family B chow_isotonic significant,54.0,54.0,True
+16,Family B chow_isotonic tests,56.0,56.0,True
+16,Family B chow_isotonic extra asks,24.1,24.1233,True
+16,Family B ltt_user significant,51.0,51.0,True
+16,Family B ltt_user tests,56.0,56.0,True
+16,Family B ltt_user extra asks,9.2,9.1915,True
+16,Family C rejected,0.0,0.0,True
+16,Family C max tail (%),12.4,12.426,True

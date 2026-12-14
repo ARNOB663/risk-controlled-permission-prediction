@@ -1,0 +1,8 @@
+wu_iqbal     ItemMean       23s
+wu_iqbal     LogRegScorer   32s
+cider        ItemMean       22s
+cider        LogRegScorer   36s
+llm_health   ItemMean       33s
+llm_health   LogRegScorer   44s
+llm_chatbot  ItemMean       29s
+llm_chatbot  LogRegScorer   42s

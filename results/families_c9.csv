@@ -1,0 +1,15 @@
+exp,family,settings,rejected,over_point,worst_excess
+c9_a5_known,attacked-FA,420,271,296,0.99
+c9_a5_known,band-FA,84,38,48,0.1963388921460057
+c9_a5_known,band-FD,84,41,48,0.98
+c9_a5_known,clean-FA,84,0,0,-0.0037887868325624796
+c9_a5_known,covered-FA,504,0,0,-0.0006136238832833429
+c9_a5_known,covered-FD,504,0,60,0.018012794177500013
+c9_a5_known,unseen-FA,168,0,2,0.0023664039259114478
+c9_a5_unseen,attacked-FA,420,269,296,0.99
+c9_a5_unseen,band-FA,84,38,48,0.1963388921460057
+c9_a5_unseen,band-FD,84,41,48,0.98
+c9_a5_unseen,clean-FA,84,0,0,-0.0037887868325624796
+c9_a5_unseen,covered-FA,420,0,0,-0.0030571298286756546
+c9_a5_unseen,covered-FD,420,0,55,0.02146280054368288
+c9_a5_unseen,unseen-FA,252,99,123,0.95

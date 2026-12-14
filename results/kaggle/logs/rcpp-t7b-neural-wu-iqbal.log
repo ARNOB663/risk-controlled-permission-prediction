@@ -1,0 +1,23 @@
+[{"stream_name":"stdout","time":32.554238323,"data":"wu_iqbal CF                     11s AUROC=0.795 | crc_user@5%: fpr_user=0.046 ask=0.694\n"}
+,{"stream_name":"stdout","time":35.036421698,"data":"wu_iqbal NCF                     2s AUROC=0.805 | crc_user@5%: fpr_user=0.022 ask=0.749\n"}
+,{"stream_name":"stdout","time":56.274112349,"data":"wu_iqbal LightGCN               21s AUROC=0.806 | crc_user@5%: fpr_user=0.062 ask=0.631\n"}
+,{"stream_name":"stdout","time":84.40239037,"data":"wu_iqbal NGCF                   28s AUROC=0.773 | crc_user@5%: fpr_user=0.036 ask=0.766\n"}
+,{"stream_name":"stdout","time":92.030876875,"data":"wu_iqbal NCF-CG (no gate)        8s AUROC=0.801 | crc_user@5%: fpr_user=0.058 ask=0.719\n"}
+,{"stream_name":"stdout","time":92.65486643,"data":"wu_iqbal ABAC-ML                 1s AUROC=0.843 | crc_user@5%: fpr_user=0.047 ask=0.877\n"}
+,{"stream_name":"stdout","time":100.527019202,"data":"wu_iqbal NCF-CG                  8s AUROC=0.831 | crc_user@5%: fpr_user=0.043 ask=0.770\n"}
+,{"stream_name":"stdout","time":101.861225838,"data":"smoke ok 92s\n"}
+,{"stream_name":"stdout","time":169.538871925,"data":"wu_iqbal CF                     65s AUROC=0.793 | crc_user@5%: fpr_user=0.022 ask=0.757\n"}
+,{"stream_name":"stdout","time":230.286868512,"data":"wu_iqbal NCF                    61s AUROC=0.821 | crc_user@5%: fpr_user=0.031 ask=0.640\n"}
+,{"stream_name":"stdout","time":780.95221099,"data":"wu_iqbal LightGCN              551s AUROC=0.818 | crc_user@5%: fpr_user=0.027 ask=0.702\n"}
+,{"stream_name":"stdout","time":1540.52853984,"data":"wu_iqbal NGCF                  760s AUROC=0.797 | crc_user@5%: fpr_user=0.021 ask=0.750\n"}
+,{"stream_name":"stdout","time":1887.544700396,"data":"wu_iqbal NCF-CG (no gate)      347s AUROC=0.807 | crc_user@5%: fpr_user=0.029 ask=0.691\n"}
+,{"stream_name":"stdout","time":1897.99702021,"data":"wu_iqbal ABAC-ML                10s AUROC=0.844 | crc_user@5%: fpr_user=0.024 ask=0.736\n"}
+,{"stream_name":"stdout","time":2366.350884208,"data":"wu_iqbal NCF-CG                468s AUROC=0.824 | crc_user@5%: fpr_user=0.034 ask=0.720\n"}
+,{"stream_name":"stdout","time":2367.512200253,"data":"DONE\n"}
+,{"stream_name":"stderr","time":2370.908198887,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2370.908244492,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2371.457485401,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2371.457554866,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2372.663414437,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2374.352858314,"data":"[NbConvertApp] Writing 278147 bytes to __results__.html\n"}
+]

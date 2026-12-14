@@ -1,0 +1,6 @@
+  wu_iqbal     LogRegScorer   21s
+  wu_iqbal     LGBMScorer     27s
+  llm_health   LogRegScorer   22s
+  llm_health   LGBMScorer     26s
+  llm_chatbot  LogRegScorer   21s
+  llm_chatbot  LGBMScorer     26s

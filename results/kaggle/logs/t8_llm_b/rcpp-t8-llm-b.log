@@ -1,0 +1,12 @@
+[{"stream_name":"stderr","time":1.960695501,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1.961039345,"data":"  File \"/kaggle/src/script.py\", line 5, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1.961052674,"data":"    zipfile.ZipFile(glob.glob(\"/kaggle/input/**/repo.zip\", recursive=True)[0]).extractall(W)\n"}
+,{"stream_name":"stderr","time":1.961057389,"data":"                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\n"}
+,{"stream_name":"stderr","time":1.9610610579999999,"data":"IndexError: list index out of range\n"}
+,{"stream_name":"stderr","time":4.259488994,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4.259515351,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4.532461799,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4.53248516,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6.019672936,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6.883421579,"data":"[NbConvertApp] Writing 280676 bytes to __results__.html\n"}
+]

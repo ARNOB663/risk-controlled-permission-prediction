@@ -1,0 +1,38 @@
+  wu_iqbal     LLM-ic:logprob               12s
+  wu_iqbal     LLM-ic:verbal_greedy         10s
+  wu_iqbal     LLM-ic:verbal_exp            11s
+  wu_iqbal     LLM-ic:sample_yn@5           8s
+  wu_iqbal     LLM-ic:sample_yn@10          9s
+  wu_iqbal     LLM-ic:sample_verbal@5       9s
+  wu_iqbal     LLM-zs:logprob               9s
+  wu_iqbal     LLM-zs:verbal_greedy         9s
+  wu_iqbal     LLM-zs:verbal_exp            9s
+  wu_iqbal     LLM-zs:sample_yn@5           8s
+  wu_iqbal     LLM-zs:sample_yn@10          8s
+  wu_iqbal     LLM-zs:sample_verbal@5       8s
+  llm_health   LLM-ic:logprob               16s
+  llm_health   LLM-ic:verbal_greedy         15s
+  llm_health   LLM-ic:verbal_exp            20s
+  llm_health   LLM-ic:sample_yn@5           16s
+  llm_health   LLM-ic:sample_yn@10          15s
+  llm_health   LLM-ic:sample_verbal@5       14s
+  llm_health   LLM-zs:logprob               12s
+  llm_health   LLM-zs:verbal_greedy         11s
+  llm_health   LLM-zs:verbal_exp            12s
+  llm_health   LLM-zs:sample_yn@5           11s
+  llm_health   LLM-zs:sample_yn@10          11s
+  llm_health   LLM-zs:sample_verbal@5       11s
+dataset                 llm_health  wu_iqbal
+scorer                                      
+LLM-ic:logprob               0.805     0.755
+LLM-ic:sample_verbal@5       0.760     0.731
+LLM-ic:sample_yn@10          0.780     0.672
+LLM-ic:sample_yn@5           0.773     0.651
+LLM-ic:verbal_exp            0.768     0.738
+LLM-ic:verbal_greedy         0.748     0.717
+LLM-zs:logprob               0.782     0.705
+LLM-zs:sample_verbal@5       0.737     0.654
+LLM-zs:sample_yn@10          0.759     0.512
+LLM-zs:sample_yn@5           0.752     0.511
+LLM-zs:verbal_exp            0.744     0.659
+LLM-zs:verbal_greedy         0.693     0.651

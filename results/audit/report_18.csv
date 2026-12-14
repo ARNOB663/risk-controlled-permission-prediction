@@ -1,0 +1,110 @@
+doc,item,printed,recomputed,ok
+18,§2 crc_user D1 auto-allow on ask-me,17.2,17.1555,True
+18,§2 crc_user D1 false allow,7.0,6.9703,True
+18,§2 crc_user D1 ask rate,40.0,40.004,True
+18,§2 crc_user D3 auto-allow on ask-me,27.5,27.5075,True
+18,§2 crc_user D3 false allow,6.3,6.2994,True
+18,§2 crc_user D3 ask rate,28.7,28.7214,True
+18,§2 crc_user D4 auto-allow on ask-me,7.1,7.0971,True
+18,§2 crc_user D4 false allow,6.2,6.2406,True
+18,§2 crc_user D4 ask rate,75.9,75.9094,True
+18,"§2 crc_user D1 leak on 'No, but ask me'",12.0,12.0317,True
+18,§2 crc_user_consent@1 D1 auto-allow on ask-me,7.5,7.4623,True
+18,§2 crc_user_consent@1 D1 false allow,2.8,2.8362,True
+18,§2 crc_user_consent@1 D1 ask rate,52.7,52.6793,True
+18,§2 crc_user_consent@1 D3 auto-allow on ask-me,6.9,6.8929,True
+18,§2 crc_user_consent@1 D3 false allow,1.4,1.36,True
+18,§2 crc_user_consent@1 D3 ask rate,51.0,51.0328,True
+18,§2 crc_user_consent@1 D4 auto-allow on ask-me,5.8,5.7816,True
+18,§2 crc_user_consent@1 D4 false allow,5.1,5.0765,True
+18,§2 crc_user_consent@1 D4 ask rate,77.1,77.1351,True
+18,"§2 crc_user_consent@1 D1 leak on 'No, but ask me'",4.8,4.7665,True
+18,§2 crc_user_consent@2 D1 auto-allow on ask-me,15.3,15.3183,True
+18,§2 crc_user_consent@2 D1 false allow,6.3,6.2853,True
+18,§2 crc_user_consent@2 D1 ask rate,42.2,42.1817,True
+18,§2 crc_user_consent@2 D3 auto-allow on ask-me,14.5,14.5289,True
+18,§2 crc_user_consent@2 D3 false allow,3.2,3.1537,True
+18,§2 crc_user_consent@2 D3 ask rate,39.6,39.6223,True
+18,§2 crc_user_consent@2 D4 auto-allow on ask-me,7.1,7.0835,True
+18,§2 crc_user_consent@2 D4 false allow,6.2,6.2151,True
+18,§2 crc_user_consent@2 D4 ask rate,75.9,75.9309,True
+18,"§2 crc_user_consent@2 D1 leak on 'No, but ask me'",10.6,10.5845,True
+18,§2 ltt_user D1 auto-allow on ask-me,4.8,4.7903,True
+18,§2 ltt_user D1 false allow,1.8,1.8442,True
+18,§2 ltt_user D1 ask rate,57.6,57.5973,True
+18,§2 ltt_user D3 auto-allow on ask-me,18.0,17.9589,True
+18,§2 ltt_user D3 false allow,4.0,3.9781,True
+18,§2 ltt_user D3 ask rate,38.8,38.7707,True
+18,§2 ltt_user D4 auto-allow on ask-me,3.0,3.0181,True
+18,§2 ltt_user D4 false allow,2.7,2.7485,True
+18,§2 ltt_user D4 ask rate,79.5,79.5369,True
+18,"§2 ltt_user D1 leak on 'No, but ask me'",3.1,3.1157,True
+18,§2 crc_user_tail D1 auto-allow on ask-me,11.5,11.4562,True
+18,§2 crc_user_tail D1 false allow,4.5,4.4648,True
+18,§2 crc_user_tail D1 ask rate,47.0,46.9757,True
+18,§2 crc_user_tail D3 auto-allow on ask-me,14.7,14.7496,True
+18,§2 crc_user_tail D3 false allow,3.1,3.1235,True
+18,§2 crc_user_tail D3 ask rate,38.4,38.3757,True
+18,§2 crc_user_tail D4 auto-allow on ask-me,3.9,3.9489,True
+18,§2 crc_user_tail D4 false allow,3.7,3.6891,True
+18,§2 crc_user_tail D4 ask rate,78.6,78.5772,True
+18,"§2 crc_user_tail D1 leak on 'No, but ask me'",7.6,7.6445,True
+18,§2 crc_decision D1 auto-allow on ask-me,27.5,27.481,True
+18,§2 crc_decision D1 false allow,11.9,11.8915,True
+18,§2 crc_decision D1 ask rate,22.9,22.8842,True
+18,§2 crc_decision D3 auto-allow on ask-me,22.1,22.134,True
+18,§2 crc_decision D3 false allow,4.9,4.8552,True
+18,§2 crc_decision D3 ask rate,32.0,31.9732,True
+18,§2 crc_decision D4 auto-allow on ask-me,11.5,11.4556,True
+18,§2 crc_decision D4 false allow,9.9,9.9187,True
+18,§2 crc_decision D4 ask rate,59.3,59.2794,True
+18,"§2 crc_decision D1 leak on 'No, but ask me'",19.4,19.3622,True
+18,§2 fixed_band D1 auto-allow on ask-me,48.8,48.815,True
+18,§2 fixed_band D1 false allow,24.0,24.011,True
+18,§2 fixed_band D1 ask rate,22.9,22.9075,True
+18,§2 fixed_band D3 auto-allow on ask-me,44.5,44.529,True
+18,§2 fixed_band D3 false allow,10.7,10.6575,True
+18,§2 fixed_band D3 ask rate,26.0,26.033,True
+18,§2 fixed_band D4 auto-allow on ask-me,3.8,3.8395,True
+18,§2 fixed_band D4 false allow,3.2,3.2445,True
+18,§2 fixed_band D4 ask rate,59.3,59.2755,True
+18,"§2 fixed_band D1 leak on 'No, but ask me'",36.5,36.469,True
+18,§2 conformal_sets D1 auto-allow on ask-me,48.1,48.0542,True
+18,§2 conformal_sets D1 false allow,24.4,24.3767,True
+18,§2 conformal_sets D1 ask rate,24.2,24.2102,True
+18,§2 conformal_sets D3 auto-allow on ask-me,38.3,38.3006,True
+18,§2 conformal_sets D3 false allow,10.3,10.264,True
+18,§2 conformal_sets D3 ask rate,35.2,35.2054,True
+18,§2 conformal_sets D4 auto-allow on ask-me,3.4,3.3619,True
+18,§2 conformal_sets D4 false allow,3.0,2.98,True
+18,§2 conformal_sets D4 ask rate,64.5,64.4639,True
+18,"§2 conformal_sets D1 leak on 'No, but ask me'",36.1,36.0628,True
+18,§2 chow_isotonic D1 auto-allow on ask-me,21.9,21.852,True
+18,§2 chow_isotonic D1 false allow,9.2,9.2255,True
+18,§2 chow_isotonic D1 ask rate,58.2,58.1605,True
+18,§2 chow_isotonic D3 auto-allow on ask-me,14.8,14.8106,True
+18,§2 chow_isotonic D3 false allow,3.1,3.1399,True
+18,§2 chow_isotonic D3 ask rate,62.0,61.9991,True
+18,§2 chow_isotonic D4 auto-allow on ask-me,0.1,0.102,True
+18,§2 chow_isotonic D4 false allow,0.1,0.081,True
+18,§2 chow_isotonic D4 ask rate,83.7,83.7431,True
+18,"§2 chow_isotonic D1 leak on 'No, but ask me'",15.2,15.1752,True
+18,§2 sgr D1 auto-allow on ask-me,24.6,24.622,True
+18,§2 sgr D1 false allow,11.7,11.6988,True
+18,§2 sgr D1 ask rate,59.6,59.5592,True
+18,§2 sgr D3 auto-allow on ask-me,20.8,20.7654,True
+18,§2 sgr D3 false allow,5.2,5.1576,True
+18,§2 sgr D3 ask rate,63.6,63.6143,True
+18,§2 sgr D4 auto-allow on ask-me,0.0,0.0061,True
+18,§2 sgr D4 false allow,0.0,0.019,True
+18,§2 sgr D4 ask rate,99.3,99.3076,True
+18,"§2 sgr D1 leak on 'No, but ask me'",17.8,17.8367,True
+18,§2 consent settings,44.0,44.0,True
+18,§2 consent holds,44.0,44.0,True
+18,§2 consent FA holds,44.0,44.0,True
+18,§2 price kappa=1alpha D4,1.2,1.2257,True
+18,§2 price kappa=1alpha D1,12.7,12.6753,True
+18,§2 price kappa=1alpha D3,22.3,22.3114,True
+18,§2 price kappa=2alpha D4,0.0,0.0215,True
+18,§2 price kappa=2alpha D1,2.2,2.1777,True
+18,§2 price kappa=2alpha D3,10.9,10.9009,True

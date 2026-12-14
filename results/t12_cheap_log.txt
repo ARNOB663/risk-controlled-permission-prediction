@@ -1,0 +1,16 @@
+wu_iqbal ItemMean                       23s AUROC=0.758 crc_user@5%: fpr_user=0.026 ask=0.689
+wu_iqbal UserItemLogit                  26s AUROC=0.859 crc_user@5%: fpr_user=0.018 ask=0.696
+wu_iqbal LogRegScorer                   33s AUROC=0.852 crc_user@5%: fpr_user=0.021 ask=0.677
+wu_iqbal LGBMScorer                     42s AUROC=0.861 crc_user@5%: fpr_user=0.025 ask=0.667
+cider ItemMean                       22s AUROC=0.649 crc_user@5%: fpr_user=0.017 ask=0.863
+cider UserItemLogit                  26s AUROC=0.668 crc_user@5%: fpr_user=0.038 ask=0.829
+cider LogRegScorer                   41s AUROC=0.733 crc_user@5%: fpr_user=0.026 ask=0.760
+cider LGBMScorer                     48s AUROC=0.728 crc_user@5%: fpr_user=0.025 ask=0.749
+llm_health ItemMean                       32s AUROC=0.845 crc_user@5%: fpr_user=0.042 ask=0.418
+llm_health UserItemLogit                  34s AUROC=0.873 crc_user@5%: fpr_user=0.044 ask=0.337
+llm_health LogRegScorer                   40s AUROC=0.882 crc_user@5%: fpr_user=0.044 ask=0.327
+llm_health LGBMScorer                     48s AUROC=0.877 crc_user@5%: fpr_user=0.043 ask=0.342
+llm_chatbot ItemMean                       27s AUROC=0.502 crc_user@5%: fpr_user=0.014 ask=0.949
+llm_chatbot UserItemLogit                  31s AUROC=0.689 crc_user@5%: fpr_user=0.039 ask=0.864
+llm_chatbot LogRegScorer                   37s AUROC=0.702 crc_user@5%: fpr_user=0.034 ask=0.856
+llm_chatbot LGBMScorer                     48s AUROC=0.683 crc_user@5%: fpr_user=0.041 ask=0.851

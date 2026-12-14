@@ -1,0 +1,40 @@
+doc,item,printed,recomputed,ok
+25,§2 ask diff D1 K=2,12.1,12.069,True
+25,§2 ask diff D1 K=3,16.1,16.1457,True
+25,§2 ask diff D1 K=5,23.2,23.2376,True
+25,§2 ask diff D2 K=2,4.6,4.5608,True
+25,§2 ask diff D2 K=3,10.5,10.4817,True
+25,§2 ask diff D2 K=5,19.5,19.4926,True
+25,§2 ask diff D3 K=2,2.4,2.3846,True
+25,§2 ask diff D4 K=2,2.5,2.5395,True
+25,§2 ask diff D4 K=3,2.8,2.8111,True
+25,§2 ask diff D4 K=5,4.8,4.8073,True
+25,§2 ask diff range D1 K=2 [min],5.8,5.8352,True
+25,§2 ask diff range D1 K=2 [max],19.9,19.9361,True
+25,§2 ask diff range D2 K=2 [min],-3.6,-3.6476,True
+25,§2 ask diff range D2 K=2 [max],7.9,7.8935,True
+25,§2 ask diff range D3 K=2 [min],-1.9,-1.86,True
+25,§2 ask diff range D3 K=2 [max],4.7,4.7346,True
+25,§2 per-bucket worst-bucket max excess (pts),-0.6,-0.5708,True
+25,§2 pooled worst-bucket mean excess K=2,2.1,2.1196,True
+25,§2 pooled worst-bucket max excess K=2,13.2,13.2142,True
+25,§2 pooled worst-bucket mean excess K=3,3.6,3.5772,True
+25,§2 pooled worst-bucket max excess K=3,23.7,23.678,True
+25,§2 pooled worst-bucket mean excess K=5,6.3,6.2994,True
+25,§2 pooled worst-bucket max excess K=5,45.1,45.0961,True
+25,§2 pooled K=3 D2 UserItemLogit bucket 0,0.0,0.0,True
+25,§2 pooled K=3 D2 UserItemLogit bucket 1,0.0,0.0,True
+25,§2 pooled K=3 D2 UserItemLogit bucket 2,25.6,25.6376,True
+25,§2 pooled K=3 D2 LogRegScorer bucket 0,1.4,1.3787,True
+25,§2 pooled K=3 D2 LogRegScorer bucket 1,6.6,6.6376,True
+25,§2 pooled K=3 D2 LogRegScorer bucket 2,11.8,11.7642,True
+25,§2 D4 strictest third [min],0.0,0.0,True
+25,§2 D4 strictest third [max],0.8,0.7896,True
+25,§2 D4 middle third [min],0.0,0.0,True
+25,§2 D4 middle third [max],1.7,1.691,True
+25,§2 D4 most permissive third [min],19.4,19.4459,True
+25,§2 D4 most permissive third [max],20.4,20.3772,True
+25,§2 D3 ItemMean strict half,21.5,21.5359,True
+25,§2 D3 LLM-zs strict half,20.2,20.2095,True
+25,§2 D3 ItemMean permissive half,6.6,6.6063,True
+25,§2 D3 LLM-zs permissive half,7.0,7.037,True

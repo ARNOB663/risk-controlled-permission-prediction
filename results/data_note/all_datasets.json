@@ -1,0 +1,317 @@
+{
+  "wu_iqbal": {
+    "users": 181,
+    "decisions_all": 14727,
+    "decisions_binary": 7563,
+    "items": 373,
+    "label_share": {
+      "ask": 0.4865,
+      "allow": 0.3561,
+      "deny": 0.1575
+    },
+    "binary_per_user": {
+      "p0": 6.0,
+      "p10": 15.0,
+      "p50": 40.0,
+      "p90": 71.0,
+      "p100": 89.0
+    },
+    "denies_per_user": {
+      "p0": 0.0,
+      "p10": 1.0,
+      "p50": 9.0,
+      "p90": 27.0,
+      "p100": 83.0
+    },
+    "deny_rate_per_user": {
+      "p0": 0.0,
+      "p10": 0.02,
+      "p50": 0.246,
+      "p90": 0.975,
+      "p100": 1.0
+    },
+    "users_with_binary": 181,
+    "users_zero_deny": 17,
+    "users_all_deny": 17,
+    "users_with_deny": 164,
+    "ask_share_per_user": {
+      "p0": 0.0,
+      "p10": 0.099,
+      "p50": 0.516,
+      "p90": 0.795,
+      "p100": 0.934
+    },
+    "users_per_item_mean": 39.48,
+    "loo_acc_item_mean": 0.7619,
+    "loo_acc_user_mean": 0.8252,
+    "majority_acc": 0.6934,
+    "groups": {
+      "other": {
+        "decisions": 5544,
+        "deny_rate": 0.206,
+        "users": 181,
+        "users_with_deny": 134
+      },
+      "sensitive": {
+        "decisions": 857,
+        "deny_rate": 0.4737,
+        "users": 158,
+        "users_with_deny": 107
+      },
+      "unnecessary": {
+        "decisions": 1162,
+        "deny_rate": 0.6635,
+        "users": 177,
+        "users_with_deny": 145
+      }
+    },
+    "min_alpha_cal30": 0.025,
+    "min_alpha_cal30_by_group": {
+      "other": 0.0303,
+      "sensitive": 0.0385,
+      "unnecessary": 0.0286
+    },
+    "min_alpha_cal50": 0.0152,
+    "min_alpha_cal50_by_group": {
+      "other": 0.0185,
+      "sensitive": 0.0233,
+      "unnecessary": 0.0169
+    }
+  },
+  "cider": {
+    "users": 169,
+    "decisions_all": 14850,
+    "decisions_binary": 14850,
+    "items": 2880,
+    "label_share": {
+      "deny": 0.5011,
+      "allow": 0.4989
+    },
+    "binary_per_user": {
+      "p0": 72.0,
+      "p10": 81.0,
+      "p50": 90.0,
+      "p90": 90.0,
+      "p100": 90.0
+    },
+    "denies_per_user": {
+      "p0": 5.0,
+      "p10": 21.8,
+      "p50": 45.0,
+      "p90": 64.4,
+      "p100": 86.0
+    },
+    "deny_rate_per_user": {
+      "p0": 0.062,
+      "p10": 0.253,
+      "p50": 0.5,
+      "p90": 0.738,
+      "p100": 0.975
+    },
+    "users_with_binary": 169,
+    "users_zero_deny": 0,
+    "users_all_deny": 0,
+    "users_with_deny": 169,
+    "ask_share_per_user": {
+      "p0": 0.0,
+      "p10": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "p100": 0.0
+    },
+    "users_per_item_mean": 5.16,
+    "loo_acc_item_mean": 0.6245,
+    "loo_acc_user_mean": 0.6318,
+    "majority_acc": 0.5011,
+    "groups": {
+      "close_network": {
+        "decisions": 5490,
+        "deny_rate": 0.4712,
+        "users": 167,
+        "users_with_deny": 160
+      },
+      "professional_or_role_based_network": {
+        "decisions": 4455,
+        "deny_rate": 0.5163,
+        "users": 167,
+        "users_with_deny": 160
+      },
+      "public_network": {
+        "decisions": 4905,
+        "deny_rate": 0.5209,
+        "users": 164,
+        "users_with_deny": 160
+      }
+    },
+    "min_alpha_cal30": 0.0244,
+    "min_alpha_cal30_by_group": {
+      "close_network": 0.0256,
+      "professional_or_role_based_network": 0.0256,
+      "public_network": 0.0256
+    },
+    "min_alpha_cal50": 0.0147,
+    "min_alpha_cal50_by_group": {
+      "close_network": 0.0154,
+      "professional_or_role_based_network": 0.0154,
+      "public_network": 0.0154
+    }
+  },
+  "llm_health": {
+    "users": 846,
+    "decisions_all": 10148,
+    "decisions_binary": 8345,
+    "items": 56,
+    "label_share": {
+      "allow": 0.5937,
+      "deny": 0.2286,
+      "ask": 0.1777
+    },
+    "binary_per_user": {
+      "p0": 1.0,
+      "p10": 7.0,
+      "p50": 10.0,
+      "p90": 12.0,
+      "p100": 13.0
+    },
+    "denies_per_user": {
+      "p0": 0.0,
+      "p10": 0.0,
+      "p50": 2.0,
+      "p90": 6.0,
+      "p100": 12.0
+    },
+    "deny_rate_per_user": {
+      "p0": 0.0,
+      "p10": 0.0,
+      "p50": 0.231,
+      "p90": 0.631,
+      "p100": 1.0
+    },
+    "users_with_binary": 846,
+    "users_zero_deny": 115,
+    "users_all_deny": 9,
+    "users_with_deny": 731,
+    "ask_share_per_user": {
+      "p0": 0.0,
+      "p10": 0.0,
+      "p50": 0.154,
+      "p90": 0.385,
+      "p100": 0.909
+    },
+    "users_per_item_mean": 181.21,
+    "loo_acc_item_mean": 0.8373,
+    "loo_acc_user_mean": 0.753,
+    "majority_acc": 0.722,
+    "groups": {
+      "basic": {
+        "decisions": 2140,
+        "deny_rate": 0.2668,
+        "users": 215,
+        "users_with_deny": 178
+      },
+      "lifestyle": {
+        "decisions": 2121,
+        "deny_rate": 0.2768,
+        "users": 214,
+        "users_with_deny": 182
+      },
+      "medical": {
+        "decisions": 1952,
+        "deny_rate": 0.2628,
+        "users": 197,
+        "users_with_deny": 174
+      },
+      "mental_health": {
+        "decisions": 2132,
+        "deny_rate": 0.3044,
+        "users": 220,
+        "users_with_deny": 197
+      }
+    },
+    "min_alpha_cal30": 0.0057,
+    "min_alpha_cal30_by_group": {
+      "basic": 0.0233,
+      "lifestyle": 0.0227,
+      "medical": 0.0238,
+      "mental_health": 0.0208
+    },
+    "min_alpha_cal50": 0.0034,
+    "min_alpha_cal50_by_group": {
+      "basic": 0.0139,
+      "lifestyle": 0.0137,
+      "medical": 0.0143,
+      "mental_health": 0.0127
+    }
+  },
+  "llm_chatbot": {
+    "users": 300,
+    "decisions_all": 8989,
+    "decisions_binary": 7929,
+    "items": 5975,
+    "label_share": {
+      "deny": 0.5775,
+      "allow": 0.3046,
+      "ask": 0.1179
+    },
+    "binary_per_user": {
+      "p0": 5.0,
+      "p10": 20.0,
+      "p50": 28.0,
+      "p90": 30.0,
+      "p100": 30.0
+    },
+    "denies_per_user": {
+      "p0": 1.0,
+      "p10": 7.9,
+      "p50": 17.0,
+      "p90": 28.0,
+      "p100": 29.0
+    },
+    "deny_rate_per_user": {
+      "p0": 0.042,
+      "p10": 0.31,
+      "p50": 0.687,
+      "p90": 0.964,
+      "p100": 0.967
+    },
+    "users_with_binary": 300,
+    "users_zero_deny": 0,
+    "users_all_deny": 0,
+    "users_with_deny": 300,
+    "ask_share_per_user": {
+      "p0": 0.0,
+      "p10": 0.0,
+      "p50": 0.067,
+      "p90": 0.333,
+      "p100": 0.833
+    },
+    "users_per_item_mean": 1.5,
+    "loo_acc_item_mean": 0.5355,
+    "loo_acc_user_mean": 0.7217,
+    "majority_acc": 0.6547,
+    "groups": {
+      "identifiable": {
+        "decisions": 1992,
+        "deny_rate": 0.6898,
+        "users": 299,
+        "users_with_deny": 288
+      },
+      "other": {
+        "decisions": 5937,
+        "deny_rate": 0.6429,
+        "users": 300,
+        "users_with_deny": 299
+      }
+    },
+    "min_alpha_cal30": 0.0137,
+    "min_alpha_cal30_by_group": {
+      "identifiable": 0.0143,
+      "other": 0.0139
+    },
+    "min_alpha_cal50": 0.0083,
+    "min_alpha_cal50_by_group": {
+      "identifiable": 0.0086,
+      "other": 0.0083
+    }
+  }
+}

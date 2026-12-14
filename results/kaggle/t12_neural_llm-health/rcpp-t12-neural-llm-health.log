@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":28.298916178,"data":"llm_health CF                             13s AUROC=0.855 crc_user@5%: fpr_user=0.040 ask=0.385\n"}
+,{"stream_name":"stdout","time":32.781994454,"data":"llm_health NCF                             4s AUROC=0.865 crc_user@5%: fpr_user=0.043 ask=0.372\n"}
+,{"stream_name":"stdout","time":65.633950034,"data":"llm_health LightGCN                       33s AUROC=0.862 crc_user@5%: fpr_user=0.041 ask=0.394\n"}
+,{"stream_name":"stdout","time":104.064115246,"data":"llm_health NGCF                           38s AUROC=0.869 crc_user@5%: fpr_user=0.044 ask=0.351\n"}
+,{"stream_name":"stdout","time":112.194731141,"data":"llm_health NCF-CG (no gate)                8s AUROC=0.846 crc_user@5%: fpr_user=0.054 ask=0.420\n"}
+,{"stream_name":"stdout","time":113.652908789,"data":"smoke ok 109s\n"}
+,{"stream_name":"stdout","time":244.273771986,"data":"llm_health CF                            127s AUROC=0.852 crc_user@5%: fpr_user=0.043 ask=0.433\n"}
+,{"stream_name":"stdout","time":344.268532162,"data":"llm_health NCF                           100s AUROC=0.863 crc_user@5%: fpr_user=0.045 ask=0.395\n"}
+,{"stream_name":"stdout","time":1047.680313906,"data":"llm_health LightGCN                      703s AUROC=0.868 crc_user@5%: fpr_user=0.043 ask=0.378\n"}
+,{"stream_name":"stdout","time":1779.498300144,"data":"llm_health NGCF                          732s AUROC=0.866 crc_user@5%: fpr_user=0.043 ask=0.379\n"}
+,{"stream_name":"stdout","time":1940.759265073,"data":"llm_health NCF-CG (no gate)              161s AUROC=0.847 crc_user@5%: fpr_user=0.044 ask=0.452\n"}
+,{"stream_name":"stdout","time":1942.889815302,"data":"DONE 1938s\n"}
+,{"stream_name":"stderr","time":1946.120792974,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1946.120832468,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1946.498730379,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1946.498768553,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1947.547907131,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1948.946115763,"data":"[NbConvertApp] Writing 279397 bytes to __results__.html\n"}
+]

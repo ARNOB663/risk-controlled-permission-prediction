@@ -1,0 +1,14 @@
+2026-11-27 22:38:06 queue t16: 32 runs, model F:/models/olmo2-7b-instruct, quant nf4, batch 16
+2026-11-27 22:38:06 start wu_iqbal/zs
+2026-11-27 22:38:42     [check] reuse vs full max |dp| over candidate tokens = 1.18e-02
+2026-11-27 22:38:42     [wu_iqbal/zs] mode=reuse
+2026-11-27 22:39:05       256/306 prompts, 0.4 min, eta 0.1 min, prefix 76 tok
+2026-11-27 22:39:10       306/306 prompts, 0.5 min, eta 0.0 min, prefix 76 tok
+2026-11-27 22:39:10     wrote data\processed\llm_cache_olmo\wu_iqbal_zs.parquet (306 rows) in 0.5 min
+2026-11-27 22:39:12 ok wu_iqbal/zs in 1.1 min
+2026-11-27 22:39:12 start wu_iqbal/ic
+2026-11-27 22:39:52     [check] reuse vs full max |dp| over candidate tokens = 2.93e-02
+2026-11-27 22:39:52     [wu_iqbal/ic] mode=full
+2026-11-27 22:40:43       72/11311 prompts, 0.9 min, eta 133.2 min, prefix 780 tok
+2026-11-27 23:01:33       1357/11311 prompts, 21.7 min, eta 159.1 min, prefix 1253 tok
+2026-11-27 23:23:28       2600/11311 prompts, 43.6 min, eta 146.1 min, prefix 918 tok

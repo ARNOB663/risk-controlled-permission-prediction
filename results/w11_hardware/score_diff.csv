@@ -1,0 +1,4 @@
+dataset,variant,mean_abs,p99,max
+wu_iqbal,ic,0.0589,0.348,0.6367
+wu_iqbal,zs,0.0535,0.2011,0.2102
+llm_health,zs,0.0629,0.2067,0.2087

@@ -1,0 +1,107 @@
+doc,item,printed,recomputed,ok
+19,§2 settings (first run),300.0,300.0,True
+19,§2 FA holds,300.0,300.0,True
+19,§2 FD holds,297.0,297.0,True
+19,§2 worst FD excess (pts),2.3,2.25,True
+19,§2 worst FD at D3 k=0,1.0,1.0,True
+19,§2 ask@10% D1 ItemMean k=0,41.2,41.2,True
+19,§2 ask@10% D1 ItemMean k=2,41.2,41.17,True
+19,§2 ask@10% D1 ItemMean k=5,41.3,41.26,True
+19,§2 ask@10% D1 ItemMean k=10,40.9,40.94,True
+19,§2 ask@10% D1 LogReg (no prior) k=0,52.4,52.38,True
+19,§2 ask@10% D1 LogReg (no prior) k=2,47.8,47.84,True
+19,§2 ask@10% D1 LogReg (no prior) k=5,44.8,44.81,True
+19,§2 ask@10% D1 LogReg (no prior) k=10,38.5,38.5,True
+19,§2 ask@10% D1 LogReg + attitude prior k=0,50.8,50.78,True
+19,§2 ask@10% D1 LogReg + attitude prior k=2,46.3,46.29,True
+19,§2 ask@10% D1 LogReg + attitude prior k=5,42.6,42.65,True
+19,§2 ask@10% D1 LogReg + attitude prior k=10,37.5,37.52,True
+19,§2 ask@10% D1 LightGBM (no prior) k=0,46.0,46.01,True
+19,§2 ask@10% D1 LightGBM (no prior) k=2,47.8,47.81,True
+19,§2 ask@10% D1 LightGBM (no prior) k=5,44.6,44.63,True
+19,§2 ask@10% D1 LightGBM (no prior) k=10,34.4,34.36,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=0,50.3,50.26,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=2,49.0,48.96,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=5,41.7,41.71,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=10,33.9,33.94,True
+19,§2 ask@10% D2 ItemMean k=0,68.6,68.61,True
+19,§2 ask@10% D2 ItemMean k=1,66.0,66.03,True
+19,§2 ask@10% D2 ItemMean k=2,63.9,63.93,True
+19,§2 ask@10% D2 ItemMean k=4,61.2,61.2,True
+19,§2 ask@10% D2 LogReg + attitude prior k=0,51.9,51.9,True
+19,§2 ask@10% D2 LogReg + attitude prior k=1,51.6,51.58,True
+19,§2 ask@10% D2 LogReg + attitude prior k=2,52.9,52.91,True
+19,§2 ask@10% D2 LogReg + attitude prior k=4,54.2,54.16,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=0,53.0,53.01,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=1,50.9,50.9,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=2,51.0,50.97,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=4,54.3,54.27,True
+19,§2 ask@10% D3 ItemMean k=0,13.4,13.4,True
+19,§2 ask@10% D3 ItemMean k=1,13.4,13.4,True
+19,§2 ask@10% D3 ItemMean k=2,13.5,13.47,True
+19,§2 ask@10% D3 ItemMean k=5,13.4,13.4,True
+19,§2 ask@10% D3 LogReg (no prior) k=0,15.9,15.93,True
+19,§2 ask@10% D3 LogReg (no prior) k=1,5.1,5.11,True
+19,§2 ask@10% D3 LogReg (no prior) k=2,5.2,5.25,True
+19,§2 ask@10% D3 LogReg (no prior) k=5,3.0,3.03,True
+19,§2 ask@10% D3 LogReg + attitude prior k=0,8.2,8.18,True
+19,§2 ask@10% D3 LogReg + attitude prior k=1,4.9,4.89,True
+19,§2 ask@10% D3 LogReg + attitude prior k=2,5.7,5.74,True
+19,§2 ask@10% D3 LogReg + attitude prior k=5,4.7,4.69,True
+19,§2 ask@10% D4 ItemMean k=0,91.4,91.35,True
+19,§2 ask@10% D4 ItemMean k=2,92.1,92.11,True
+19,§2 ask@10% D4 ItemMean k=5,92.5,92.53,True
+19,§2 ask@10% D4 ItemMean k=10,94.4,94.39,True
+19,§2 ask@10% D4 ItemMean k=15,93.4,93.37,True
+19,§2 ask@10% D4 LogReg (no prior) k=0,70.3,70.29,True
+19,§2 ask@10% D4 LogReg (no prior) k=2,70.3,70.28,True
+19,§2 ask@10% D4 LogReg (no prior) k=5,67.9,67.87,True
+19,§2 ask@10% D4 LogReg (no prior) k=10,67.5,67.49,True
+19,§2 ask@10% D4 LogReg (no prior) k=15,67.4,67.4,True
+19,§2 ask@10% D4 LogReg + attitude prior k=0,70.6,70.65,True
+19,§2 ask@10% D4 LogReg + attitude prior k=2,69.0,69.03,True
+19,§2 ask@10% D4 LogReg + attitude prior k=5,67.6,67.63,True
+19,§2 ask@10% D4 LogReg + attitude prior k=10,66.8,66.78,True
+19,§2 ask@10% D4 LogReg + attitude prior k=15,67.0,66.95,True
+19,§2 AUROC D1 k=0 learned [min],0.72,0.72,True
+19,§2 AUROC D1 k=0 learned [max],0.76,0.762,True
+19,§2 AUROC D1 k=10 learned [min],0.85,0.8548,True
+19,§2 AUROC D1 k=10 learned [max],0.87,0.8675,True
+19,§2 AUROC D3 k=0 learned [min],0.82,0.8234,True
+19,§2 AUROC D3 k=0 learned [max],0.85,0.8537,True
+19,§2 AUROC D3 k=5 learned [min],0.89,0.8859,True
+19,§2 AUROC D3 k=5 learned [max],0.9,0.9012,True
+19,§2 AUROC D4 k=0 learned [min],0.53,0.528,True
+19,§2 AUROC D4 k=0 learned [max],0.62,0.6151,True
+19,§2 AUROC D4 k=15 learned [min],0.7,0.7042,True
+19,§2 AUROC D4 k=15 learned [max],0.73,0.7321,True
+19,§2 AUROC D2 k=0 learned [min],0.7,0.699,True
+19,§2 AUROC D2 k=0 learned [max],0.7,0.7008,True
+19,§2 AUROC D2 k=4 learned [min],0.73,0.7287,True
+19,§2 AUROC D2 k=4 learned [max],0.74,0.7353,True
+19,§2 D4 LogReg AUROC k=0 no prior,0.536,0.5363,True
+19,§2 D4 LogReg AUROC k=0 + prior,0.615,0.6151,True
+19,§2 D3 LogReg AUROC k=0 no prior,0.823,0.8234,True
+19,§2 D3 LogReg AUROC k=0 + prior,0.854,0.8537,True
+19,§3.5 D1 k=0 LightGBM+prior AUROC,0.762,0.762,True
+19,§3.5 D1 k=0 item mean AUROC,0.753,0.753,True
+19,§3.5 D1 k=0 LightGBM+prior asks more than item mean (pts),9.0,9.06,True
+19,§3.5 D1 k=0 highest AUROC is LightGBM+prior,1.0,1.0,True
+19,§3b D1 item mean k=0,41.2,41.2,True
+19,§3b D1 best learned k=0,46.0,46.01,True
+19,§3b D1 LLM zs k=0,54.4,54.43,True
+19,§3b D2 item mean k=0,68.6,68.61,True
+19,§3b D2 best learned k=0,51.6,51.61,True
+19,§3b D2 LLM zs k=0,70.6,70.65,True
+19,§3b D3 item mean k=0,13.4,13.4,True
+19,§3b D3 best learned k=0,8.2,8.18,True
+19,§3b D3 LLM zs k=0,11.6,11.64,True
+19,§3b D4 item mean k=0,91.4,91.35,True
+19,§3b D4 best learned k=0,70.2,70.15,True
+19,§3b D4 LLM zs k=0,69.3,69.35,True
+19,§3b D4 item mean AUROC,0.5,0.5031,True
+19,§3b D4 LLM AUROC,0.54,0.5418,True
+19,§3b LLM FA max excess (pts),-0.5,-0.47,True
+19,§3b LLM FD max excess (pts),0.2,0.17,True
+19,§3b D1/D2 LLM gap to best alternative [min],13.0,13.23,True
+19,§3b D1/D2 LLM gap to best alternative [max],19.0,19.04,True

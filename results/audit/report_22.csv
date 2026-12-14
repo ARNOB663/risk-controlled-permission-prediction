@@ -1,0 +1,51 @@
+doc,item,printed,recomputed,ok
+22,§2 crc settings,112.0,112.0,True
+22,§2 crc FA holds,112.0,112.0,True
+22,§2 crc budget holds,112.0,112.0,True
+22,§2 firstcome settings,112.0,112.0,True
+22,§2 firstcome FA holds,112.0,112.0,True
+22,§2 firstcome budget holds,112.0,112.0,True
+22,§2 unconstrained FD D1,19.8,19.832,True
+22,§2 unconstrained FD D2,18.1,18.101,True
+22,§2 unconstrained FD D3,20.3,20.339,True
+22,§2 unconstrained FD D4,21.4,21.431,True
+22,§2 FD ours D1 B=0.1,55.0,55.017,True
+22,§2 FD first-come D1 B=0.1,56.2,56.24,True
+22,§2 FD ours D1 B=0.2,41.7,41.724,True
+22,§2 FD first-come D1 B=0.2,46.0,45.963,True
+22,§2 FD ours D1 B=0.3,29.8,29.765,True
+22,§2 FD first-come D1 B=0.3,37.6,37.591,True
+22,§2 FD ours D1 B=0.5,20.0,19.971,True
+22,§2 FD first-come D1 B=0.5,24.8,24.839,True
+22,§2 FD ours D2 B=0.1,71.9,71.886,True
+22,§2 FD first-come D2 B=0.1,69.6,69.555,True
+22,§2 FD ours D2 B=0.2,58.2,58.235,True
+22,§2 FD first-come D2 B=0.2,57.0,57.038,True
+22,§2 FD ours D2 B=0.3,45.3,45.304,True
+22,§2 FD first-come D2 B=0.3,46.0,46.031,True
+22,§2 FD ours D2 B=0.5,23.5,23.475,True
+22,§2 FD first-come D2 B=0.5,26.7,26.699,True
+22,§2 FD ours D3 B=0.1,20.5,20.472,True
+22,§2 FD first-come D3 B=0.1,24.1,24.075,True
+22,§2 FD ours D3 B=0.2,20.3,20.339,True
+22,§2 FD first-come D3 B=0.2,21.1,21.086,True
+22,§2 FD ours D3 B=0.3,20.3,20.339,True
+22,§2 FD first-come D3 B=0.3,20.7,20.667,True
+22,§2 FD ours D3 B=0.5,20.3,20.339,True
+22,§2 FD first-come D3 B=0.5,20.4,20.368,True
+22,§2 FD ours D4 B=0.1,81.7,81.736,True
+22,§2 FD first-come D4 B=0.1,84.7,84.727,True
+22,§2 FD ours D4 B=0.2,71.3,71.282,True
+22,§2 FD first-come D4 B=0.2,79.3,79.346,True
+22,§2 FD ours D4 B=0.3,61.7,61.675,True
+22,§2 FD first-come D4 B=0.3,71.6,71.608,True
+22,§2 FD ours D4 B=0.5,41.1,41.132,True
+22,§2 FD first-come D4 B=0.5,55.9,55.925,True
+22,§2 mean FD advantage (pts),5.1,5.0892,True
+22,§2 share of settings better (%),83.0,83.0357,True
+22,§2 advantage range (pts) [min],-3.3,-3.33,True
+22,§2 advantage range (pts) [max],16.8,16.756,True
+22,§3.3 D4 B=50% advantage (up to 15),15.0,14.793,True
+22,§3.2 FD at B=10% on D1/D2/D4 (%) [min],55.0,55.017,True
+22,§3.2 FD at B=10% on D1/D2/D4 (%) [max],82.0,81.736,True
+22,§3.2 D3 unconstrained ask (%),4.0,3.968,True

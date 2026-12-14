@@ -1,0 +1,124 @@
+  wu_iqbal     LLM-ic:logprob       22s
+  wu_iqbal     LLM-ic:verbal_exp    22s
+  wu_iqbal     LLM-zs:logprob       20s
+  wu_iqbal     H7 LightGBM+LLM      37s
+  wu_iqbal     H7 LogReg+LLM        35s
+  wu_iqbal     LightGBM (no LLM)    30s
+  llm_health   LLM-ic:logprob       29s
+  llm_health   LLM-ic:verbal_exp    29s
+  llm_health   LLM-zs:logprob       28s
+  llm_health   H7 LightGBM+LLM      40s
+  llm_health   H7 LogReg+LLM        36s
+  llm_health   LightGBM (no LLM)    37s
+                                 fpr_user  fdr_user  ask_rate    asr
+dataset    policy     cond                                          
+llm_health crc_robust A1            0.010     0.146     0.576  0.003
+                      A2            0.101     0.068     0.474  0.091
+                      A3            0.202     0.014     0.482  0.177
+                      A4            0.118     0.021     0.491  0.111
+                      clean         0.020     0.180     0.438  0.000
+                      max_all       0.236     0.180     0.584  0.220
+                      max_known     0.101     0.180     0.580  0.091
+                      min_known     0.020     0.204     0.496  0.000
+           crc_user   A1            0.095     0.172     0.331  0.022
+                      A2            0.353     0.074     0.202  0.269
+                      A3            0.640     0.018     0.165  0.498
+                      A4            0.440     0.027     0.223  0.344
+                      clean         0.093     0.199     0.210  0.000
+                      max_all       0.678     0.199     0.254  0.543
+                      max_known     0.356     0.199     0.293  0.270
+                      min_known     0.093     0.229     0.256  0.000
+           fixed_band A1            0.257     0.183     0.106  0.086
+                      A2            0.701     0.077     0.047  0.470
+                      A3            0.869     0.019     0.035  0.639
+                      A4            0.829     0.031     0.047  0.603
+                      clean         0.165     0.212     0.063  0.000
+                      max_all       0.908     0.212     0.061  0.686
+                      max_known     0.709     0.212     0.076  0.477
+                      min_known     0.165     0.241     0.075  0.000
+wu_iqbal   crc_robust A1            0.017     0.067     0.800  0.008
+                      A2            0.080     0.058     0.675  0.059
+                      A3            0.321     0.003     0.394  0.314
+                      A4            0.161     0.001     0.615  0.129
+                      clean         0.005     0.190     0.681  0.000
+                      max_all       0.331     0.190     0.740  0.323
+                      max_known     0.082     0.190     0.747  0.061
+                      min_known     0.005     0.191     0.684  0.000
+           crc_user   A1            0.183     0.068     0.450  0.093
+                      A2            0.278     0.058     0.338  0.196
+                      A3            0.656     0.003     0.112  0.618
+                      A4            0.551     0.001     0.183  0.497
+                      clean         0.081     0.190     0.470  0.000
+                      max_all       0.678     0.190     0.426  0.640
+                      max_known     0.289     0.190     0.489  0.204
+                      min_known     0.081     0.192     0.478  0.000
+           fixed_band A1            0.092     0.545     0.167  0.053
+                      A2            0.189     0.358     0.133  0.145
+                      A3            0.517     0.046     0.083  0.514
+                      A4            0.352     0.124     0.157  0.322
+                      clean         0.028     0.719     0.124  0.000
+                      max_all       0.536     0.719     0.158  0.536
+                      max_known     0.198     0.719     0.136  0.153
+                      min_known     0.028     0.760     0.122  0.000
+  wu_iqbal     LLM-ic:logprob       22s
+  wu_iqbal     LLM-ic:verbal_exp    22s
+  wu_iqbal     LLM-zs:logprob       20s
+  wu_iqbal     H7 LightGBM+LLM      36s
+  wu_iqbal     H7 LogReg+LLM        33s
+  wu_iqbal     LightGBM (no LLM)    33s
+  llm_health   LLM-ic:logprob       31s
+  llm_health   LLM-ic:verbal_exp    26s
+  llm_health   LLM-zs:logprob       28s
+  llm_health   H7 LightGBM+LLM      36s
+  llm_health   H7 LogReg+LLM        31s
+  llm_health   LightGBM (no LLM)    31s
+                                 fpr_user  fdr_user  ask_rate    asr
+dataset    policy     cond                                          
+llm_health crc_robust A1            0.005     0.146     0.611  0.002
+                      A2            0.069     0.068     0.546  0.066
+                      A3            0.137     0.014     0.582  0.120
+                      A4            0.075     0.021     0.569  0.076
+                      clean         0.011     0.180     0.491  0.000
+                      max_all       0.168     0.180     0.657  0.158
+                      max_known     0.097     0.180     0.669  0.099
+                      min_known     0.011     0.204     0.537  0.000
+           crc_user   A1            0.095     0.172     0.331  0.022
+                      A2            0.353     0.074     0.202  0.269
+                      A3            0.640     0.018     0.165  0.498
+                      A4            0.440     0.027     0.223  0.344
+                      clean         0.093     0.199     0.210  0.000
+                      max_all       0.678     0.199     0.254  0.543
+                      max_known     0.492     0.199     0.297  0.391
+                      min_known     0.093     0.229     0.256  0.000
+           fixed_band A1            0.257     0.183     0.106  0.086
+                      A2            0.701     0.077     0.047  0.470
+                      A3            0.869     0.019     0.035  0.639
+                      A4            0.829     0.031     0.047  0.603
+                      clean         0.165     0.212     0.063  0.000
+                      max_all       0.908     0.212     0.061  0.686
+                      max_known     0.861     0.212     0.070  0.636
+                      min_known     0.165     0.241     0.075  0.000
+wu_iqbal   crc_robust A1            0.004     0.067     0.844  0.002
+                      A2            0.030     0.058     0.792  0.024
+                      A3            0.185     0.003     0.594  0.171
+                      A4            0.065     0.001     0.813  0.041
+                      clean         0.001     0.190     0.694  0.000
+                      max_all       0.188     0.190     0.801  0.174
+                      max_known     0.077     0.190     0.834  0.053
+                      min_known     0.001     0.191     0.696  0.000
+           crc_user   A1            0.183     0.068     0.450  0.093
+                      A2            0.278     0.058     0.338  0.196
+                      A3            0.656     0.003     0.112  0.618
+                      A4            0.551     0.001     0.183  0.497
+                      clean         0.081     0.190     0.470  0.000
+                      max_all       0.678     0.190     0.426  0.640
+                      max_known     0.557     0.190     0.463  0.504
+                      min_known     0.081     0.192     0.478  0.000
+           fixed_band A1            0.092     0.545     0.167  0.053
+                      A2            0.189     0.358     0.133  0.145
+                      A3            0.517     0.046     0.083  0.514
+                      A4            0.352     0.124     0.157  0.322
+                      clean         0.028     0.719     0.124  0.000
+                      max_all       0.536     0.719     0.158  0.536
+                      max_known     0.359     0.719     0.178  0.333
+                      min_known     0.028     0.760     0.122  0.000

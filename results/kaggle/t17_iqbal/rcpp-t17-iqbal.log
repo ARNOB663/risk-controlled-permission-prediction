@@ -1,0 +1,49 @@
+[{"stream_name":"stdout","time":17.477611023,"data":"commit aeec8e082d6276774eaffd11671ff1d0fcc382a1\n"}
+,{"stream_name":"stdout","time":17.477646397,"data":"packed 2026-12-09T02:03:49\n"}
+,{"stream_name":"stdout","time":17.47765201,"data":"uncommitted src/tests files: 0\n"}
+,{"stream_name":"stdout","time":17.477655851,"data":"\n"}
+,{"stream_name":"stdout","time":40.262186552,"data":"torch 2.11.0+cu130 transformers 5.20.2 gpus ['Tesla T4', 'Tesla T4'] /kaggle/input/models/qwen-lm/qwen2.5/transformers/7b-instruct/1 /kaggle/input/models/qwen-lm/qwen-3/transformers/8b/1\n"}
+,{"stream_name":"stderr","time":43.084434876,"data":"/tmp/repo/src/models/neural.py:354: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stderr","time":43.084465474,"data":"  self.A = torch.sparse_coo_tensor(torch.stack([dst, src]), w, (self.n, self.n)).coalesce()\n"}
+,{"stream_name":"stdout","time":54.165853461,"data":"CF top-5 ready (181 users, 44 distinct lists)\n"}
+,{"stream_name":"stderr","time":85.307359927,"data":"\rLoading weights:   0%|          | 0/339 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/339 [00:08\u003c49:04,  8.71s/it]\rLoading weights:   1%|          | 2/339 [00:09\u003c21:49,  3.88s/it]\rLoading weights:  16%|█▌        | 54/339 [00:09\u003c00:26, 10.68it/s]\rLoading weights:  19%|█▉        | 64/339 [00:10\u003c00:23, 11.70it/s]\rLoading weights:  20%|██        | 69/339 [00:10\u003c00:20, 12.93it/s]\rLoading weights:  22%|██▏       | 76/339 [00:10\u003c00:20, 12.96it/s]\rLoading weights:  24%|██▎       | 80/339 [00:11\u003c00:19, 13.07it/s]\rLoading weights:  26%|██▌       | 88/339 [00:11\u003c00:16, 15.06it/s]\rLoading weights:  27%|██▋       | 91/339 [00:11\u003c00:18, 13.45it/s]\rLoading weights:  29%|██▉       | 100/339 [00:12\u003c00:15, 15.33it/s]\rLoading weights:  30%|███       | 103/339 [00:12\u003c00:15, 15.46it/s]\rLoading weights:  33%|███▎      | 112/339 [00:12\u003c00:14, 15.82it/s]\rLoading weights:  34%|███▎      | 114/339 [00:13\u003c00:14, 15.84it/s]\rLoading weights:  37%|███▋      | 124/339 [00:13\u003c00:12, 17.82it/s]\rLoading weights:  37%|███▋      | 126/339 [00:13\u003c00:14, 14.81it/s]\rLoading weights:  40%|████      | 136/339 [00:14\u003c00:11, 17.99it/s]\rLoading weights:  41%|████      | 138/339 [00:14\u003c00:13, 14.84it/s]\rLoading weights:  44%|████▎     | 148/339 [00:15\u003c00:11, 16.77it/s]\rLoading weights:  47%|████▋     | 160/339 [00:15\u003c00:10, 16.95it/s]\rLoading weights:  48%|████▊     | 162/339 [00:15\u003c00:10, 16.64it/s]\rLoading weights:  51%|█████     | 172/339 [00:16\u003c00:08, 20.72it/s]\rLoading weights:  52%|█████▏    | 175/339 [00:16\u003c00:09, 16.96it/s]\rLoading weights:  54%|█████▍    | 184/339 [00:17\u003c00:08, 18.39it/s]\rLoading weights:  55%|█████▍    | 186/339 [00:17\u003c00:09, 16.25it/s]\rLoading weights:  58%|█████▊    | 196/339 [00:17\u003c00:08, 17.78it/s]\rLoading weights:  58%|█████▊    | 198/339 [00:17\u003c00:07, 17.99it/s]\rLoading weights:  61%|██████▏   | 208/339 [00:18\u003c00:07, 18.10it/s]\rLoading weights:  62%|██████▏   | 210/339 [00:18\u003c00:07, 16.20it/s]\rLoading weights:  65%|██████▍   | 220/339 [00:19\u003c00:06, 19.42it/s]\rLoading weights:  65%|██████▌   | 222/339 [00:19\u003c00:07, 15.58it/s]\rLoading weights:  68%|██████▊   | 232/339 [00:19\u003c00:06, 17.65it/s]\rLoading weights:  69%|██████▉   | 234/339 [00:20\u003c00:06, 16.10it/s]\rLoading weights:  72%|███████▏  | 244/339 [00:20\u003c00:05, 17.66it/s]\rLoading weights:  73%|███████▎  | 246/339 [00:20\u003c00:05, 16.79it/s]\rLoading weights:  76%|███████▌  | 256/339 [00:21\u003c00:04, 17.62it/s]\rLoading weights:  76%|███████▌  | 258/339 [00:21\u003c00:05, 16.06it/s]\rLoading weights:  79%|███████▉  | 268/339 [00:21\u003c00:03, 21.05it/s]\rLoading weights:  80%|███████▉  | 271/339 [00:22\u003c00:04, 15.92it/s]\rLoading weights:  83%|████████▎ | 280/339 [00:22\u003c00:03, 18.65it/s]\rLoading weights:  83%|████████▎ | 282/339 [00:22\u003c00:03, 14.64it/s]\rLoading weights:  86%|████████▌ | 292/339 [00:23\u003c00:02, 15.90it/s]\rLoading weights:  90%|████████▉ | 304/339 [00:24\u003c00:02, 17.25it/s]\rLoading weights:  90%|█████████ | 306/339 [00:24\u003c00:02, 16.31it/s]\rLoading weights:  93%|█████████▎| 316/339 [00:24\u003c00:01, 18.67it/s]\rLoading weights:  94%|█████████▍| 318/339 [00:25\u003c00:01, 14.74it/s]\rLoading weights:  97%|█████████▋| 328/339 [00:25\u003c00:00, 17.46it/s]\rLoading weights:  97%|█████████▋| 330/339 [00:25\u003c00:00, 16.07it/s]\rLoading weights: 100%|██████████| 339/339 [00:25\u003c00:00, 13.19it/s]\n"}
+,{"stream_name":"stdout","time":85.555512753,"data":"qwen25 loaded in 1.4 min\n"}
+,{"stream_name":"stdout","time":354.188439247,"data":"[t17/ic_qwen25] first: 2/2 users, 4.5 min\n"}
+,{"stream_name":"stdout","time":354.190044647,"data":"[t17/ic_qwen25] first pass: 0/2 users with missing keys -\u003e retry\n"}
+,{"stream_name":"stdout","time":354.209133115,"data":"[t17/ic_qwen25] wrote /kaggle/working/smoke/wu_iqbal_ic_qwen25_smoke.parquet: 134 rows; sources {'first': 134}; 4.5 min\n"}
+,{"stream_name":"stdout","time":354.210493769,"data":"smoke qwen25: found share 1.00, p_allow mean 0.313\n"}
+,{"stream_name":"stdout","time":2200.829974501,"data":"[t17/ic_qwen25] first: 24/181 users, 30.8 min\n"}
+,{"stream_name":"stdout","time":4036.935902433,"data":"[t17/ic_qwen25] first: 48/181 users, 61.4 min\n"}
+,{"stream_name":"stdout","time":5955.855849937,"data":"[t17/ic_qwen25] first: 72/181 users, 93.3 min\n"}
+,{"stream_name":"stdout","time":7822.322088689,"data":"[t17/ic_qwen25] first: 96/181 users, 124.5 min\n"}
+,{"stream_name":"stdout","time":9585.739035178,"data":"[t17/ic_qwen25] first: 120/181 users, 153.8 min\n"}
+,{"stream_name":"stdout","time":11408.247188129,"data":"[t17/ic_qwen25] first: 144/181 users, 184.2 min\n"}
+,{"stream_name":"stdout","time":13345.615958475,"data":"[t17/ic_qwen25] first: 168/181 users, 216.5 min\n"}
+,{"stream_name":"stdout","time":14331.048467278,"data":"[t17/ic_qwen25] first: 181/181 users, 232.9 min\n"}
+,{"stream_name":"stdout","time":14331.098945186,"data":"[t17/ic_qwen25] first pass: 80/181 users with missing keys -\u003e retry\n"}
+,{"stream_name":"stdout","time":16127.323569297,"data":"[t17/ic_qwen25] retry: 24/80 users, 262.9 min\n"}
+,{"stream_name":"stdout","time":17841.218725913,"data":"[t17/ic_qwen25] retry: 48/80 users, 291.4 min\n"}
+,{"stream_name":"stdout","time":19621.582942018,"data":"[t17/ic_qwen25] retry: 72/80 users, 321.1 min\n"}
+,{"stream_name":"stdout","time":20266.063250165,"data":"[t17/ic_qwen25] retry: 80/80 users, 331.9 min\n"}
+,{"stream_name":"stdout","time":20266.185453117,"data":"[t17/ic_qwen25] wrote /kaggle/working/t17/wu_iqbal_ic_qwen25.parquet: 11311 rows; sources {'first': 10474, 'missing': 486, 'retry': 351}; 331.9 min\n"}
+,{"stream_name":"stdout","time":20266.189010882,"data":"RUN OK qwen25/ic at 5.63 h\n"}
+,{"stream_name":"stdout","time":22186.454703388,"data":"[t17/iccf_qwen25] first: 24/181 users, 32.0 min\n"}
+,{"stream_name":"stdout","time":24158.845005064,"data":"[t17/iccf_qwen25] first: 48/181 users, 64.9 min\n"}
+,{"stream_name":"stdout","time":26152.645587121,"data":"[t17/iccf_qwen25] first: 72/181 users, 98.1 min\n"}
+,{"stream_name":"stdout","time":28084.936872556,"data":"[t17/iccf_qwen25] first: 96/181 users, 130.3 min\n"}
+,{"stream_name":"stdout","time":29833.186781718,"data":"[t17/iccf_qwen25] first: 120/181 users, 159.4 min\n"}
+,{"stream_name":"stdout","time":31501.43461288,"data":"[t17/iccf_qwen25] first: 144/181 users, 187.2 min\n"}
+,{"stream_name":"stdout","time":33437.726370326,"data":"[t17/iccf_qwen25] first: 168/181 users, 219.5 min\n"}
+,{"stream_name":"stdout","time":34449.395206057,"data":"[t17/iccf_qwen25] first: 181/181 users, 236.4 min\n"}
+,{"stream_name":"stdout","time":34449.441046977,"data":"[t17/iccf_qwen25] first pass: 121/181 users with missing keys -\u003e retry\n"}
+,{"stream_name":"stdout","time":36135.26536544,"data":"[t17/iccf_qwen25] retry: 24/121 users, 264.5 min\n"}
+,{"stream_name":"stdout","time":37856.443791383,"data":"[t17/iccf_qwen25] retry: 48/121 users, 293.2 min\n"}
+,{"stream_name":"stdout","time":39684.858003658,"data":"[t17/iccf_qwen25] retry: 72/121 users, 323.6 min\n"}
+,{"stream_name":"stdout","time":41338.034424348,"data":"[t17/iccf_qwen25] retry: 96/121 users, 351.2 min\n"}
+,{"stream_name":"stdout","time":43001.747826212,"data":"[t17/iccf_qwen25] retry: 120/121 users, 378.9 min\n"}
+,{"stream_name":"stdout","time":43207.662127349,"data":"[t17/iccf_qwen25] retry: 121/121 users, 382.3 min\n"}
+,{"stream_name":"stdout","time":43207.783286666,"data":"[t17/iccf_qwen25] wrote /kaggle/working/t17/wu_iqbal_iccf_qwen25.parquet: 11311 rows; sources {'first': 8310, 'missing': 2191, 'retry': 810}; 382.3 min\n"}
+,{"stream_name":"stdout","time":43207.787475859,"data":"RUN OK qwen25/iccf at 12.00 h\n"}
+,{"stream_name":"stdout","time":43208.052114882,"data":"SKIPPED qwen3think: time\n"}
+,{"stream_name":"stdout","time":43208.052164937,"data":"DONE\n"}
+]

@@ -1,0 +1,12 @@
+numpy>=2.2
+pandas>=2.2
+scipy>=1.15
+scikit-learn>=1.7
+lightgbm>=4.6
+matplotlib>=3.10
+pyarrow>=24
+torch>=2.6
+transformers>=5.8
+pytest>=9
+# optional, only for the 14B model in 4-bit (T18)
+# bitsandbytes

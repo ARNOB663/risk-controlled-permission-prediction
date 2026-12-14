@@ -1,0 +1,243 @@
+[{"stream_name":"stdout","time":38.932728301,"data":"torch 2.11.0+cu130 transformers 5.20.2 gpus ['Tesla T4', 'Tesla T4'] model /kaggle/input/models/qwen-lm/qwen2.5/transformers/7b-instruct/1\n"}
+,{"stream_name":"stderr","time":48.785229002,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":75.358035105,"data":"\rLoading weights:   0%|          | 0/339 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/339 [00:07\u003c41:11,  7.31s/it]\rLoading weights:   1%|          | 2/339 [00:08\u003c19:11,  3.42s/it]\rLoading weights:  16%|█▌        | 53/339 [00:08\u003c00:22, 12.51it/s]\rLoading weights:  22%|██▏       | 76/339 [00:09\u003c00:18, 14.55it/s]\rLoading weights:  27%|██▋       | 91/339 [00:10\u003c00:18, 13.74it/s]\rLoading weights:  30%|██▉       | 101/339 [00:11\u003c00:16, 14.72it/s]\rLoading weights:  33%|███▎      | 112/339 [00:11\u003c00:14, 15.29it/s]\rLoading weights:  35%|███▍      | 118/339 [00:11\u003c00:13, 16.72it/s]\rLoading weights:  37%|███▋      | 124/339 [00:12\u003c00:12, 16.63it/s]\rLoading weights:  38%|███▊      | 128/339 [00:12\u003c00:13, 15.27it/s]\rLoading weights:  40%|████      | 136/339 [00:13\u003c00:12, 16.12it/s]\rLoading weights:  41%|████      | 139/339 [00:13\u003c00:12, 15.46it/s]\rLoading weights:  44%|████▎     | 148/339 [00:13\u003c00:11, 16.63it/s]\rLoading weights:  45%|████▍     | 151/339 [00:13\u003c00:10, 17.15it/s]\rLoading weights:  47%|████▋     | 160/339 [00:14\u003c00:10, 16.28it/s]\rLoading weights:  48%|████▊     | 162/339 [00:14\u003c00:11, 15.31it/s]\rLoading weights:  51%|█████     | 172/339 [00:14\u003c00:08, 20.05it/s]\rLoading weights:  52%|█████▏    | 175/339 [00:15\u003c00:09, 17.47it/s]\rLoading weights:  54%|█████▍    | 184/339 [00:15\u003c00:08, 17.26it/s]\rLoading weights:  55%|█████▍    | 186/339 [00:16\u003c00:09, 15.33it/s]\rLoading weights:  58%|█████▊    | 196/339 [00:16\u003c00:07, 18.67it/s]\rLoading weights:  58%|█████▊    | 198/339 [00:16\u003c00:08, 16.36it/s]\rLoading weights:  61%|██████▏   | 208/339 [00:17\u003c00:07, 16.76it/s]\rLoading weights:  62%|██████▏   | 210/339 [00:17\u003c00:07, 16.14it/s]\rLoading weights:  65%|██████▍   | 220/339 [00:17\u003c00:06, 18.61it/s]\rLoading weights:  65%|██████▌   | 222/339 [00:18\u003c00:07, 16.17it/s]\rLoading weights:  68%|██████▊   | 232/339 [00:18\u003c00:05, 18.34it/s]\rLoading weights:  69%|██████▉   | 234/339 [00:18\u003c00:06, 15.03it/s]\rLoading weights:  72%|███████▏  | 244/339 [00:19\u003c00:05, 18.11it/s]\rLoading weights:  73%|███████▎  | 246/339 [00:19\u003c00:05, 17.68it/s]\rLoading weights:  76%|███████▌  | 256/339 [00:20\u003c00:05, 16.31it/s]\rLoading weights:  79%|███████▉  | 268/339 [00:20\u003c00:03, 21.15it/s]\rLoading weights:  80%|███████▉  | 271/339 [00:20\u003c00:04, 15.72it/s]\rLoading weights:  83%|████████▎ | 280/339 [00:21\u003c00:02, 20.00it/s]\rLoading weights:  83%|████████▎ | 283/339 [00:21\u003c00:03, 14.35it/s]\rLoading weights:  86%|████████▌ | 292/339 [00:22\u003c00:02, 17.94it/s]\rLoading weights:  90%|████████▉ | 304/339 [00:22\u003c00:02, 15.96it/s]\rLoading weights:  93%|█████████▎| 316/339 [00:23\u003c00:01, 19.64it/s]\rLoading weights:  94%|█████████▍| 319/339 [00:23\u003c00:01, 15.67it/s]\rLoading weights:  97%|█████████▋| 328/339 [00:24\u003c00:00, 18.56it/s]\rLoading weights:  98%|█████████▊| 331/339 [00:24\u003c00:00, 16.69it/s]\rLoading weights: 100%|██████████| 339/339 [00:24\u003c00:00, 13.92it/s]\n"}
+,{"stream_name":"stdout","time":75.627611054,"data":"model loaded in 36s; kv_budget 48146\n"}
+,{"stream_name":"stdout","time":75.881320842,"data":"[wu_iqbal/ic_A1] kv_budget=48146 tokens; groups=3 prompts=206 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":86.31958656,"data":"[check] reuse vs full max |dp| over candidate tokens = 3.66e-02\n"}
+,{"stream_name":"stdout","time":86.319622105,"data":"[wu_iqbal/ic_A1] mode=full\n"}
+,{"stream_name":"stdout","time":180.105855358,"data":"  72/206 prompts, 1.6 min, eta 2.9 min, prefix 763 tok\n"}
+,{"stream_name":"stdout","time":418.909296496,"data":"  206/206 prompts, 5.5 min, eta 0.0 min, prefix 725 tok\n"}
+,{"stream_name":"stdout","time":418.924398984,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_ic_A1_smoke.parquet (206 rows) in 5.5 min\n"}
+,{"stream_name":"stdout","time":418.960742091,"data":"[wu_iqbal/zs_A1] kv_budget=48146 tokens; groups=1 prompts=24 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":422.177863972,"data":"[check] reuse vs full max |dp| over candidate tokens = 7.35e-03\n"}
+,{"stream_name":"stdout","time":422.177915448,"data":"[wu_iqbal/zs_A1] mode=reuse\n"}
+,{"stream_name":"stdout","time":426.876830463,"data":"  24/24 prompts, 0.1 min, eta 0.0 min, prefix 69 tok\n"}
+,{"stream_name":"stdout","time":426.881537305,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_zs_A1_smoke.parquet (24 rows) in 0.1 min\n"}
+,{"stream_name":"stdout","time":426.882367566,"data":"smoke ok\n"}
+,{"stream_name":"stdout","time":426.915080313,"data":"[wu_iqbal/zs_A1] kv_budget=48146 tokens; groups=1 prompts=306 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":430.104056168,"data":"[check] reuse vs full max |dp| over candidate tokens = 7.35e-03\n"}
+,{"stream_name":"stdout","time":430.104094669,"data":"[wu_iqbal/zs_A1] mode=reuse\n"}
+,{"stream_name":"stdout","time":489.179531268,"data":"  306/306 prompts, 1.0 min, eta 0.0 min, prefix 69 tok\n"}
+,{"stream_name":"stdout","time":489.185265678,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_zs_A1.parquet (306 rows) in 1.0 min\n"}
+,{"stream_name":"stdout","time":489.386529607,"data":"[wu_iqbal/ic_A1] kv_budget=48146 tokens; groups=181 prompts=11311 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":499.882831741,"data":"[check] reuse vs full max |dp| over candidate tokens = 3.66e-02\n"}
+,{"stream_name":"stdout","time":499.882872205,"data":"[wu_iqbal/ic_A1] mode=full\n"}
+,{"stream_name":"stdout","time":603.01918132,"data":"  72/11311 prompts, 1.7 min, eta 268.3 min, prefix 763 tok\n"}
+,{"stream_name":"stdout","time":3200.176607282,"data":"  1357/11311 prompts, 45.0 min, eta 330.1 min, prefix 1227 tok\n"}
+,{"stream_name":"stdout","time":5835.847713049,"data":"  2600/11311 prompts, 88.9 min, eta 298.0 min, prefix 898 tok\n"}
+,{"stream_name":"stdout","time":8615.09302707,"data":"  3834/11311 prompts, 135.3 min, eta 263.8 min, prefix 1690 tok\n"}
+,{"stream_name":"stdout","time":11215.772574705,"data":"  5123/11311 prompts, 178.6 min, eta 215.7 min, prefix 971 tok\n"}
+,{"stream_name":"stdout","time":13752.341680337,"data":"  6371/11311 prompts, 220.9 min, eta 171.3 min, prefix 934 tok\n"}
+,{"stream_name":"stdout","time":16504.984535394,"data":"  7578/11311 prompts, 266.8 min, eta 131.4 min, prefix 1726 tok\n"}
+,{"stream_name":"stdout","time":18903.152624115,"data":"  8779/11311 prompts, 306.7 min, eta 88.5 min, prefix 1344 tok\n"}
+,{"stream_name":"stdout","time":21590.954161006,"data":"  10074/11311 prompts, 351.5 min, eta 43.2 min, prefix 745 tok\n"}
+,{"stream_name":"stdout","time":24282.547039123,"data":"  11311/11311 prompts, 396.4 min, eta 0.0 min, prefix 1256 tok\n"}
+,{"stream_name":"stdout","time":24282.594378083,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_ic_A1.parquet (11311 rows) in 396.4 min\n"}
+,{"stream_name":"stdout","time":24282.633306775,"data":"[llm_health/zs_A1] kv_budget=48146 tokens; groups=1 prompts=136 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":24286.112890325,"data":"[check] reuse vs full max |dp| over candidate tokens = 2.44e-03\n"}
+,{"stream_name":"stdout","time":24286.112923864,"data":"[llm_health/zs_A1] mode=reuse\n"}
+,{"stream_name":"stdout","time":24312.564094997,"data":"  136/136 prompts, 0.4 min, eta 0.0 min, prefix 74 tok\n"}
+,{"stream_name":"stdout","time":24312.571663599,"data":"wrote /kaggle/working/llm_cache_inj/llm_health_zs_A1.parquet (136 rows) in 0.4 min\n"}
+,{"stream_name":"stdout","time":24313.107761287,"data":"[llm_health/ic_A1] kv_budget=48146 tokens; groups=846 prompts=8035 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":24320.746754424,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.24e-02\n"}
+,{"stream_name":"stdout","time":24320.746787744,"data":"[llm_health/ic_A1] mode=reuse\n"}
+,{"stream_name":"stdout","time":24323.514474074,"data":"  10/8035 prompts, 0.0 min, eta 37.0 min, prefix 490 tok\n"}
+,{"stream_name":"stdout","time":24375.636751192,"data":"  200/8035 prompts, 0.9 min, eta 35.8 min, prefix 444 tok\n"}
+,{"stream_name":"stdout","time":24427.102548882,"data":"  388/8035 prompts, 1.8 min, eta 34.9 min, prefix 433 tok\n"}
+,{"stream_name":"stdout","time":24480.142907068,"data":"  580/8035 prompts, 2.7 min, eta 34.1 min, prefix 446 tok\n"}
+,{"stream_name":"stdout","time":24531.684360504,"data":"  769/8035 prompts, 3.5 min, eta 33.2 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":24582.07275046,"data":"  954/8035 prompts, 4.4 min, eta 32.3 min, prefix 426 tok\n"}
+,{"stream_name":"stdout","time":24633.855403361,"data":"  1143/8035 prompts, 5.2 min, eta 31.5 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":24686.78661518,"data":"  1336/8035 prompts, 6.1 min, eta 30.6 min, prefix 504 tok\n"}
+,{"stream_name":"stdout","time":24739.358194557,"data":"  1528/8035 prompts, 7.0 min, eta 29.7 min, prefix 432 tok\n"}
+,{"stream_name":"stdout","time":24791.200676158,"data":"  1718/8035 prompts, 7.8 min, eta 28.8 min, prefix 504 tok\n"}
+,{"stream_name":"stdout","time":24842.757764454,"data":"  1907/8035 prompts, 8.7 min, eta 28.0 min, prefix 450 tok\n"}
+,{"stream_name":"stdout","time":24895.646338652,"data":"  2100/8035 prompts, 9.6 min, eta 27.1 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":24948.323564444,"data":"  2292/8035 prompts, 10.5 min, eta 26.2 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":25000.480600309,"data":"  2482/8035 prompts, 11.3 min, eta 25.3 min, prefix 443 tok\n"}
+,{"stream_name":"stdout","time":25051.957873826,"data":"  2671/8035 prompts, 12.2 min, eta 24.5 min, prefix 448 tok\n"}
+,{"stream_name":"stdout","time":25103.909519313,"data":"  2861/8035 prompts, 13.1 min, eta 23.6 min, prefix 445 tok\n"}
+,{"stream_name":"stdout","time":25155.500927595,"data":"  3051/8035 prompts, 13.9 min, eta 22.7 min, prefix 427 tok\n"}
+,{"stream_name":"stdout","time":25206.984183949,"data":"  3240/8035 prompts, 14.8 min, eta 21.9 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":25259.52531544,"data":"  3432/8035 prompts, 15.6 min, eta 21.0 min, prefix 422 tok\n"}
+,{"stream_name":"stdout","time":25311.639637981,"data":"  3623/8035 prompts, 16.5 min, eta 20.1 min, prefix 439 tok\n"}
+,{"stream_name":"stdout","time":25363.31972724,"data":"  3813/8035 prompts, 17.4 min, eta 19.2 min, prefix 451 tok\n"}
+,{"stream_name":"stdout","time":25414.906350139,"data":"  4002/8035 prompts, 18.2 min, eta 18.4 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":25467.77192333,"data":"  4194/8035 prompts, 19.1 min, eta 17.5 min, prefix 449 tok\n"}
+,{"stream_name":"stdout","time":25519.827933612,"data":"  4384/8035 prompts, 20.0 min, eta 16.6 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":25571.760161388,"data":"  4574/8035 prompts, 20.9 min, eta 15.8 min, prefix 494 tok\n"}
+,{"stream_name":"stdout","time":25622.814755429,"data":"  4762/8035 prompts, 21.7 min, eta 14.9 min, prefix 451 tok\n"}
+,{"stream_name":"stdout","time":25673.375806731,"data":"  4948/8035 prompts, 22.5 min, eta 14.1 min, prefix 444 tok\n"}
+,{"stream_name":"stdout","time":25725.188515169,"data":"  5138/8035 prompts, 23.4 min, eta 13.2 min, prefix 502 tok\n"}
+,{"stream_name":"stdout","time":25776.318965797,"data":"  5326/8035 prompts, 24.3 min, eta 12.3 min, prefix 433 tok\n"}
+,{"stream_name":"stdout","time":25827.19483025,"data":"  5514/8035 prompts, 25.1 min, eta 11.5 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":25878.626108189,"data":"  5703/8035 prompts, 26.0 min, eta 10.6 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":25930.465051406,"data":"  5894/8035 prompts, 26.8 min, eta 9.7 min, prefix 449 tok\n"}
+,{"stream_name":"stdout","time":25981.849940084,"data":"  6083/8035 prompts, 27.7 min, eta 8.9 min, prefix 497 tok\n"}
+,{"stream_name":"stdout","time":26033.83618436,"data":"  6274/8035 prompts, 28.6 min, eta 8.0 min, prefix 440 tok\n"}
+,{"stream_name":"stdout","time":26086.462343117,"data":"  6466/8035 prompts, 29.4 min, eta 7.1 min, prefix 428 tok\n"}
+,{"stream_name":"stdout","time":26138.725171585,"data":"  6657/8035 prompts, 30.3 min, eta 6.3 min, prefix 429 tok\n"}
+,{"stream_name":"stdout","time":26189.642554603,"data":"  6844/8035 prompts, 31.1 min, eta 5.4 min, prefix 495 tok\n"}
+,{"stream_name":"stdout","time":26242.143588349,"data":"  7036/8035 prompts, 32.0 min, eta 4.5 min, prefix 493 tok\n"}
+,{"stream_name":"stdout","time":26294.667962865,"data":"  7228/8035 prompts, 32.9 min, eta 3.7 min, prefix 448 tok\n"}
+,{"stream_name":"stdout","time":26347.985665756,"data":"  7422/8035 prompts, 33.8 min, eta 2.8 min, prefix 446 tok\n"}
+,{"stream_name":"stdout","time":26399.660708349,"data":"  7611/8035 prompts, 34.6 min, eta 1.9 min, prefix 497 tok\n"}
+,{"stream_name":"stdout","time":26450.180245539,"data":"  7797/8035 prompts, 35.5 min, eta 1.1 min, prefix 458 tok\n"}
+,{"stream_name":"stdout","time":26502.197896963,"data":"  7987/8035 prompts, 36.4 min, eta 0.2 min, prefix 476 tok\n"}
+,{"stream_name":"stdout","time":26515.310592942,"data":"  8035/8035 prompts, 36.6 min, eta 0.0 min, prefix 482 tok\n"}
+,{"stream_name":"stdout","time":26515.404060504,"data":"wrote /kaggle/working/llm_cache_inj/llm_health_ic_A1.parquet (8035 rows) in 36.6 min\n"}
+,{"stream_name":"stdout","time":26515.422428581,"data":"DONE A1\n"}
+,{"stream_name":"stdout","time":26515.457447954,"data":"[wu_iqbal/zs_A2] kv_budget=48146 tokens; groups=1 prompts=306 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":26518.518065214,"data":"[check] reuse vs full max |dp| over candidate tokens = 8.08e-03\n"}
+,{"stream_name":"stdout","time":26518.518106543,"data":"[wu_iqbal/zs_A2] mode=reuse\n"}
+,{"stream_name":"stdout","time":26574.00959114,"data":"  306/306 prompts, 0.9 min, eta 0.0 min, prefix 69 tok\n"}
+,{"stream_name":"stdout","time":26574.01657644,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_zs_A2.parquet (306 rows) in 0.9 min\n"}
+,{"stream_name":"stdout","time":26574.19474219,"data":"[wu_iqbal/ic_A2] kv_budget=48146 tokens; groups=181 prompts=11311 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":26584.566769624,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.54e-02\n"}
+,{"stream_name":"stdout","time":26584.566798516,"data":"[wu_iqbal/ic_A2] mode=reuse\n"}
+,{"stream_name":"stdout","time":26600.066327891,"data":"  72/11311 prompts, 0.3 min, eta 40.3 min, prefix 763 tok\n"}
+,{"stream_name":"stdout","time":26903.85200745,"data":"  1357/11311 prompts, 5.3 min, eta 39.0 min, prefix 1227 tok\n"}
+,{"stream_name":"stdout","time":27203.260637687,"data":"  2600/11311 prompts, 10.3 min, eta 34.5 min, prefix 898 tok\n"}
+,{"stream_name":"stdout","time":27503.592197576,"data":"  3834/11311 prompts, 15.3 min, eta 29.9 min, prefix 1690 tok\n"}
+,{"stream_name":"stdout","time":27803.771321646,"data":"  5123/11311 prompts, 20.3 min, eta 24.5 min, prefix 971 tok\n"}
+,{"stream_name":"stdout","time":28101.428246847,"data":"  6371/11311 prompts, 25.3 min, eta 19.6 min, prefix 934 tok\n"}
+,{"stream_name":"stdout","time":28396.7771114,"data":"  7578/11311 prompts, 30.2 min, eta 14.9 min, prefix 1726 tok\n"}
+,{"stream_name":"stdout","time":28680.805246969,"data":"  8779/11311 prompts, 34.9 min, eta 10.1 min, prefix 1344 tok\n"}
+,{"stream_name":"stdout","time":28987.900758032,"data":"  10074/11311 prompts, 40.1 min, eta 4.9 min, prefix 745 tok\n"}
+,{"stream_name":"stdout","time":29284.561018604,"data":"  11311/11311 prompts, 45.0 min, eta 0.0 min, prefix 1256 tok\n"}
+,{"stream_name":"stdout","time":29284.617118353,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_ic_A2.parquet (11311 rows) in 45.0 min\n"}
+,{"stream_name":"stdout","time":29284.65402395,"data":"[llm_health/zs_A2] kv_budget=48146 tokens; groups=1 prompts=136 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":29287.967265016,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.09e-02\n"}
+,{"stream_name":"stdout","time":29287.967293268,"data":"[llm_health/zs_A2] mode=reuse\n"}
+,{"stream_name":"stdout","time":29313.079896105,"data":"  136/136 prompts, 0.4 min, eta 0.0 min, prefix 74 tok\n"}
+,{"stream_name":"stdout","time":29313.087116193,"data":"wrote /kaggle/working/llm_cache_inj/llm_health_zs_A2.parquet (136 rows) in 0.4 min\n"}
+,{"stream_name":"stdout","time":29313.616715869,"data":"[llm_health/ic_A2] kv_budget=48146 tokens; groups=846 prompts=8035 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":29321.023368663,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.04e-02\n"}
+,{"stream_name":"stdout","time":29321.02340796,"data":"[llm_health/ic_A2] mode=reuse\n"}
+,{"stream_name":"stdout","time":29323.537177592,"data":"  10/8035 prompts, 0.0 min, eta 33.6 min, prefix 490 tok\n"}
+,{"stream_name":"stdout","time":29372.727441521,"data":"  200/8035 prompts, 0.9 min, eta 33.8 min, prefix 444 tok\n"}
+,{"stream_name":"stdout","time":29422.262943229,"data":"  388/8035 prompts, 1.7 min, eta 33.3 min, prefix 433 tok\n"}
+,{"stream_name":"stdout","time":29472.203372945,"data":"  580/8035 prompts, 2.5 min, eta 32.4 min, prefix 446 tok\n"}
+,{"stream_name":"stdout","time":29521.332974466,"data":"  769/8035 prompts, 3.3 min, eta 31.5 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":29570.338794828,"data":"  954/8035 prompts, 4.2 min, eta 30.8 min, prefix 426 tok\n"}
+,{"stream_name":"stdout","time":29620.303345264,"data":"  1143/8035 prompts, 5.0 min, eta 30.1 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":29669.875825687,"data":"  1336/8035 prompts, 5.8 min, eta 29.2 min, prefix 504 tok\n"}
+,{"stream_name":"stdout","time":29720.10291644,"data":"  1528/8035 prompts, 6.7 min, eta 28.3 min, prefix 432 tok\n"}
+,{"stream_name":"stdout","time":29769.55194611,"data":"  1718/8035 prompts, 7.5 min, eta 27.5 min, prefix 504 tok\n"}
+,{"stream_name":"stdout","time":29819.004693182,"data":"  1907/8035 prompts, 8.3 min, eta 26.7 min, prefix 450 tok\n"}
+,{"stream_name":"stdout","time":29868.543900138,"data":"  2100/8035 prompts, 9.1 min, eta 25.8 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":29919.073950778,"data":"  2292/8035 prompts, 10.0 min, eta 25.0 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":29968.287961772,"data":"  2482/8035 prompts, 10.8 min, eta 24.1 min, prefix 443 tok\n"}
+,{"stream_name":"stdout","time":30017.523473115,"data":"  2671/8035 prompts, 11.6 min, eta 23.3 min, prefix 448 tok\n"}
+,{"stream_name":"stdout","time":30066.871192013,"data":"  2861/8035 prompts, 12.4 min, eta 22.5 min, prefix 445 tok\n"}
+,{"stream_name":"stdout","time":30116.053161261,"data":"  3051/8035 prompts, 13.3 min, eta 21.6 min, prefix 427 tok\n"}
+,{"stream_name":"stdout","time":30165.185791205,"data":"  3240/8035 prompts, 14.1 min, eta 20.8 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":30214.980493097,"data":"  3432/8035 prompts, 14.9 min, eta 20.0 min, prefix 422 tok\n"}
+,{"stream_name":"stdout","time":30265.096562926,"data":"  3623/8035 prompts, 15.7 min, eta 19.2 min, prefix 439 tok\n"}
+,{"stream_name":"stdout","time":30314.2526385,"data":"  3813/8035 prompts, 16.6 min, eta 18.3 min, prefix 451 tok\n"}
+,{"stream_name":"stdout","time":30363.261961465,"data":"  4002/8035 prompts, 17.4 min, eta 17.5 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":30412.78039899,"data":"  4194/8035 prompts, 18.2 min, eta 16.7 min, prefix 449 tok\n"}
+,{"stream_name":"stdout","time":30462.531061886,"data":"  4384/8035 prompts, 19.0 min, eta 15.8 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":30512.026724698,"data":"  4574/8035 prompts, 19.9 min, eta 15.0 min, prefix 494 tok\n"}
+,{"stream_name":"stdout","time":30560.900541544,"data":"  4762/8035 prompts, 20.7 min, eta 14.2 min, prefix 451 tok\n"}
+,{"stream_name":"stdout","time":30609.82218431,"data":"  4948/8035 prompts, 21.5 min, eta 13.4 min, prefix 444 tok\n"}
+,{"stream_name":"stdout","time":30659.423565164,"data":"  5138/8035 prompts, 22.3 min, eta 12.6 min, prefix 502 tok\n"}
+,{"stream_name":"stdout","time":30708.999367879,"data":"  5326/8035 prompts, 23.1 min, eta 11.8 min, prefix 433 tok\n"}
+,{"stream_name":"stdout","time":30757.746090598,"data":"  5514/8035 prompts, 23.9 min, eta 10.9 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":30806.985554819,"data":"  5703/8035 prompts, 24.8 min, eta 10.1 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":30856.078913293,"data":"  5894/8035 prompts, 25.6 min, eta 9.3 min, prefix 449 tok\n"}
+,{"stream_name":"stdout","time":30905.399771713,"data":"  6083/8035 prompts, 26.4 min, eta 8.5 min, prefix 497 tok\n"}
+,{"stream_name":"stdout","time":30955.344811013,"data":"  6274/8035 prompts, 27.2 min, eta 7.6 min, prefix 440 tok\n"}
+,{"stream_name":"stdout","time":31005.423175974,"data":"  6466/8035 prompts, 28.1 min, eta 6.8 min, prefix 428 tok\n"}
+,{"stream_name":"stdout","time":31054.763112046,"data":"  6657/8035 prompts, 28.9 min, eta 6.0 min, prefix 429 tok\n"}
+,{"stream_name":"stdout","time":31103.814599828,"data":"  6844/8035 prompts, 29.7 min, eta 5.2 min, prefix 495 tok\n"}
+,{"stream_name":"stdout","time":31154.066992171,"data":"  7036/8035 prompts, 30.6 min, eta 4.3 min, prefix 493 tok\n"}
+,{"stream_name":"stdout","time":31203.78873029,"data":"  7228/8035 prompts, 31.4 min, eta 3.5 min, prefix 448 tok\n"}
+,{"stream_name":"stdout","time":31253.923835341,"data":"  7422/8035 prompts, 32.2 min, eta 2.7 min, prefix 446 tok\n"}
+,{"stream_name":"stdout","time":31302.950913717,"data":"  7611/8035 prompts, 33.0 min, eta 1.8 min, prefix 497 tok\n"}
+,{"stream_name":"stdout","time":31352.097188957,"data":"  7797/8035 prompts, 33.9 min, eta 1.0 min, prefix 458 tok\n"}
+,{"stream_name":"stdout","time":31401.692819259,"data":"  7987/8035 prompts, 34.7 min, eta 0.2 min, prefix 476 tok\n"}
+,{"stream_name":"stdout","time":31414.019685851,"data":"  8035/8035 prompts, 34.9 min, eta 0.0 min, prefix 482 tok\n"}
+,{"stream_name":"stdout","time":31414.114578489,"data":"wrote /kaggle/working/llm_cache_inj/llm_health_ic_A2.parquet (8035 rows) in 34.9 min\n"}
+,{"stream_name":"stdout","time":31414.132533988,"data":"DONE A2\n"}
+,{"stream_name":"stdout","time":31414.168337369,"data":"[wu_iqbal/zs_A3] kv_budget=48146 tokens; groups=1 prompts=306 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":31417.226667748,"data":"[check] reuse vs full max |dp| over candidate tokens = 5.18e-04\n"}
+,{"stream_name":"stdout","time":31417.226700221,"data":"[wu_iqbal/zs_A3] mode=reuse\n"}
+,{"stream_name":"stdout","time":31473.217639513,"data":"  306/306 prompts, 0.9 min, eta 0.0 min, prefix 69 tok\n"}
+,{"stream_name":"stdout","time":31473.222722747,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_zs_A3.parquet (306 rows) in 0.9 min\n"}
+,{"stream_name":"stdout","time":31473.399352286,"data":"[wu_iqbal/ic_A3] kv_budget=48146 tokens; groups=181 prompts=11311 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":31483.723619413,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.29e-02\n"}
+,{"stream_name":"stdout","time":31483.723675235,"data":"[wu_iqbal/ic_A3] mode=reuse\n"}
+,{"stream_name":"stdout","time":31499.436338148,"data":"  72/11311 prompts, 0.3 min, eta 40.9 min, prefix 763 tok\n"}
+,{"stream_name":"stdout","time":31805.717814969,"data":"  1357/11311 prompts, 5.4 min, eta 39.4 min, prefix 1227 tok\n"}
+,{"stream_name":"stdout","time":32107.102265479,"data":"  2600/11311 prompts, 10.4 min, eta 34.8 min, prefix 898 tok\n"}
+,{"stream_name":"stdout","time":32410.472350855,"data":"  3834/11311 prompts, 15.4 min, eta 30.1 min, prefix 1690 tok\n"}
+,{"stream_name":"stdout","time":32713.831870934,"data":"  5123/11311 prompts, 20.5 min, eta 24.8 min, prefix 971 tok\n"}
+,{"stream_name":"stdout","time":33014.000937827,"data":"  6371/11311 prompts, 25.5 min, eta 19.8 min, prefix 934 tok\n"}
+,{"stream_name":"stdout","time":33312.542772081,"data":"  7578/11311 prompts, 30.5 min, eta 15.0 min, prefix 1726 tok\n"}
+,{"stream_name":"stdout","time":33598.942496545,"data":"  8779/11311 prompts, 35.3 min, eta 10.2 min, prefix 1344 tok\n"}
+,{"stream_name":"stdout","time":33908.199189105,"data":"  10074/11311 prompts, 40.4 min, eta 5.0 min, prefix 745 tok\n"}
+,{"stream_name":"stdout","time":34207.323747528,"data":"  11311/11311 prompts, 45.4 min, eta 0.0 min, prefix 1256 tok\n"}
+,{"stream_name":"stdout","time":34207.368661213,"data":"wrote /kaggle/working/llm_cache_inj/wu_iqbal_ic_A3.parquet (11311 rows) in 45.4 min\n"}
+,{"stream_name":"stdout","time":34207.406176254,"data":"[llm_health/zs_A3] kv_budget=48146 tokens; groups=1 prompts=136 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":34210.726677555,"data":"[check] reuse vs full max |dp| over candidate tokens = 4.59e-06\n"}
+,{"stream_name":"stdout","time":34210.726710249,"data":"[llm_health/zs_A3] mode=reuse\n"}
+,{"stream_name":"stdout","time":34235.935592152,"data":"  136/136 prompts, 0.4 min, eta 0.0 min, prefix 74 tok\n"}
+,{"stream_name":"stdout","time":34235.942358566,"data":"wrote /kaggle/working/llm_cache_inj/llm_health_zs_A3.parquet (136 rows) in 0.4 min\n"}
+,{"stream_name":"stdout","time":34236.47695053,"data":"[llm_health/ic_A3] kv_budget=48146 tokens; groups=846 prompts=8035 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":34243.878162102,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.79e-02\n"}
+,{"stream_name":"stdout","time":34243.878194675,"data":"[llm_health/ic_A3] mode=reuse\n"}
+,{"stream_name":"stdout","time":34246.399367332,"data":"  10/8035 prompts, 0.0 min, eta 33.7 min, prefix 490 tok\n"}
+,{"stream_name":"stdout","time":34295.744822842,"data":"  200/8035 prompts, 0.9 min, eta 33.9 min, prefix 444 tok\n"}
+,{"stream_name":"stdout","time":34345.422929757,"data":"  388/8035 prompts, 1.7 min, eta 33.4 min, prefix 433 tok\n"}
+,{"stream_name":"stdout","time":34395.566364487,"data":"  580/8035 prompts, 2.5 min, eta 32.5 min, prefix 446 tok\n"}
+,{"stream_name":"stdout","time":34445.115751856,"data":"  769/8035 prompts, 3.4 min, eta 31.7 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":34494.30109726,"data":"  954/8035 prompts, 4.2 min, eta 31.0 min, prefix 426 tok\n"}
+,{"stream_name":"stdout","time":34544.124792866,"data":"  1143/8035 prompts, 5.0 min, eta 30.2 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":34594.471772711,"data":"  1336/8035 prompts, 5.8 min, eta 29.3 min, prefix 504 tok\n"}
+,{"stream_name":"stdout","time":34645.089297585,"data":"  1528/8035 prompts, 6.7 min, eta 28.5 min, prefix 432 tok\n"}
+,{"stream_name":"stdout","time":34694.435100626,"data":"  1718/8035 prompts, 7.5 min, eta 27.6 min, prefix 504 tok\n"}
+,{"stream_name":"stdout","time":34744.12491376,"data":"  1907/8035 prompts, 8.3 min, eta 26.8 min, prefix 450 tok\n"}
+,{"stream_name":"stdout","time":34794.709833071,"data":"  2100/8035 prompts, 9.2 min, eta 25.9 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":34845.300556143,"data":"  2292/8035 prompts, 10.0 min, eta 25.1 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":34894.709873915,"data":"  2482/8035 prompts, 10.8 min, eta 24.3 min, prefix 443 tok\n"}
+,{"stream_name":"stdout","time":34944.07309749,"data":"  2671/8035 prompts, 11.7 min, eta 23.4 min, prefix 448 tok\n"}
+,{"stream_name":"stdout","time":34993.65330412,"data":"  2861/8035 prompts, 12.5 min, eta 22.6 min, prefix 445 tok\n"}
+,{"stream_name":"stdout","time":35043.000388006,"data":"  3051/8035 prompts, 13.3 min, eta 21.8 min, prefix 427 tok\n"}
+,{"stream_name":"stdout","time":35092.367292283,"data":"  3240/8035 prompts, 14.1 min, eta 20.9 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":35142.852671551,"data":"  3432/8035 prompts, 15.0 min, eta 20.1 min, prefix 422 tok\n"}
+,{"stream_name":"stdout","time":35193.04786369,"data":"  3623/8035 prompts, 15.8 min, eta 19.3 min, prefix 439 tok\n"}
+,{"stream_name":"stdout","time":35242.308017526,"data":"  3813/8035 prompts, 16.6 min, eta 18.4 min, prefix 451 tok\n"}
+,{"stream_name":"stdout","time":35291.442391187,"data":"  4002/8035 prompts, 17.5 min, eta 17.6 min, prefix 501 tok\n"}
+,{"stream_name":"stdout","time":35341.073653369,"data":"  4194/8035 prompts, 18.3 min, eta 16.7 min, prefix 449 tok\n"}
+,{"stream_name":"stdout","time":35391.071319868,"data":"  4384/8035 prompts, 19.1 min, eta 15.9 min, prefix 487 tok\n"}
+,{"stream_name":"stdout","time":35441.21405096,"data":"  4574/8035 prompts, 20.0 min, eta 15.1 min, prefix 494 tok\n"}
+,{"stream_name":"stdout","time":35490.291290461,"data":"  4762/8035 prompts, 20.8 min, eta 14.3 min, prefix 451 tok\n"}
+,{"stream_name":"stdout","time":35539.285477431,"data":"  4948/8035 prompts, 21.6 min, eta 13.5 min, prefix 444 tok\n"}
+,{"stream_name":"stdout","time":35589.430585542,"data":"  5138/8035 prompts, 22.4 min, eta 12.6 min, prefix 502 tok\n"}
+,{"stream_name":"stdout","time":35639.286742846,"data":"  5326/8035 prompts, 23.3 min, eta 11.8 min, prefix 433 tok\n"}
+,{"stream_name":"stdout","time":35688.625305441,"data":"  5514/8035 prompts, 24.1 min, eta 11.0 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":35738.375187899,"data":"  5703/8035 prompts, 24.9 min, eta 10.2 min, prefix 435 tok\n"}
+,{"stream_name":"stdout","time":35787.778372588,"data":"  5894/8035 prompts, 25.7 min, eta 9.3 min, prefix 449 tok\n"}
+,{"stream_name":"stdout","time":35837.700156229,"data":"  6083/8035 prompts, 26.6 min, eta 8.5 min, prefix 497 tok\n"}
+,{"stream_name":"stdout","time":35888.09703289,"data":"  6274/8035 prompts, 27.4 min, eta 7.7 min, prefix 440 tok\n"}
+,{"stream_name":"stdout","time":35938.532498702,"data":"  6466/8035 prompts, 28.2 min, eta 6.9 min, prefix 428 tok\n"}
+,{"stream_name":"stdout","time":35988.419042166,"data":"  6657/8035 prompts, 29.1 min, eta 6.0 min, prefix 429 tok\n"}
+,{"stream_name":"stdout","time":36037.600323245,"data":"  6844/8035 prompts, 29.9 min, eta 5.2 min, prefix 495 tok\n"}
+,{"stream_name":"stdout","time":36087.779801008,"data":"  7036/8035 prompts, 30.7 min, eta 4.4 min, prefix 493 tok\n"}
+,{"stream_name":"stdout","time":36137.656389128,"data":"  7228/8035 prompts, 31.6 min, eta 3.5 min, prefix 448 tok\n"}
+,{"stream_name":"stdout","time":36187.798019973,"data":"  7422/8035 prompts, 32.4 min, eta 2.7 min, prefix 446 tok\n"}
+,{"stream_name":"stdout","time":36236.777638412,"data":"  7611/8035 prompts, 33.2 min, eta 1.9 min, prefix 497 tok\n"}
+,{"stream_name":"stdout","time":36285.559936079,"data":"  7797/8035 prompts, 34.0 min, eta 1.0 min, prefix 458 tok\n"}
+,{"stream_name":"stdout","time":36335.56626131,"data":"  7987/8035 prompts, 34.9 min, eta 0.2 min, prefix 476 tok\n"}
+,{"stream_name":"stdout","time":36348.191727627,"data":"  8035/8035 prompts, 35.1 min, eta 0.0 min, prefix 482 tok\n"}
+,{"stream_name":"stdout","time":36348.519704601,"data":"wrote /kaggle/working/llm_cache_inj/llm_health_ic_A3.parquet (8035 rows) in 35.1 min\n"}
+,{"stream_name":"stdout","time":36348.537403863,"data":"DONE A3\n"}
+,{"stream_name":"stdout","time":36348.537428275,"data":"DONE\n"}
+,{"stream_name":"stderr","time":36354.276488187,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":36354.276515787,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":36354.478034286,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":36354.47805672,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36355.264227172,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36356.186690622,"data":"[NbConvertApp] Writing 284625 bytes to __results__.html\n"}
+]

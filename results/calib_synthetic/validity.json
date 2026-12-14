@@ -1,0 +1,362 @@
+{
+  "heavy=easy,ncal=43,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.030308942816966212,
+      "se": 0.0005359918766570961,
+      "share_trials_risk_gt_alpha": 0.125,
+      "mean_not_auto_allowed": 0.6123376460713208
+    },
+    "decision": {
+      "mean_risk": 0.08991833976771665,
+      "se": 0.0010381924002116636,
+      "share_trials_risk_gt_alpha": 0.914,
+      "mean_not_auto_allowed": 0.5341670491953783
+    },
+    "ltt": {
+      "mean_risk": 0.0,
+      "se": 0.0,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 1.0
+    }
+  },
+  "heavy=easy,ncal=43,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.08177760380561361,
+      "se": 0.0009420429263388689,
+      "share_trials_risk_gt_alpha": 0.247,
+      "mean_not_auto_allowed": 0.5412016341626557
+    },
+    "decision": {
+      "mean_risk": 0.16890334205513377,
+      "se": 0.0015364639710067794,
+      "share_trials_risk_gt_alpha": 0.945,
+      "mean_not_auto_allowed": 0.480974608837069
+    },
+    "ltt": {
+      "mean_risk": 0.01953526689902873,
+      "se": 0.00040578766362432293,
+      "share_trials_risk_gt_alpha": 0.001,
+      "mean_not_auto_allowed": 0.6418154812648367
+    }
+  },
+  "heavy=easy,ncal=72,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.03516920528287286,
+      "se": 0.0004163495662248691,
+      "share_trials_risk_gt_alpha": 0.132,
+      "mean_not_auto_allowed": 0.5952019365116674
+    },
+    "decision": {
+      "mean_risk": 0.0830601724849827,
+      "se": 0.0007694370516456062,
+      "share_trials_risk_gt_alpha": 0.928,
+      "mean_not_auto_allowed": 0.5367639949857014
+    },
+    "ltt": {
+      "mean_risk": 0.006001564128976899,
+      "se": 0.00013907595717304344,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.715688545461668
+    }
+  },
+  "heavy=easy,ncal=72,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.08557210836802234,
+      "se": 0.0007147022072757632,
+      "share_trials_risk_gt_alpha": 0.246,
+      "mean_not_auto_allowed": 0.5342497812773404
+    },
+    "decision": {
+      "mean_risk": 0.16248974114877313,
+      "se": 0.001132339993453607,
+      "share_trials_risk_gt_alpha": 0.975,
+      "mean_not_auto_allowed": 0.4836113918595996
+    },
+    "ltt": {
+      "mean_risk": 0.03045654715618678,
+      "se": 0.000379705067795425,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.6051076833679372
+    }
+  },
+  "heavy=easy,ncal=203,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.04570899572278067,
+      "se": 0.0003167662232285722,
+      "share_trials_risk_gt_alpha": 0.317,
+      "mean_not_auto_allowed": 0.5759590926360195
+    },
+    "decision": {
+      "mean_risk": 0.08560960423141675,
+      "se": 0.00044836786748423595,
+      "share_trials_risk_gt_alpha": 0.997,
+      "mean_not_auto_allowed": 0.531991006275301
+    },
+    "ltt": {
+      "mean_risk": 0.019215827743426436,
+      "se": 0.00020712251795143647,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.6300548990580498
+    }
+  },
+  "heavy=easy,ncal=203,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.09487642183994904,
+      "se": 0.00044475467584859774,
+      "share_trials_risk_gt_alpha": 0.338,
+      "mean_not_auto_allowed": 0.5237193145642006
+    },
+    "decision": {
+      "mean_risk": 0.16477775977128137,
+      "se": 0.0007403321178943062,
+      "share_trials_risk_gt_alpha": 0.999,
+      "mean_not_auto_allowed": 0.47927208473621463
+    },
+    "ltt": {
+      "mean_risk": 0.057544435675033104,
+      "se": 0.00035947740095713997,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.5607973759023203
+    }
+  },
+  "heavy=hard,ncal=43,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.028458069722652617,
+      "se": 0.0004827178922584983,
+      "share_trials_risk_gt_alpha": 0.091,
+      "mean_not_auto_allowed": 0.6647826143979436
+    },
+    "decision": {
+      "mean_risk": 0.03556738755027875,
+      "se": 0.0005703720491940274,
+      "share_trials_risk_gt_alpha": 0.176,
+      "mean_not_auto_allowed": 0.6406750626254148
+    },
+    "ltt": {
+      "mean_risk": 0.0,
+      "se": 0.0,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 1.0
+    }
+  },
+  "heavy=hard,ncal=43,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.07860812601783226,
+      "se": 0.0008792435230195406,
+      "share_trials_risk_gt_alpha": 0.203,
+      "mean_not_auto_allowed": 0.5395754980523825
+    },
+    "decision": {
+      "mean_risk": 0.06787746431217982,
+      "se": 0.000838701752645183,
+      "share_trials_risk_gt_alpha": 0.107,
+      "mean_not_auto_allowed": 0.5605330767112149
+    },
+    "ltt": {
+      "mean_risk": 0.017715100528940285,
+      "se": 0.00035679386110375866,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.7107001455794982
+    }
+  },
+  "heavy=hard,ncal=72,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.03526971158454015,
+      "se": 0.00041653207033382535,
+      "share_trials_risk_gt_alpha": 0.145,
+      "mean_not_auto_allowed": 0.6399788785730142
+    },
+    "decision": {
+      "mean_risk": 0.032114661846886335,
+      "se": 0.00041146846667473847,
+      "share_trials_risk_gt_alpha": 0.102,
+      "mean_not_auto_allowed": 0.6500258876222563
+    },
+    "ltt": {
+      "mean_risk": 0.004987350207931459,
+      "se": 0.00011200351551901965,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.8021154202739583
+    }
+  },
+  "heavy=hard,ncal=72,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.08601953747604006,
+      "se": 0.0006827122534107476,
+      "share_trials_risk_gt_alpha": 0.244,
+      "mean_not_auto_allowed": 0.5279399459395934
+    },
+    "decision": {
+      "mean_risk": 0.06512034937409039,
+      "se": 0.0006152263005966113,
+      "share_trials_risk_gt_alpha": 0.055,
+      "mean_not_auto_allowed": 0.5672242396939189
+    },
+    "ltt": {
+      "mean_risk": 0.029934408295675057,
+      "se": 0.00038243913399094355,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.6571329050286624
+    }
+  },
+  "heavy=hard,ncal=203,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.043966777166626884,
+      "se": 0.0002826588377744849,
+      "share_trials_risk_gt_alpha": 0.245,
+      "mean_not_auto_allowed": 0.6096040796006865
+    },
+    "decision": {
+      "mean_risk": 0.03136577756798292,
+      "se": 0.0002233422138191933,
+      "share_trials_risk_gt_alpha": 0.009,
+      "mean_not_auto_allowed": 0.6467764342141463
+    },
+    "ltt": {
+      "mean_risk": 0.019187779753049434,
+      "se": 0.00017489606362199137,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.6960347761721973
+    }
+  },
+  "heavy=hard,ncal=203,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.09182063568235671,
+      "se": 0.00043740322023245727,
+      "share_trials_risk_gt_alpha": 0.256,
+      "mean_not_auto_allowed": 0.511685979484089
+    },
+    "decision": {
+      "mean_risk": 0.06296619209595469,
+      "se": 0.00033079616857661454,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.5645864786259842
+    },
+    "ltt": {
+      "mean_risk": 0.05518524519803022,
+      "se": 0.0003115413663976797,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.5819132724581101
+    }
+  },
+  "heavy=none,ncal=43,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.030287233026365264,
+      "se": 0.0005078971296765617,
+      "share_trials_risk_gt_alpha": 0.131,
+      "mean_not_auto_allowed": 0.6754183377706663
+    },
+    "decision": {
+      "mean_risk": 0.056892753397834936,
+      "se": 0.0007738097549795372,
+      "share_trials_risk_gt_alpha": 0.583,
+      "mean_not_auto_allowed": 0.6134635329914618
+    },
+    "ltt": {
+      "mean_risk": 0.0,
+      "se": 0.0,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 1.0
+    }
+  },
+  "heavy=none,ncal=43,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.082804373463968,
+      "se": 0.0009022261447963996,
+      "share_trials_risk_gt_alpha": 0.25,
+      "mean_not_auto_allowed": 0.5694868322688106
+    },
+    "decision": {
+      "mean_risk": 0.10763993221638353,
+      "se": 0.0011746200973069539,
+      "share_trials_risk_gt_alpha": 0.538,
+      "mean_not_auto_allowed": 0.5372353928679161
+    },
+    "ltt": {
+      "mean_risk": 0.019026274288442304,
+      "se": 0.00037140786051323226,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.7142427964378926
+    }
+  },
+  "heavy=none,ncal=72,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.03530459462378958,
+      "se": 0.00040896237239405946,
+      "share_trials_risk_gt_alpha": 0.115,
+      "mean_not_auto_allowed": 0.6516737637272955
+    },
+    "decision": {
+      "mean_risk": 0.049922699872478146,
+      "se": 0.0005602236473265003,
+      "share_trials_risk_gt_alpha": 0.442,
+      "mean_not_auto_allowed": 0.619041792350583
+    },
+    "ltt": {
+      "mean_risk": 0.005710775906584759,
+      "se": 0.00011970680561969645,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.7930480014625039
+    }
+  },
+  "heavy=none,ncal=72,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.08625732118149876,
+      "se": 0.0006795853881246539,
+      "share_trials_risk_gt_alpha": 0.254,
+      "mean_not_auto_allowed": 0.5595976155965579
+    },
+    "decision": {
+      "mean_risk": 0.10004726838569547,
+      "se": 0.0008661231483352622,
+      "share_trials_risk_gt_alpha": 0.467,
+      "mean_not_auto_allowed": 0.5423891435212389
+    },
+    "ltt": {
+      "mean_risk": 0.030179665825538063,
+      "se": 0.00036888969977500445,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.6660710032514593
+    }
+  },
+  "heavy=none,ncal=203,alpha=0.05": {
+    "user": {
+      "mean_risk": 0.04497113052728861,
+      "se": 0.0002969713914723215,
+      "share_trials_risk_gt_alpha": 0.274,
+      "mean_not_auto_allowed": 0.6299212508679305
+    },
+    "decision": {
+      "mean_risk": 0.05061156460556727,
+      "se": 0.0003374708999424081,
+      "share_trials_risk_gt_alpha": 0.476,
+      "mean_not_auto_allowed": 0.6184204844689576
+    },
+    "ltt": {
+      "mean_risk": 0.018495244425732714,
+      "se": 0.00020041611570554166,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.7035445297454508
+    }
+  },
+  "heavy=none,ncal=203,alpha=0.1": {
+    "user": {
+      "mean_risk": 0.09222924247322686,
+      "se": 0.00040770578699340703,
+      "share_trials_risk_gt_alpha": 0.252,
+      "mean_not_auto_allowed": 0.5490859087395684
+    },
+    "decision": {
+      "mean_risk": 0.09749045806034226,
+      "se": 0.0004884759754263112,
+      "share_trials_risk_gt_alpha": 0.408,
+      "mean_not_auto_allowed": 0.542296537448743
+    },
+    "ltt": {
+      "mean_risk": 0.05646110286821705,
+      "se": 0.00033140047752615325,
+      "share_trials_risk_gt_alpha": 0.0,
+      "mean_not_auto_allowed": 0.6069947007113753
+    }
+  }
+}

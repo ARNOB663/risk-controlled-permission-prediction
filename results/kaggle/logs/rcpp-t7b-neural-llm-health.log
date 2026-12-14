@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":21.299636445,"data":"llm_health CF                     10s AUROC=0.849 | crc_user@5%: fpr_user=0.031 ask=0.471\n"}
+,{"stream_name":"stdout","time":24.511628358,"data":"llm_health NCF                     3s AUROC=0.865 | crc_user@5%: fpr_user=0.043 ask=0.372\n"}
+,{"stream_name":"stdout","time":48.141193726,"data":"llm_health LightGCN               24s AUROC=0.862 | crc_user@5%: fpr_user=0.041 ask=0.394\n"}
+,{"stream_name":"stdout","time":68.039992437,"data":"llm_health NGCF                   20s AUROC=0.870 | crc_user@5%: fpr_user=0.042 ask=0.353\n"}
+,{"stream_name":"stdout","time":73.750658701,"data":"llm_health NCF-CG (no gate)        6s AUROC=0.846 | crc_user@5%: fpr_user=0.054 ask=0.424\n"}
+,{"stream_name":"stdout","time":74.774632731,"data":"smoke ok 72s\n"}
+,{"stream_name":"stdout","time":150.281339293,"data":"llm_health CF                     73s AUROC=0.852 | crc_user@5%: fpr_user=0.043 ask=0.432\n"}
+,{"stream_name":"stdout","time":210.435905524,"data":"llm_health NCF                    60s AUROC=0.863 | crc_user@5%: fpr_user=0.045 ask=0.395\n"}
+,{"stream_name":"stdout","time":755.424443591,"data":"llm_health LightGCN              545s AUROC=0.868 | crc_user@5%: fpr_user=0.043 ask=0.378\n"}
+,{"stream_name":"stdout","time":1448.83072982,"data":"llm_health NGCF                  693s AUROC=0.866 | crc_user@5%: fpr_user=0.044 ask=0.379\n"}
+,{"stream_name":"stdout","time":1576.093899631,"data":"llm_health NCF-CG (no gate)      127s AUROC=0.847 | crc_user@5%: fpr_user=0.045 ask=0.450\n"}
+,{"stream_name":"stdout","time":1576.969200697,"data":"DONE\n"}
+,{"stream_name":"stderr","time":1579.889773803,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1579.889809437,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1580.218295782,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1580.21834874,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1581.21584646,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1582.533196128,"data":"[NbConvertApp] Writing 278153 bytes to __results__.html\n"}
+]

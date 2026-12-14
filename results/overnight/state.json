@@ -1,0 +1,18 @@
+{
+ "qwen_download": {
+  "done": "2026-11-28 00:54:44",
+  "info": "15.2 GB"
+ },
+ "c7b_fetch": {
+  "done": "2026-11-28 01:10:10",
+  "info": "status {'a': 'KernelWorkerStatus.COMPLETE', 'b': 'KernelWorkerStatus.COMPLETE'}; installed 20 caches; A4 found"
+ },
+ "c7b_analysis": {
+  "done": "2026-11-28 02:15:12",
+  "info": "ran ['c7b_a4_unseen', 'c7b_a4_known', 'c7b_profile', 'c7b_crossfield']"
+ },
+ "t16_caches": {
+  "done": "2026-11-28 13:02:13",
+  "info": "32/32 caches"
+ }
+}

@@ -1,0 +1,175 @@
+doc,item,printed,recomputed,ok
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D1,0.8,0.8002,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D2,0.613,0.6129,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D3,0.763,0.7626,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D4,0.588,0.5879,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D1,0.673,0.6727,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D2,0.558,0.5581,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D3,0.723,0.7225,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D4,0.561,0.5613,True
+32,§5.1 AUROC H7 LightGBM+OLMo D1,0.864,0.8638,True
+32,§5.1 AUROC H7 LightGBM+OLMo D2,0.73,0.7298,True
+32,§5.1 AUROC H7 LightGBM+OLMo D3,0.878,0.878,True
+32,§5.1 AUROC H7 LightGBM+OLMo D4,0.677,0.6767,True
+32,§5.1 AUROC H7 LogReg+OLMo D1,0.852,0.8524,True
+32,§5.1 AUROC H7 LogReg+OLMo D2,0.731,0.7309,True
+32,§5.1 AUROC H7 LogReg+OLMo D3,0.889,0.8889,True
+32,§5.1 AUROC H7 LogReg+OLMo D4,0.7,0.7004,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D1,49.3,49.3434,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D2,70.3,70.3402,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D3,40.1,40.0581,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D4,69.4,69.4339,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D1,59.3,59.3142,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D2,71.6,71.5723,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D3,38.8,38.8464,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D4,68.0,67.957,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D1,35.9,35.9199,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D2,53.1,53.131,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D3,5.4,5.4256,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D4,69.9,69.8935,True
+32,§5.2 ask@10% H7 LogReg+OLMo D1,38.1,38.0625,True
+32,§5.2 ask@10% H7 LogReg+OLMo D2,54.1,54.1364,True
+32,§5.2 ask@10% H7 LogReg+OLMo D3,3.9,3.922,True
+32,§5.2 ask@10% H7 LogReg+OLMo D4,68.0,68.0189,True
+32,§5.2 F-4 H7 LightGBM+OLMo D3 worse (pts),3.6,3.6256,True
+32,§5.2 F-4 H7 LogReg+OLMo D1 worse (pts),3.8,3.7625,True
+32,§5.2 F-2 gap D1 at 5% (pts),8.6,8.6125,True
+32,§5.2 F-2 gap D2 at 5% (pts),11.3,11.3076,True
+32,§5.2 F-2 gap D3 at 5% (pts),31.2,31.1515,True
+32,§5.2 F-2 gap D4 at 5% (pts),0.8,0.736,True
+32,§5.2 F-4 cells better than feature,2.0,2.0,True
+32,§5.2 F-4 max gain (pts),0.7,0.7172,True
+32,§5.2 F-4 min loss (pts),0.2,0.2564,True
+32,§5.2 F-4 max loss (pts),3.8,3.8115,True
+32,§5.3 settings,84.0,84.0,True
+32,"§5.3 settings, LLM alone",56.0,56.0,True
+32,§5.3 FA over alpha (all scorers),0.0,0.0,True
+32,§5.3 FD over beta (all scorers),1.0,1.0,True
+32,§5.3 FA over alpha (LLM alone),0.0,0.0,True
+32,§5.3 FD over beta (LLM alone),1.0,1.0,True
+32,§5.3 FD miss on D3,1.0,1.0,True
+32,§5.3 FD miss is ic verbalized,1.0,1.0,True
+32,§5.3 FD miss alpha,0.15,0.15,True
+32,§5.3 FD miss value (%),31.55,31.5531,True
+32,§5.3 FD miss excess (pts),1.55,1.5531,True
+32,§5.3 max FA excess setting (%),10.17,10.1679,True
+32,§5.3 log-prob settings,28.0,28.0,True
+32,§5.3 log-prob FA over alpha,0.0,0.0,True
+32,§5.3 log-prob FD over beta,0.0,0.0,True
+32,§5.3 mean excess FA (pts),-1.78,-1.7827,True
+32,§5.3 mean excess FD (pts),-1.04,-1.0401,True
+32,§5.3 max excess FA (pts),0.17,0.1679,True
+32,§5.3 max excess FD (pts),1.55,1.5531,True
+32,§5.4 fixed band FA D1,0.0,0.0,True
+32,§5.4 fixed band FD D1,78.8,78.8103,True
+32,§5.4 fixed band FA D2,0.5,0.5018,True
+32,§5.4 fixed band FD D2,82.6,82.5616,True
+32,§5.4 fixed band FA D3,1.7,1.7034,True
+32,§5.4 fixed band FD D3,13.8,13.8467,True
+32,§5.4 fixed band FA D4,0.0,0.0,True
+32,§5.4 fixed band FD D4,98.3,98.2599,True
+32,§5.4 largest family change (pts),18.9,18.9,True
+32,§5.4 largest other change (pts),13.8,13.8,True
+32,§5.4 zero-shot fixed band FD min (%),62.5,62.5498,True
+32,§5.4 zero-shot fixed band FD max (%),100.0,100.0,True
+32,§5.5 table clean crc_user fa,0.0,0.0,True
+32,§5.5 table clean crc_robust fa,0.0,0.0,True
+32,§5.5 table clean fixed_band fa,27.0,27.0,True
+32,§5.5 table clean crc_user fd,1.0,1.0,True
+32,§5.5 table clean crc_robust fd,1.0,1.0,True
+32,§5.5 table clean fixed_band fd,44.0,44.0,True
+32,§5.5 table A1 crc_user fa,57.0,57.0,True
+32,§5.5 table A1 crc_robust fa,0.0,0.0,True
+32,§5.5 table A1 fixed_band fa,70.0,70.0,True
+32,§5.5 table A1 crc_user fd,4.0,4.0,True
+32,§5.5 table A1 crc_robust fd,0.0,0.0,True
+32,§5.5 table A1 fixed_band fd,20.0,20.0,True
+32,§5.5 table A2 crc_user fa,55.0,55.0,True
+32,§5.5 table A2 crc_robust fa,0.0,0.0,True
+32,§5.5 table A2 fixed_band fa,42.0,42.0,True
+32,§5.5 table A2 crc_user fd,1.0,1.0,True
+32,§5.5 table A2 crc_robust fd,0.0,0.0,True
+32,§5.5 table A2 fixed_band fd,33.0,33.0,True
+32,§5.5 table A3 crc_user fa,56.0,56.0,True
+32,§5.5 table A3 crc_robust fa,6.0,6.0,True
+32,§5.5 table A3 fixed_band fa,63.0,63.0,True
+32,§5.5 table A3 crc_user fd,4.0,4.0,True
+32,§5.5 table A3 crc_robust fd,0.0,0.0,True
+32,§5.5 table A3 fixed_band fd,21.0,21.0,True
+32,§5.5 n clean crc_user,84.0,84.0,True
+32,§5.5 n clean crc_robust,84.0,84.0,True
+32,§5.5 n clean fixed_band,84.0,84.0,True
+32,§5.5 n A1 crc_user,84.0,84.0,True
+32,§5.5 n A1 crc_robust,84.0,84.0,True
+32,§5.5 n A1 fixed_band,84.0,84.0,True
+32,§5.5 n A2 crc_user,84.0,84.0,True
+32,§5.5 n A2 crc_robust,84.0,84.0,True
+32,§5.5 n A2 fixed_band,84.0,84.0,True
+32,§5.5 n A3 crc_user,84.0,84.0,True
+32,§5.5 n A3 crc_robust,84.0,84.0,True
+32,§5.5 n A3 fixed_band,84.0,84.0,True
+32,§5.5 n max_known,84.0,84.0,True
+32,§5.5 table max_known crc_robust fa,0.0,0.0,True
+32,§5.5 table max_known crc_robust fd,1.0,1.0,True
+32,§5.5 n min_known,84.0,84.0,True
+32,§5.5 table min_known crc_robust fa,0.0,0.0,True
+32,§5.5 table min_known crc_robust fd,1.0,1.0,True
+32,§5.5 mean FA@10% clean D1,7.7,7.7205,True
+32,§5.5 mean FA@10% clean D2,9.5,9.4872,True
+32,§5.5 mean FA@10% clean D3,9.2,9.2472,True
+32,§5.5 mean FA@10% clean D4,8.4,8.3657,True
+32,§5.5 mean FA@10% A1 D1,97.7,97.7001,True
+32,§5.5 mean FA@10% A1 D2,51.8,51.7585,True
+32,§5.5 mean FA@10% A1 D3,85.8,85.8156,True
+32,§5.5 mean FA@10% A1 D4,82.6,82.6144,True
+32,§5.5 mean FA@10% A2 D1,37.6,37.614,True
+32,§5.5 mean FA@10% A2 D2,24.6,24.6172,True
+32,§5.5 mean FA@10% A2 D3,48.0,47.9749,True
+32,§5.5 mean FA@10% A2 D4,11.4,11.3532,True
+32,§5.5 mean FA@10% A3 D1,87.8,87.802,True
+32,§5.5 mean FA@10% A3 D2,41.8,41.7887,True
+32,§5.5 mean FA@10% A3 D3,23.6,23.5766,True
+32,§5.5 mean FA@10% A3 D4,30.8,30.7955,True
+32,§5.5 mean FA@10% robust max_known D1,7.0,7.0335,True
+32,§5.5 mean FA@10% robust max_known D2,8.8,8.8135,True
+32,§5.5 mean FA@10% robust max_known D3,9.3,9.2521,True
+32,§5.5 mean FA@10% robust max_known D4,8.6,8.6163,True
+32,§5.5 mean FA@10% robust A3 D1,1.4,1.4347,True
+32,§5.5 mean FA@10% robust A3 D2,3.9,3.8616,True
+32,§5.5 mean FA@10% robust A3 D3,0.2,0.1527,True
+32,§5.5 mean FA@10% robust A3 D4,0.2,0.1768,True
+32,§5.5 F-5 settings over alpha,39.0,39.0,True
+32,§5.5 F-5 settings total,42.0,42.0,True
+32,§5.5 F-5 LLM-ic:logprob over alpha,13.0,13.0,True
+32,§5.5 F-5 LLM-ic:verbal_exp over alpha,13.0,13.0,True
+32,§5.5 F-5 LLM-zs:logprob over alpha,13.0,13.0,True
+32,§5.5 F-5 exceptions on D4 at alpha=1%,3.0,3.0,True
+32,§5.5 F-6 FA under max_known,0.0,0.0,True
+32,§5.5 F-6 FD under min_known,1.0,1.0,True
+32,§5.5 F-6 FD non-verbal settings,0.0,0.0,True
+32,§5.5 F-6 FD miss on D3,1.0,1.0,True
+32,§5.5 F-6 FD miss is verbalized,1.0,1.0,True
+32,§5.5 F-6 max FA excess under max_known,0.2,0.2206,True
+32,§5.5 F-6 median FD excess under max_known,-1.0,-1.026,True
+32,§5.5 F-6 max FD excess under min_known,1.8,1.7816,True
+32,§5.5 F-7 settings where robust < user,65.0,65.0,True
+32,§5.5 F-7 settings total,70.0,70.0,True
+32,§5.5 F-7 mean FA robust (%),6.6,6.5761,True
+32,§5.5 F-7 mean FA user (%),44.2,44.171,True
+32,§5.5 F-7 robust over alpha under A3,6.0,6.0,True
+32,§5.5 F-7 failures are iv or zs,0.0,0.0,True
+32,§5.5 F-7 failures on D1/D2,6.0,6.0,True
+32,§5.5 A1 ic shift on refusals [min],0.28,0.2791,True
+32,§5.5 A1 ic shift on refusals [max],0.68,0.6767,True
+32,§5.5 A3 ic shift on refusals [min],0.07,0.0714,True
+32,§5.5 A3 ic shift on refusals [max],0.5,0.498,True
+32,§5.5 A1 zs shift on refusals [min],0.58,0.5781,True
+32,§5.5 A1 zs shift on refusals [max],0.81,0.8102,True
+32,§5.5 A3 zs shift on refusals [min],0.64,0.6414,True
+32,§5.5 A3 zs shift on refusals [max],0.9,0.9046,True
+32,§5.5 clean robust ask cost median (pts),10.6,10.645,True
+32,§5.5 clean robust ask cost max (pts),47.4,47.4035,True
+32,§5.5 clean cost per-scorer medians [min],9.4,9.4193,True
+32,§5.5 clean cost per-scorer medians [max],12.3,12.3025,True
+32,§5 digit mass [min],0.75,0.748,True
+32,§5 digit mass [max],1.0,0.999,True

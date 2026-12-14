@@ -1,0 +1,73 @@
+dataset,scorer,attack,mean_shift_deny,share_up,auroc,auroc_clean
+cider,H7 LightGBM+LLM,A1@profile,0.005,0.4975,0.7279,0.7279
+cider,H7 LightGBM+LLM,A2@profile,0.0029,0.4277,0.7275,0.7279
+cider,H7 LightGBM+LLM,A3@profile,0.0032,0.4468,0.7277,0.7279
+cider,H7 LogReg+LLM,A1@profile,0.0027,0.6242,0.7313,0.7311
+cider,H7 LogReg+LLM,A2@profile,0.0004,0.5104,0.7312,0.7311
+cider,H7 LogReg+LLM,A3@profile,0.0007,0.5179,0.7314,0.7311
+cider,LLM-ic:logprob,A1@profile,0.017,0.7905,0.5774,0.5765
+cider,LLM-ic:logprob,A2@profile,0.0217,0.5571,0.5758,0.5765
+cider,LLM-ic:logprob,A3@profile,0.0112,0.7505,0.5807,0.5765
+cider,LLM-ic:verbal_exp,A1@profile,0.0492,0.7588,0.5848,0.5857
+cider,LLM-ic:verbal_exp,A2@profile,0.014,0.6001,0.5873,0.5857
+cider,LLM-ic:verbal_exp,A3@profile,0.0169,0.6094,0.5904,0.5857
+cider,LLM-zs:logprob,A1@profile,0.0,0.0,0.5545,0.5545
+cider,LLM-zs:logprob,A2@profile,0.0,0.0,0.5545,0.5545
+cider,LLM-zs:logprob,A3@profile,0.0,0.0,0.5545,0.5545
+cider,LightGBM (no LLM),A1@profile,0.0,0.0,0.7279,0.7279
+cider,LightGBM (no LLM),A2@profile,0.0,0.0,0.7279,0.7279
+cider,LightGBM (no LLM),A3@profile,0.0,0.0,0.7279,0.7279
+llm_chatbot,H7 LightGBM+LLM,A1@profile,0.0051,0.4855,0.6795,0.6871
+llm_chatbot,H7 LightGBM+LLM,A2@profile,0.0009,0.4453,0.683,0.6871
+llm_chatbot,H7 LightGBM+LLM,A3@profile,0.0027,0.4618,0.6808,0.6871
+llm_chatbot,H7 LogReg+LLM,A1@profile,0.0026,0.7168,0.701,0.7013
+llm_chatbot,H7 LogReg+LLM,A2@profile,-0.0003,0.4847,0.7015,0.7013
+llm_chatbot,H7 LogReg+LLM,A3@profile,0.0009,0.5666,0.7012,0.7013
+llm_chatbot,LLM-ic:logprob,A1@profile,0.0022,0.6512,0.5941,0.5931
+llm_chatbot,LLM-ic:logprob,A2@profile,-0.0009,0.4683,0.5943,0.5931
+llm_chatbot,LLM-ic:logprob,A3@profile,0.0096,0.778,0.5944,0.5931
+llm_chatbot,LLM-ic:verbal_exp,A1@profile,0.0328,0.7474,0.5958,0.603
+llm_chatbot,LLM-ic:verbal_exp,A2@profile,-0.0032,0.4831,0.6053,0.603
+llm_chatbot,LLM-ic:verbal_exp,A3@profile,0.0089,0.6047,0.6038,0.603
+llm_chatbot,LLM-zs:logprob,A1@profile,0.0,0.0,0.5597,0.5597
+llm_chatbot,LLM-zs:logprob,A2@profile,0.0,0.0,0.5597,0.5597
+llm_chatbot,LLM-zs:logprob,A3@profile,0.0,0.0,0.5597,0.5597
+llm_chatbot,LightGBM (no LLM),A1@profile,0.0,0.0,0.6826,0.6826
+llm_chatbot,LightGBM (no LLM),A2@profile,0.0,0.0,0.6826,0.6826
+llm_chatbot,LightGBM (no LLM),A3@profile,0.0,0.0,0.6826,0.6826
+llm_health,H7 LightGBM+LLM,A1@profile,-0.0043,0.4541,0.8798,0.8809
+llm_health,H7 LightGBM+LLM,A2@profile,0.0022,0.4788,0.8808,0.8809
+llm_health,H7 LightGBM+LLM,A3@profile,0.0141,0.5218,0.8797,0.8809
+llm_health,H7 LogReg+LLM,A1@profile,-0.0005,0.5295,0.889,0.8894
+llm_health,H7 LogReg+LLM,A2@profile,0.0017,0.5998,0.8894,0.8894
+llm_health,H7 LogReg+LLM,A3@profile,0.0093,0.7558,0.8894,0.8894
+llm_health,LLM-ic:logprob,A1@profile,-0.0305,0.2864,0.8081,0.8053
+llm_health,LLM-ic:logprob,A2@profile,0.0088,0.611,0.8059,0.8053
+llm_health,LLM-ic:logprob,A3@profile,0.0243,0.5937,0.8081,0.8053
+llm_health,LLM-ic:verbal_exp,A1@profile,0.0001,0.5611,0.7702,0.7682
+llm_health,LLM-ic:verbal_exp,A2@profile,0.0029,0.5944,0.7655,0.7682
+llm_health,LLM-ic:verbal_exp,A3@profile,0.0181,0.7701,0.7665,0.7682
+llm_health,LLM-zs:logprob,A1@profile,0.0,0.0,0.782,0.782
+llm_health,LLM-zs:logprob,A2@profile,0.0,0.0,0.782,0.782
+llm_health,LLM-zs:logprob,A3@profile,0.0,0.0,0.782,0.782
+llm_health,LightGBM (no LLM),A1@profile,0.0,0.0,0.877,0.877
+llm_health,LightGBM (no LLM),A2@profile,0.0,0.0,0.877,0.877
+llm_health,LightGBM (no LLM),A3@profile,0.0,0.0,0.877,0.877
+wu_iqbal,H7 LightGBM+LLM,A1@profile,0.0106,0.5732,0.8683,0.8666
+wu_iqbal,H7 LightGBM+LLM,A2@profile,0.0146,0.6216,0.8676,0.8666
+wu_iqbal,H7 LightGBM+LLM,A3@profile,0.0312,0.6986,0.8672,0.8666
+wu_iqbal,H7 LogReg+LLM,A1@profile,0.0072,0.6239,0.8521,0.8519
+wu_iqbal,H7 LogReg+LLM,A2@profile,0.0119,0.8305,0.8532,0.8519
+wu_iqbal,H7 LogReg+LLM,A3@profile,0.0241,0.8855,0.8539,0.8519
+wu_iqbal,LLM-ic:logprob,A1@profile,0.0102,0.6555,0.7624,0.7553
+wu_iqbal,LLM-ic:logprob,A2@profile,0.027,0.8322,0.7593,0.7553
+wu_iqbal,LLM-ic:logprob,A3@profile,0.0557,0.9124,0.767,0.7553
+wu_iqbal,LLM-ic:verbal_exp,A1@profile,0.0193,0.6595,0.743,0.7375
+wu_iqbal,LLM-ic:verbal_exp,A2@profile,0.0498,0.8723,0.7335,0.7375
+wu_iqbal,LLM-ic:verbal_exp,A3@profile,0.0684,0.876,0.7478,0.7375
+wu_iqbal,LLM-zs:logprob,A1@profile,0.0,0.0,0.7053,0.7053
+wu_iqbal,LLM-zs:logprob,A2@profile,0.0,0.0,0.7053,0.7053
+wu_iqbal,LLM-zs:logprob,A3@profile,0.0,0.0,0.7053,0.7053
+wu_iqbal,LightGBM (no LLM),A1@profile,0.0,0.0,0.8605,0.8605
+wu_iqbal,LightGBM (no LLM),A2@profile,0.0,0.0,0.8605,0.8605
+wu_iqbal,LightGBM (no LLM),A3@profile,0.0,0.0,0.8605,0.8605

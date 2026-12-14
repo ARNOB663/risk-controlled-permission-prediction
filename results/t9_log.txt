@@ -1,0 +1,87 @@
+  [stage1] wu_iqbal     LogReg                     1s
+  [stage1] wu_iqbal     LightGBM                   3s
+  [stage1] wu_iqbal     LLM-ic                     1s
+  [stage1] wu_iqbal     H1 LateFusion(LogReg)      1s
+  [stage1] wu_iqbal     H1 LateFusion(LightGBM)    1s
+  [stage1] wu_iqbal     H7 LogReg+LLM              1s
+  [stage1] wu_iqbal     H7 LightGBM+LLM            1s
+  [stage1] cider        LogReg                     1s
+  [stage1] cider        LightGBM                   1s
+  [stage1] cider        LLM-ic                     1s
+  [stage1] cider        H1 LateFusion(LogReg)      1s
+  [stage1] cider        H1 LateFusion(LightGBM)    1s
+  [stage1] cider        H7 LogReg+LLM              1s
+  [stage1] cider        H7 LightGBM+LLM            2s
+  [stage1] llm_health   LogReg                     1s
+  [stage1] llm_health   LightGBM                   1s
+  [stage1] llm_health   LLM-ic                     1s
+  [stage1] llm_health   H1 LateFusion(LogReg)      1s
+  [stage1] llm_health   H1 LateFusion(LightGBM)    2s
+  [stage1] llm_health   H7 LogReg+LLM              1s
+  [stage1] llm_health   H7 LightGBM+LLM            2s
+  [stage1] llm_chatbot  LogReg                     1s
+  [stage1] llm_chatbot  LightGBM                   1s
+  [stage1] llm_chatbot  LLM-ic                     1s
+  [stage1] llm_chatbot  H1 LateFusion(LogReg)      1s
+  [stage1] llm_chatbot  H1 LateFusion(LightGBM)    1s
+  [stage1] llm_chatbot  H7 LogReg+LLM              1s
+  [stage1] llm_chatbot  H7 LightGBM+LLM            1s
+  [stage2] wu_iqbal     LogReg                     25s
+  [stage2] wu_iqbal     LightGBM                   27s
+  [stage2] wu_iqbal     LLM-ic                     15s
+  [stage2] wu_iqbal     H1 LateFusion(LogReg)      24s
+  [stage2] wu_iqbal     H1 LateFusion(LightGBM)    28s
+  [stage2] wu_iqbal     H7 LogReg+LLM              24s
+  [stage2] wu_iqbal     H7 LightGBM+LLM            30s
+  [stage2] cider        LogReg                     28s
+  [stage2] cider        LightGBM                   34s
+  [stage2] cider        LLM-ic                     18s
+  [stage2] cider        H1 LateFusion(LogReg)      27s
+  [stage2] cider        H1 LateFusion(LightGBM)    34s
+  [stage2] cider        H7 LogReg+LLM              32s
+  [stage2] cider        H7 LightGBM+LLM            39s
+  [stage2] llm_health   LogReg                     25s
+  [stage2] llm_health   LightGBM                   34s
+  [stage2] llm_health   LLM-ic                     22s
+  [stage2] llm_health   H1 LateFusion(LogReg)      30s
+  [stage2] llm_health   H1 LateFusion(LightGBM)    37s
+  [stage2] llm_health   H7 LogReg+LLM              30s
+  [stage2] llm_health   H7 LightGBM+LLM            40s
+  [stage2] llm_chatbot  LogReg                     24s
+  [stage2] llm_chatbot  LightGBM                   31s
+  [stage2] llm_chatbot  LLM-ic                     18s
+  [stage2] llm_chatbot  H1 LateFusion(LogReg)      25s
+  [stage2] llm_chatbot  H1 LateFusion(LightGBM)    30s
+  [stage2] llm_chatbot  H7 LogReg+LLM              27s
+  [stage2] llm_chatbot  H7 LightGBM+LLM            35s
+        dataset                   scorer  ask@0.05  ask@0.1  auroc  rank@0.05  rank@0.05_stage1
+0         cider  H1 LateFusion(LightGBM)     0.761    0.556  0.692        4.0               4.0
+1         cider    H1 LateFusion(LogReg)     0.768    0.562  0.690        6.0               5.0
+2         cider          H7 LightGBM+LLM     0.747    0.526  0.728        1.0               7.0
+3         cider            H7 LogReg+LLM     0.763    0.545  0.731        5.0               2.0
+4         cider                   LLM-ic     0.869    0.676  0.576        7.0               3.0
+5         cider                 LightGBM     0.749    0.521  0.728        2.0               6.0
+6         cider                   LogReg     0.760    0.543  0.733        3.0               1.0
+7   llm_chatbot  H1 LateFusion(LightGBM)     0.855    0.680  0.648        6.0               4.0
+8   llm_chatbot    H1 LateFusion(LogReg)     0.853    0.683  0.654        4.0               5.0
+9   llm_chatbot          H7 LightGBM+LLM     0.850    0.679  0.687        2.0               2.0
+10  llm_chatbot            H7 LogReg+LLM     0.854    0.678  0.701        5.0               7.0
+11  llm_chatbot                   LLM-ic     0.840    0.677  0.593        1.0               1.0
+12  llm_chatbot                 LightGBM     0.851    0.685  0.683        3.0               3.0
+13  llm_chatbot                   LogReg     0.856    0.677  0.702        7.0               6.0
+14   llm_health  H1 LateFusion(LightGBM)     0.408    0.170  0.844        5.0               5.0
+15   llm_health    H1 LateFusion(LogReg)     0.417    0.171  0.842        6.0               6.0
+16   llm_health          H7 LightGBM+LLM     0.329    0.055  0.881        3.0               4.0
+17   llm_health            H7 LogReg+LLM     0.304    0.038  0.889        1.0               1.0
+18   llm_health                   LLM-ic     0.530    0.261  0.805        7.0               7.0
+19   llm_health                 LightGBM     0.342    0.044  0.877        4.0               3.0
+20   llm_health                   LogReg     0.327    0.040  0.882        2.0               2.0
+21     wu_iqbal  H1 LateFusion(LightGBM)     0.698    0.348  0.839        6.0               6.0
+22     wu_iqbal    H1 LateFusion(LogReg)     0.692    0.365  0.825        5.0               5.0
+23     wu_iqbal          H7 LightGBM+LLM     0.654    0.324  0.867        1.0               1.0
+24     wu_iqbal            H7 LogReg+LLM     0.664    0.364  0.852        2.0               4.0
+25     wu_iqbal                   LLM-ic     0.746    0.478  0.755        7.0               7.0
+26     wu_iqbal                 LightGBM     0.667    0.353  0.861        3.0               2.0
+27     wu_iqbal                   LogReg     0.677    0.384  0.852        4.0               3.0
+
+mean rank (stage 2): {'H7 LightGBM+LLM': 1.75, 'LightGBM': 3.0, 'H7 LogReg+LLM': 3.25, 'LogReg': 4.0, 'H1 LateFusion(LightGBM)': 5.25, 'H1 LateFusion(LogReg)': 5.25, 'LLM-ic': 5.5}

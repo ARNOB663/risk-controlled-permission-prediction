@@ -1,0 +1,31 @@
+2026-11-27 23:39:09 overnight start; state: []
+2026-11-27 23:39:09 [qwen_download] start
+2026-11-27 23:39:09 [t16_caches] start
+2026-11-27 23:39:09 [c7b_fetch] start
+2026-11-27 23:39:09     queue| 2026-11-27 23:39:09 queue t16: 32 runs, model F:/models/olmo2-7b-instruct, quant nf4, batch 16, tol 0.05
+2026-11-27 23:39:09     queue| 2026-11-27 23:39:09 skip (done) wu_iqbal/zs
+2026-11-27 23:39:09     queue| 2026-11-27 23:39:09 start wu_iqbal/ic
+2026-11-27 23:39:44     queue| 2026-11-27 23:39:44     [check] reuse vs full max |dp| over candidate tokens = 2.93e-02
+2026-11-27 23:39:44     queue| 2026-11-27 23:39:44     [wu_iqbal/ic] mode=reuse
+2026-11-27 23:40:00     queue| 2026-11-27 23:40:00       72/11311 prompts, 0.3 min, eta 41.0 min, prefix 780 tok
+2026-11-27 23:45:01     queue| 2026-11-27 23:45:01       1357/11311 prompts, 5.3 min, eta 38.7 min, prefix 1253 tok
+2026-11-27 23:54:30     queue| 2026-11-27 23:54:30       2600/11311 prompts, 14.8 min, eta 49.5 min, prefix 918 tok
+2026-11-28 00:05:35     queue| 2026-11-28 00:05:35       3834/11311 prompts, 25.9 min, eta 50.4 min, prefix 1703 tok
+2026-11-28 00:27:41     queue| 2026-11-28 00:27:41       5123/11311 prompts, 48.0 min, eta 57.9 min, prefix 986 tok
+2026-11-28 00:47:35     queue| 2026-11-28 00:47:35       6371/11311 prompts, 67.9 min, eta 52.6 min, prefix 954 tok
+2026-11-28 00:54:44 [qwen_download] done: 15.2 GB
+2026-11-28 01:09:26 [c7b_fetch] final status {'a': 'KernelWorkerStatus.COMPLETE', 'b': 'KernelWorkerStatus.COMPLETE'}
+2026-11-28 01:10:10 [c7b_fetch] done: status {'a': 'KernelWorkerStatus.COMPLETE', 'b': 'KernelWorkerStatus.COMPLETE'}; installed 20 caches; A4 found
+2026-11-28 01:10:10 [c7b_analysis] start
+2026-11-28 01:10:33     c7b_a4_unseen|   wu_iqbal     LLM-ic:logprob       20s
+2026-11-28 01:10:53     c7b_a4_unseen|   wu_iqbal     LLM-ic:verbal_exp    19s
+2026-11-28 01:11:10     c7b_a4_unseen|   wu_iqbal     LLM-zs:logprob       17s
+2026-11-28 01:11:48     c7b_a4_unseen|   wu_iqbal     H7 LightGBM+LLM      38s
+2026-11-28 01:12:29     c7b_a4_unseen|   wu_iqbal     H7 LogReg+LLM        40s
+2026-11-28 01:12:58     c7b_a4_unseen|   wu_iqbal     LightGBM (no LLM)    29s
+2026-11-28 01:13:18     c7b_a4_unseen|   cider        LLM-ic:logprob       20s
+2026-11-28 01:13:37     c7b_a4_unseen|   cider        LLM-ic:verbal_exp    19s
+2026-11-28 01:13:55     c7b_a4_unseen|   cider        LLM-zs:logprob       18s
+2026-11-28 01:14:36     c7b_a4_unseen|   cider        H7 LightGBM+LLM      40s
+
+===== restart 11/28/2026 01:23:16 =====

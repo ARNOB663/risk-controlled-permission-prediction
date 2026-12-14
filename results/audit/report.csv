@@ -1,0 +1,1566 @@
+doc,item,printed,recomputed,ok
+16,§2 crc_user settings,56.0,56.0,True
+16,§2 crc_user FA rejected,0.0,0.0,True
+16,§2 crc_user FD rejected,0.0,0.0,True
+16,§2 crc_user_tail settings,56.0,56.0,True
+16,§2 crc_user_tail FA rejected,0.0,0.0,True
+16,§2 crc_user_tail FD rejected,0.0,0.0,True
+16,§2 crc_user_group settings,56.0,56.0,True
+16,§2 crc_user_group FA rejected,0.0,0.0,True
+16,§2 crc_user_group FD rejected,0.0,0.0,True
+16,§2 ltt_user settings,56.0,56.0,True
+16,§2 ltt_user FA rejected,0.0,0.0,True
+16,§2 ltt_user FD rejected,0.0,0.0,True
+16,§2 chow_isotonic settings,56.0,56.0,True
+16,§2 chow_isotonic FA rejected,0.0,0.0,True
+16,§2 chow_isotonic FD rejected,0.0,0.0,True
+16,§2 sgr settings,56.0,56.0,True
+16,§2 sgr FA rejected,3.0,3.0,True
+16,§2 sgr FD rejected,0.0,0.0,True
+16,§2 crc_decision settings,56.0,56.0,True
+16,§2 crc_decision FA rejected,0.0,0.0,True
+16,§2 crc_decision FD rejected,12.0,12.0,True
+16,§2 mondrian_sets settings,56.0,56.0,True
+16,§2 mondrian_sets FA rejected,0.0,0.0,True
+16,§2 mondrian_sets FD rejected,12.0,12.0,True
+16,§2 crc_user_matchband settings,56.0,56.0,True
+16,§2 crc_user_matchband FA rejected,0.0,0.0,True
+16,§2 crc_user_matchband FD rejected,10.0,10.0,True
+16,§2 conf_cutoff settings,56.0,56.0,True
+16,§2 conf_cutoff FA rejected,11.0,11.0,True
+16,§2 conf_cutoff FD rejected,13.0,13.0,True
+16,§2 fixed_band settings,56.0,56.0,True
+16,§2 fixed_band FA rejected,22.0,22.0,True
+16,§2 fixed_band FD rejected,11.0,11.0,True
+16,§2 conformal_sets settings,56.0,56.0,True
+16,§2 conformal_sets FA rejected,26.0,26.0,True
+16,§2 conformal_sets FD rejected,13.0,13.0,True
+16,§2 sgr FA rejections on D1,3.0,3.0,True
+16,§2 crc_decision FD rejections on D4,12.0,12.0,True
+16,§2 mondrian_sets FD rejections on D4,12.0,12.0,True
+16,§2 ours smallest raw p FA,0.47,0.4678,True
+16,§2 ours smallest raw p FD,0.16,0.1629,True
+16,§2 naive raw p<0.05 FA settings,18.0,18.0,True
+16,§2 naive raw p<0.05 FA on D2,6.0,6.0,True
+16,§2 naive raw p<0.05 FA on D4,9.0,9.0,True
+16,§2 naive raw p<0.05 FA on D1,3.0,3.0,True
+16,§2 naive raw p<0.05 FA on D3,0.0,0.0,True
+16,§2 naive smallest raw p,0.0015,0.0015,True
+16,§2 naive smallest-p setting is D2,1.0,1.0,True
+16,§2 naive smallest-p excess (pts),6.7,6.7247,True
+16,§2 users per dataset [min],169.0,169.0,True
+16,§2 users per dataset [max],846.0,846.0,True
+16,H4 agreement 53/56,1.0,1.0,True
+16,H4 p = 4e-13,1.0,1.0,True
+16,§1 boot/split median,1.5,1.545,True
+16,§1 boot/split range [min],0.4,0.4319,True
+16,§1 boot/split range [max],2.1,2.1013,True
+16,§1 boot/seed median,1.45,1.4507,True
+16,§1 boot/seed range [min],0.2,0.2272,True
+16,§1 boot/seed range [max],4.9,4.9292,True
+16,Family A tests,392.0,392.0,True
+16,Family A conformal_sets significant,40.0,40.0,True
+16,Family A conformal_sets mean diff,5.9,5.8864,True
+16,Family A crc_decision significant,38.0,38.0,True
+16,Family A crc_decision mean diff,2.0,1.9766,True
+16,Family A mondrian_sets significant,38.0,38.0,True
+16,Family A mondrian_sets mean diff,1.9,1.8863,True
+16,Family A fixed_band significant,34.0,34.0,True
+16,Family A fixed_band mean diff,2.9,2.9348,True
+16,Family A conf_cutoff significant,20.0,20.0,True
+16,Family A conf_cutoff mean diff,-1.4,-1.398,True
+16,Family A sgr significant,10.0,10.0,True
+16,Family A sgr mean diff,-2.7,-2.7205,True
+16,Family A chow_isotonic significant,7.0,7.0,True
+16,Family A chow_isotonic mean diff,-3.9,-3.9031,True
+16,Family B sgr significant,53.0,53.0,True
+16,Family B sgr tests,53.0,53.0,True
+16,Family B sgr extra asks,32.7,32.6507,True
+16,Family B chow_isotonic significant,54.0,54.0,True
+16,Family B chow_isotonic tests,56.0,56.0,True
+16,Family B chow_isotonic extra asks,24.1,24.1233,True
+16,Family B ltt_user significant,51.0,51.0,True
+16,Family B ltt_user tests,56.0,56.0,True
+16,Family B ltt_user extra asks,9.2,9.1915,True
+16,Family C rejected,0.0,0.0,True
+16,Family C max tail (%),12.4,12.426,True
+17,§2 best alpha mode D1 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D1 c_leak=5,15.0,15.0,True
+17,§2 best alpha mode D1 c_leak=10,10.0,10.0,True
+17,§2 best alpha mode D1 c_leak=20,5.0,5.0,True
+17,§2 best alpha mode D1 c_leak=50,5.0,5.0,True
+17,§2 best alpha mode D2 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D2 c_leak=5,15.0,15.0,True
+17,§2 best alpha mode D2 c_leak=10,5.0,5.0,True
+17,§2 best alpha mode D2 c_leak=20,5.0,5.0,True
+17,§2 best alpha mode D2 c_leak=50,5.0,5.0,True
+17,§2 best alpha mode D3 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D3 c_leak=5,10.0,10.0,True
+17,§2 best alpha mode D3 c_leak=10,5.0,5.0,True
+17,§2 best alpha mode D3 c_leak=20,1.0,1.0,True
+17,§2 best alpha mode D3 c_leak=50,1.0,1.0,True
+17,§2 best alpha mode D4 c_leak=2,15.0,15.0,True
+17,§2 best alpha mode D4 c_leak=5,15.0,15.0,True
+17,§2 best alpha mode D4 c_leak=10,1.0,1.0,True
+17,§2 best alpha mode D4 c_leak=20,1.0,1.0,True
+17,§2 best alpha mode D4 c_leak=50,1.0,1.0,True
+17,§2 ours/band median D1 c_leak=2,0.78,0.7812,True
+17,§2 ours/band median D1 c_leak=5,0.73,0.7278,True
+17,§2 ours/band median D1 c_leak=10,0.66,0.6579,True
+17,§2 ours/band median D1 c_leak=20,0.49,0.4909,True
+17,§2 ours/band median D1 c_leak=50,0.3,0.3018,True
+17,§2 ours/band median D2 c_leak=2,0.76,0.762,True
+17,§2 ours/band median D2 c_leak=5,0.86,0.8582,True
+17,§2 ours/band median D2 c_leak=10,0.87,0.8724,True
+17,§2 ours/band median D2 c_leak=20,0.81,0.8099,True
+17,§2 ours/band median D2 c_leak=50,0.78,0.7751,True
+17,§2 ours/band median D3 c_leak=2,0.63,0.6343,True
+17,§2 ours/band median D3 c_leak=5,0.74,0.7412,True
+17,§2 ours/band median D3 c_leak=10,0.74,0.7412,True
+17,§2 ours/band median D3 c_leak=20,0.56,0.5624,True
+17,§2 ours/band median D3 c_leak=50,0.28,0.2796,True
+17,§2 ours/band median D4 c_leak=2,0.93,0.9324,True
+17,§2 ours/band median D4 c_leak=5,1.12,1.1249,True
+17,§2 ours/band median D4 c_leak=10,1.15,1.1539,True
+17,§2 ours/band median D4 c_leak=20,1.09,1.0932,True
+17,§2 ours/band median D4 c_leak=50,1.01,1.0109,True
+17,§2 band cost at c_leak=50 on D1/D3 (median over scorers) [min],3.4,3.3647,True
+17,§2 band cost at c_leak=50 on D1/D3 (median over scorers) [max],3.8,3.7558,True
+17,§3.2 band / ours at c_leak=50 on D1/D3 (doc: about 3.3-3.6x) [min],3.3,3.314,True
+17,§3.2 band / ours at c_leak=50 on D1/D3 (doc: about 3.3-3.6x) [max],3.6,3.5765,True
+17,"§2 ours vs best other, all [min]",0.91,0.9062,True
+17,"§2 ours vs best other, all [max]",1.56,1.5625,True
+17,"§2 ours vs best other, D1+D3 [min]",0.91,0.9062,True
+17,"§2 ours vs best other, D1+D3 [max]",1.18,1.1809,True
+17,"§2 ours vs best other, D2+D4 [min]",0.98,0.9805,True
+17,"§2 ours vs best other, D2+D4 [max]",1.56,1.5625,True
+17,§2 D2 c_leak=50 CRC at 5% cost (median over scorers),1.32,1.3236,True
+17,"§2 D4 band wrongful blocks, max (%)",37.0,37.2764,True
+17,"§2 D4 band wrongful blocks, scorers that auto-decide (%) [min]",18.0,18.3288,True
+17,"§2 D4 band wrongful blocks, scorers that auto-decide (%) [max]",37.0,37.2764,True
+18,§2 crc_user D1 auto-allow on ask-me,17.2,17.1555,True
+18,§2 crc_user D1 false allow,7.0,6.9703,True
+18,§2 crc_user D1 ask rate,40.0,40.004,True
+18,§2 crc_user D3 auto-allow on ask-me,27.5,27.5075,True
+18,§2 crc_user D3 false allow,6.3,6.2994,True
+18,§2 crc_user D3 ask rate,28.7,28.7214,True
+18,§2 crc_user D4 auto-allow on ask-me,7.1,7.0971,True
+18,§2 crc_user D4 false allow,6.2,6.2406,True
+18,§2 crc_user D4 ask rate,75.9,75.9094,True
+18,"§2 crc_user D1 leak on 'No, but ask me'",12.0,12.0317,True
+18,§2 crc_user_consent@1 D1 auto-allow on ask-me,7.5,7.4623,True
+18,§2 crc_user_consent@1 D1 false allow,2.8,2.8362,True
+18,§2 crc_user_consent@1 D1 ask rate,52.7,52.6793,True
+18,§2 crc_user_consent@1 D3 auto-allow on ask-me,6.9,6.8929,True
+18,§2 crc_user_consent@1 D3 false allow,1.4,1.36,True
+18,§2 crc_user_consent@1 D3 ask rate,51.0,51.0328,True
+18,§2 crc_user_consent@1 D4 auto-allow on ask-me,5.8,5.7816,True
+18,§2 crc_user_consent@1 D4 false allow,5.1,5.0765,True
+18,§2 crc_user_consent@1 D4 ask rate,77.1,77.1351,True
+18,"§2 crc_user_consent@1 D1 leak on 'No, but ask me'",4.8,4.7665,True
+18,§2 crc_user_consent@2 D1 auto-allow on ask-me,15.3,15.3183,True
+18,§2 crc_user_consent@2 D1 false allow,6.3,6.2853,True
+18,§2 crc_user_consent@2 D1 ask rate,42.2,42.1817,True
+18,§2 crc_user_consent@2 D3 auto-allow on ask-me,14.5,14.5289,True
+18,§2 crc_user_consent@2 D3 false allow,3.2,3.1537,True
+18,§2 crc_user_consent@2 D3 ask rate,39.6,39.6223,True
+18,§2 crc_user_consent@2 D4 auto-allow on ask-me,7.1,7.0835,True
+18,§2 crc_user_consent@2 D4 false allow,6.2,6.2151,True
+18,§2 crc_user_consent@2 D4 ask rate,75.9,75.9309,True
+18,"§2 crc_user_consent@2 D1 leak on 'No, but ask me'",10.6,10.5845,True
+18,§2 ltt_user D1 auto-allow on ask-me,4.8,4.7903,True
+18,§2 ltt_user D1 false allow,1.8,1.8442,True
+18,§2 ltt_user D1 ask rate,57.6,57.5973,True
+18,§2 ltt_user D3 auto-allow on ask-me,18.0,17.9589,True
+18,§2 ltt_user D3 false allow,4.0,3.9781,True
+18,§2 ltt_user D3 ask rate,38.8,38.7707,True
+18,§2 ltt_user D4 auto-allow on ask-me,3.0,3.0181,True
+18,§2 ltt_user D4 false allow,2.7,2.7485,True
+18,§2 ltt_user D4 ask rate,79.5,79.5369,True
+18,"§2 ltt_user D1 leak on 'No, but ask me'",3.1,3.1157,True
+18,§2 crc_user_tail D1 auto-allow on ask-me,11.5,11.4562,True
+18,§2 crc_user_tail D1 false allow,4.5,4.4648,True
+18,§2 crc_user_tail D1 ask rate,47.0,46.9757,True
+18,§2 crc_user_tail D3 auto-allow on ask-me,14.7,14.7496,True
+18,§2 crc_user_tail D3 false allow,3.1,3.1235,True
+18,§2 crc_user_tail D3 ask rate,38.4,38.3757,True
+18,§2 crc_user_tail D4 auto-allow on ask-me,3.9,3.9489,True
+18,§2 crc_user_tail D4 false allow,3.7,3.6891,True
+18,§2 crc_user_tail D4 ask rate,78.6,78.5772,True
+18,"§2 crc_user_tail D1 leak on 'No, but ask me'",7.6,7.6445,True
+18,§2 crc_decision D1 auto-allow on ask-me,27.5,27.481,True
+18,§2 crc_decision D1 false allow,11.9,11.8915,True
+18,§2 crc_decision D1 ask rate,22.9,22.8842,True
+18,§2 crc_decision D3 auto-allow on ask-me,22.1,22.134,True
+18,§2 crc_decision D3 false allow,4.9,4.8552,True
+18,§2 crc_decision D3 ask rate,32.0,31.9732,True
+18,§2 crc_decision D4 auto-allow on ask-me,11.5,11.4556,True
+18,§2 crc_decision D4 false allow,9.9,9.9187,True
+18,§2 crc_decision D4 ask rate,59.3,59.2794,True
+18,"§2 crc_decision D1 leak on 'No, but ask me'",19.4,19.3622,True
+18,§2 fixed_band D1 auto-allow on ask-me,48.8,48.815,True
+18,§2 fixed_band D1 false allow,24.0,24.011,True
+18,§2 fixed_band D1 ask rate,22.9,22.9075,True
+18,§2 fixed_band D3 auto-allow on ask-me,44.5,44.529,True
+18,§2 fixed_band D3 false allow,10.7,10.6575,True
+18,§2 fixed_band D3 ask rate,26.0,26.033,True
+18,§2 fixed_band D4 auto-allow on ask-me,3.8,3.8395,True
+18,§2 fixed_band D4 false allow,3.2,3.2445,True
+18,§2 fixed_band D4 ask rate,59.3,59.2755,True
+18,"§2 fixed_band D1 leak on 'No, but ask me'",36.5,36.469,True
+18,§2 conformal_sets D1 auto-allow on ask-me,48.1,48.0542,True
+18,§2 conformal_sets D1 false allow,24.4,24.3767,True
+18,§2 conformal_sets D1 ask rate,24.2,24.2102,True
+18,§2 conformal_sets D3 auto-allow on ask-me,38.3,38.3006,True
+18,§2 conformal_sets D3 false allow,10.3,10.264,True
+18,§2 conformal_sets D3 ask rate,35.2,35.2054,True
+18,§2 conformal_sets D4 auto-allow on ask-me,3.4,3.3619,True
+18,§2 conformal_sets D4 false allow,3.0,2.98,True
+18,§2 conformal_sets D4 ask rate,64.5,64.4639,True
+18,"§2 conformal_sets D1 leak on 'No, but ask me'",36.1,36.0628,True
+18,§2 chow_isotonic D1 auto-allow on ask-me,21.9,21.852,True
+18,§2 chow_isotonic D1 false allow,9.2,9.2255,True
+18,§2 chow_isotonic D1 ask rate,58.2,58.1605,True
+18,§2 chow_isotonic D3 auto-allow on ask-me,14.8,14.8106,True
+18,§2 chow_isotonic D3 false allow,3.1,3.1399,True
+18,§2 chow_isotonic D3 ask rate,62.0,61.9991,True
+18,§2 chow_isotonic D4 auto-allow on ask-me,0.1,0.102,True
+18,§2 chow_isotonic D4 false allow,0.1,0.081,True
+18,§2 chow_isotonic D4 ask rate,83.7,83.7431,True
+18,"§2 chow_isotonic D1 leak on 'No, but ask me'",15.2,15.1752,True
+18,§2 sgr D1 auto-allow on ask-me,24.6,24.622,True
+18,§2 sgr D1 false allow,11.7,11.6988,True
+18,§2 sgr D1 ask rate,59.6,59.5592,True
+18,§2 sgr D3 auto-allow on ask-me,20.8,20.7654,True
+18,§2 sgr D3 false allow,5.2,5.1576,True
+18,§2 sgr D3 ask rate,63.6,63.6143,True
+18,§2 sgr D4 auto-allow on ask-me,0.0,0.0061,True
+18,§2 sgr D4 false allow,0.0,0.019,True
+18,§2 sgr D4 ask rate,99.3,99.3076,True
+18,"§2 sgr D1 leak on 'No, but ask me'",17.8,17.8367,True
+18,§2 consent settings,44.0,44.0,True
+18,§2 consent holds,44.0,44.0,True
+18,§2 consent FA holds,44.0,44.0,True
+18,§2 price kappa=1alpha D4,1.2,1.2257,True
+18,§2 price kappa=1alpha D1,12.7,12.6753,True
+18,§2 price kappa=1alpha D3,22.3,22.3114,True
+18,§2 price kappa=2alpha D4,0.0,0.0215,True
+18,§2 price kappa=2alpha D1,2.2,2.1777,True
+18,§2 price kappa=2alpha D3,10.9,10.9009,True
+19,§2 settings (first run),300.0,300.0,True
+19,§2 FA holds,300.0,300.0,True
+19,§2 FD holds,297.0,297.0,True
+19,§2 worst FD excess (pts),2.3,2.25,True
+19,§2 worst FD at D3 k=0,1.0,1.0,True
+19,§2 ask@10% D1 ItemMean k=0,41.2,41.2,True
+19,§2 ask@10% D1 ItemMean k=2,41.2,41.17,True
+19,§2 ask@10% D1 ItemMean k=5,41.3,41.26,True
+19,§2 ask@10% D1 ItemMean k=10,40.9,40.94,True
+19,§2 ask@10% D1 LogReg (no prior) k=0,52.4,52.38,True
+19,§2 ask@10% D1 LogReg (no prior) k=2,47.8,47.84,True
+19,§2 ask@10% D1 LogReg (no prior) k=5,44.8,44.81,True
+19,§2 ask@10% D1 LogReg (no prior) k=10,38.5,38.5,True
+19,§2 ask@10% D1 LogReg + attitude prior k=0,50.8,50.78,True
+19,§2 ask@10% D1 LogReg + attitude prior k=2,46.3,46.29,True
+19,§2 ask@10% D1 LogReg + attitude prior k=5,42.6,42.65,True
+19,§2 ask@10% D1 LogReg + attitude prior k=10,37.5,37.52,True
+19,§2 ask@10% D1 LightGBM (no prior) k=0,46.0,46.01,True
+19,§2 ask@10% D1 LightGBM (no prior) k=2,47.8,47.81,True
+19,§2 ask@10% D1 LightGBM (no prior) k=5,44.6,44.63,True
+19,§2 ask@10% D1 LightGBM (no prior) k=10,34.4,34.36,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=0,50.3,50.26,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=2,49.0,48.96,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=5,41.7,41.71,True
+19,§2 ask@10% D1 LightGBM + attitude prior k=10,33.9,33.94,True
+19,§2 ask@10% D2 ItemMean k=0,68.6,68.61,True
+19,§2 ask@10% D2 ItemMean k=1,66.0,66.03,True
+19,§2 ask@10% D2 ItemMean k=2,63.9,63.93,True
+19,§2 ask@10% D2 ItemMean k=4,61.2,61.2,True
+19,§2 ask@10% D2 LogReg + attitude prior k=0,51.9,51.9,True
+19,§2 ask@10% D2 LogReg + attitude prior k=1,51.6,51.58,True
+19,§2 ask@10% D2 LogReg + attitude prior k=2,52.9,52.91,True
+19,§2 ask@10% D2 LogReg + attitude prior k=4,54.2,54.16,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=0,53.0,53.01,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=1,50.9,50.9,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=2,51.0,50.97,True
+19,§2 ask@10% D2 LightGBM + attitude prior k=4,54.3,54.27,True
+19,§2 ask@10% D3 ItemMean k=0,13.4,13.4,True
+19,§2 ask@10% D3 ItemMean k=1,13.4,13.4,True
+19,§2 ask@10% D3 ItemMean k=2,13.5,13.47,True
+19,§2 ask@10% D3 ItemMean k=5,13.4,13.4,True
+19,§2 ask@10% D3 LogReg (no prior) k=0,15.9,15.93,True
+19,§2 ask@10% D3 LogReg (no prior) k=1,5.1,5.11,True
+19,§2 ask@10% D3 LogReg (no prior) k=2,5.2,5.25,True
+19,§2 ask@10% D3 LogReg (no prior) k=5,3.0,3.03,True
+19,§2 ask@10% D3 LogReg + attitude prior k=0,8.2,8.18,True
+19,§2 ask@10% D3 LogReg + attitude prior k=1,4.9,4.89,True
+19,§2 ask@10% D3 LogReg + attitude prior k=2,5.7,5.74,True
+19,§2 ask@10% D3 LogReg + attitude prior k=5,4.7,4.69,True
+19,§2 ask@10% D4 ItemMean k=0,91.4,91.35,True
+19,§2 ask@10% D4 ItemMean k=2,92.1,92.11,True
+19,§2 ask@10% D4 ItemMean k=5,92.5,92.53,True
+19,§2 ask@10% D4 ItemMean k=10,94.4,94.39,True
+19,§2 ask@10% D4 ItemMean k=15,93.4,93.37,True
+19,§2 ask@10% D4 LogReg (no prior) k=0,70.3,70.29,True
+19,§2 ask@10% D4 LogReg (no prior) k=2,70.3,70.28,True
+19,§2 ask@10% D4 LogReg (no prior) k=5,67.9,67.87,True
+19,§2 ask@10% D4 LogReg (no prior) k=10,67.5,67.49,True
+19,§2 ask@10% D4 LogReg (no prior) k=15,67.4,67.4,True
+19,§2 ask@10% D4 LogReg + attitude prior k=0,70.6,70.65,True
+19,§2 ask@10% D4 LogReg + attitude prior k=2,69.0,69.03,True
+19,§2 ask@10% D4 LogReg + attitude prior k=5,67.6,67.63,True
+19,§2 ask@10% D4 LogReg + attitude prior k=10,66.8,66.78,True
+19,§2 ask@10% D4 LogReg + attitude prior k=15,67.0,66.95,True
+19,§2 AUROC D1 k=0 learned [min],0.72,0.72,True
+19,§2 AUROC D1 k=0 learned [max],0.76,0.762,True
+19,§2 AUROC D1 k=10 learned [min],0.85,0.8548,True
+19,§2 AUROC D1 k=10 learned [max],0.87,0.8675,True
+19,§2 AUROC D3 k=0 learned [min],0.82,0.8234,True
+19,§2 AUROC D3 k=0 learned [max],0.85,0.8537,True
+19,§2 AUROC D3 k=5 learned [min],0.89,0.8859,True
+19,§2 AUROC D3 k=5 learned [max],0.9,0.9012,True
+19,§2 AUROC D4 k=0 learned [min],0.53,0.528,True
+19,§2 AUROC D4 k=0 learned [max],0.62,0.6151,True
+19,§2 AUROC D4 k=15 learned [min],0.7,0.7042,True
+19,§2 AUROC D4 k=15 learned [max],0.73,0.7321,True
+19,§2 AUROC D2 k=0 learned [min],0.7,0.699,True
+19,§2 AUROC D2 k=0 learned [max],0.7,0.7008,True
+19,§2 AUROC D2 k=4 learned [min],0.73,0.7287,True
+19,§2 AUROC D2 k=4 learned [max],0.74,0.7353,True
+19,§2 D4 LogReg AUROC k=0 no prior,0.536,0.5363,True
+19,§2 D4 LogReg AUROC k=0 + prior,0.615,0.6151,True
+19,§2 D3 LogReg AUROC k=0 no prior,0.823,0.8234,True
+19,§2 D3 LogReg AUROC k=0 + prior,0.854,0.8537,True
+19,§3.5 D1 k=0 LightGBM+prior AUROC,0.762,0.762,True
+19,§3.5 D1 k=0 item mean AUROC,0.753,0.753,True
+19,§3.5 D1 k=0 LightGBM+prior asks more than item mean (pts),9.0,9.06,True
+19,§3.5 D1 k=0 highest AUROC is LightGBM+prior,1.0,1.0,True
+19,§3b D1 item mean k=0,41.2,41.2,True
+19,§3b D1 best learned k=0,46.0,46.01,True
+19,§3b D1 LLM zs k=0,54.4,54.43,True
+19,§3b D2 item mean k=0,68.6,68.61,True
+19,§3b D2 best learned k=0,51.6,51.61,True
+19,§3b D2 LLM zs k=0,70.6,70.65,True
+19,§3b D3 item mean k=0,13.4,13.4,True
+19,§3b D3 best learned k=0,8.2,8.18,True
+19,§3b D3 LLM zs k=0,11.6,11.64,True
+19,§3b D4 item mean k=0,91.4,91.35,True
+19,§3b D4 best learned k=0,70.2,70.15,True
+19,§3b D4 LLM zs k=0,69.3,69.35,True
+19,§3b D4 item mean AUROC,0.5,0.5031,True
+19,§3b D4 LLM AUROC,0.54,0.5418,True
+19,§3b LLM FA max excess (pts),-0.5,-0.47,True
+19,§3b LLM FD max excess (pts),0.2,0.17,True
+19,§3b D1/D2 LLM gap to best alternative [min],13.0,13.23,True
+19,§3b D1/D2 LLM gap to best alternative [max],19.0,19.04,True
+20,§3 crc_user eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user eps=0.05 e2e holds,19.0,19.0,True
+20,§3 crc_user eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user eps=0.1 e2e holds,10.0,10.0,True
+20,§3 crc_user eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user eps=0.2 e2e holds,6.0,6.0,True
+20,§3 crc_user eps=0.2 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.05 e2e holds,24.0,24.0,True
+20,§3 crc_user_noisy eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.1 e2e holds,19.0,19.0,True
+20,§3 crc_user_noisy eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user_noisy eps=0.2 e2e holds,14.0,14.0,True
+20,§3 crc_user_noisy eps=0.2 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.05 e2e holds,24.0,24.0,True
+20,§3 crc_user_noisy_hat10 eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.1 e2e holds,19.0,19.0,True
+20,§3 crc_user_noisy_hat10 eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user_noisy_hat10 eps=0.2 e2e holds,10.0,10.0,True
+20,§3 crc_user_noisy_hat10 eps=0.2 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.0 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.0 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.05 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.05 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.1 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.1 settings,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.2 e2e holds,28.0,28.0,True
+20,§3 crc_user_noisy_joint eps=0.2 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.0 e2e holds,19.0,19.0,True
+20,§3 crc_decision eps=0.0 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.05 e2e holds,8.0,8.0,True
+20,§3 crc_decision eps=0.05 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.1 e2e holds,4.0,4.0,True
+20,§3 crc_decision eps=0.1 settings,28.0,28.0,True
+20,§3 crc_decision eps=0.2 e2e holds,4.0,4.0,True
+20,§3 crc_decision eps=0.2 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.0 e2e holds,11.0,11.0,True
+20,§3 fixed_band eps=0.0 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.05 e2e holds,8.0,8.0,True
+20,§3 fixed_band eps=0.05 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.1 e2e holds,6.0,6.0,True
+20,§3 fixed_band eps=0.1 settings,28.0,28.0,True
+20,§3 fixed_band eps=0.2 e2e holds,1.0,1.0,True
+20,§3 fixed_band eps=0.2 settings,28.0,28.0,True
+20,§3 plain excess mean eps=0.0,-2.0,-2.017,True
+20,§3 plain excess mean eps=0.05,0.2,0.2015,True
+20,§3 plain excess mean eps=0.1,2.4,2.4198,True
+20,§3 plain excess mean eps=0.2,6.9,6.8565,True
+20,§3 plain worst excess,18.6,18.613,True
+20,§3 noisy failures (eps>0),27.0,27.0,True
+20,§3 noisy failures that are infeasible,27.0,27.0,True
+20,§3 noisy holds (eps>0),57.0,57.0,True
+20,§3 noisy settings never at the floor,44.0,44.0,True
+20,§3 noisy holds where never at the floor,44.0,44.0,True
+20,§3 joint auto-decision FD excess mean eps=0.05,10.2,10.2497,True
+20,§3 joint end-to-end FD excess mean eps=0.05,12.6,12.6098,True
+20,§3 joint auto-decision FD excess mean eps=0.1,17.6,17.6024,True
+20,§3 joint end-to-end FD excess mean eps=0.1,21.8,21.8391,True
+20,§3 joint auto-decision FD excess mean eps=0.2,26.9,26.8675,True
+20,§3 joint end-to-end FD excess mean eps=0.2,34.4,34.3583,True
+20,§3 joint worst FD is 100%,100.0,100.0,True
+20,§3 joint worst on D4 at 1%,1.0,1.0,True
+20,§3 D4 calibration users,72.0,72.0,True
+20,§3 asks of the plain rule,50.1,50.1216,True
+20,§3 asks of joint at eps=20%,31.0,31.0414,True
+20,§3 asks of joint over eps=5-20%,36.0,36.0258,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.0 e2e FA,6.9,6.878,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.0 auto FD,19.8,19.832,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.0 ask,38.4,38.352,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.0 e2e FA,7.1,7.112,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.0 auto FD,18.1,18.101,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.0 ask,54.3,54.281,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.0 e2e FA,9.1,9.088,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.0 auto FD,20.3,20.339,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.0 ask,4.0,3.968,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.0 e2e FA,8.2,8.166,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.0 auto FD,21.4,21.431,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.0 ask,67.7,67.684,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.1 e2e FA,6.7,6.685,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.1 auto FD,19.8,19.832,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.1 ask,48.1,48.08,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.1 e2e FA,7.7,7.74,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.1 auto FD,18.1,18.101,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.1 ask,62.1,62.093,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.1 e2e FA,9.2,9.203,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.1 auto FD,20.3,20.339,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.1 ask,4.2,4.187,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.1 e2e FA,8.6,8.617,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.1 auto FD,21.4,21.431,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.1 ask,75.1,75.111,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.2 e2e FA,7.6,7.581,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.2 auto FD,20.8,20.816,True
+20,§3 LogReg@10% crc_user_noisy_joint D1 eps=0.2 ask,58.0,57.982,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.2 e2e FA,7.8,7.792,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.2 auto FD,32.9,32.947,True
+20,§3 LogReg@10% crc_user_noisy_joint D2 eps=0.2 ask,51.4,51.373,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.2 e2e FA,9.2,9.243,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.2 auto FD,20.3,20.339,True
+20,§3 LogReg@10% crc_user_noisy_joint D3 eps=0.2 ask,4.7,4.734,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.2 e2e FA,8.4,8.368,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.2 auto FD,54.6,54.605,True
+20,§3 LogReg@10% crc_user_noisy_joint D4 eps=0.2 ask,41.7,41.727,True
+20,§4.3 joint holds overall,112.0,112.0,True
+21,§3 static c2u FA,12.5,12.48,True
+21,§3 static c2u FD,11.4,11.43,True
+21,§3 static c2u burden,74.6,74.61,True
+21,§3 static u2c FA,5.6,5.59,True
+21,§3 static u2c FD,29.0,29.0,True
+21,§3 static u2c burden,63.4,63.37,True
+21,§3 static h2a FA,6.1,6.11,True
+21,§3 static h2a FD,17.3,17.32,True
+21,§3 static h2a burden,61.8,61.76,True
+21,§3 naive_feedback c2u FA,19.8,19.79,True
+21,§3 naive_feedback c2u late FA,22.4,22.35,True
+21,§3 naive_feedback c2u FD,22.0,21.97,True
+21,§3 naive_feedback c2u burden,55.0,54.96,True
+21,§3 naive_feedback u2c FA,10.2,10.16,True
+21,§3 naive_feedback u2c late FA,12.9,12.87,True
+21,§3 naive_feedback u2c FD,39.7,39.65,True
+21,§3 naive_feedback u2c burden,48.6,48.56,True
+21,§3 naive_feedback h2a FA,11.5,11.45,True
+21,§3 naive_feedback h2a late FA,14.2,14.16,True
+21,§3 naive_feedback h2a FD,28.4,28.41,True
+21,§3 naive_feedback h2a burden,41.7,41.67,True
+21,§3 audit_only@0.1 c2u FA,1.9,1.88,True
+21,§3 audit_only@0.1 c2u FD,10.9,10.86,True
+21,§3 audit_only@0.1 c2u burden,87.7,87.7,True
+21,§3 audit_only@0.1 u2c FA,1.7,1.65,True
+21,§3 audit_only@0.1 u2c FD,9.2,9.17,True
+21,§3 audit_only@0.1 u2c burden,89.3,89.29,True
+21,§3 audit_only@0.1 h2a FA,0.1,0.1,True
+21,§3 audit_only@0.1 h2a FD,3.1,3.14,True
+21,§3 audit_only@0.1 h2a burden,94.9,94.9,True
+21,§3 audit_only@0.2 c2u FA,4.1,4.11,True
+21,§3 audit_only@0.2 c2u FD,13.5,13.51,True
+21,§3 audit_only@0.2 c2u burden,84.9,84.94,True
+21,§3 audit_only@0.2 u2c FA,4.3,4.3,True
+21,§3 audit_only@0.2 u2c FD,12.6,12.57,True
+21,§3 audit_only@0.2 u2c burden,84.9,84.91,True
+21,§3 audit_only@0.2 h2a FA,1.5,1.49,True
+21,§3 audit_only@0.2 h2a FD,7.7,7.67,True
+21,§3 audit_only@0.2 h2a burden,87.2,87.24,True
+21,§3 audit_switch@0.1 c2u FA,9.8,9.77,True
+21,§3 audit_switch@0.1 c2u late FA,6.0,5.96,True
+21,§3 audit_switch@0.1 c2u FD,13.6,13.55,True
+21,§3 audit_switch@0.1 c2u burden,77.5,77.52,True
+21,§3 audit_switch@0.1 u2c FA,5.4,5.41,True
+21,§3 audit_switch@0.1 u2c late FA,5.5,5.47,True
+21,§3 audit_switch@0.1 u2c FD,25.3,25.32,True
+21,§3 audit_switch@0.1 u2c burden,70.3,70.33,True
+21,§3 audit_switch@0.1 h2a FA,6.0,5.98,True
+21,§3 audit_switch@0.1 h2a late FA,5.8,5.82,True
+21,§3 audit_switch@0.1 h2a FD,17.2,17.18,True
+21,§3 audit_switch@0.1 h2a burden,65.6,65.63,True
+21,§4.3 stream lengths (users) [min],85.0,85.0,True
+21,§4.3 stream lengths (users) [max],163.0,163.0,True
+21,"§4.3 audit users per stream (mean, rho=10%/20%) [min]",8.0,7.8,True
+21,"§4.3 audit users per stream (mean, rho=10%/20%) [max]",34.0,33.52,True
+21,"§4.1 Ask-feedback Ask rate, final batch (%) [min]",29.0,29.1217,True
+21,"§4.1 Ask-feedback Ask rate, final batch (%) [max]",43.0,43.2709,True
+21,§4.3 switch late FA (%) [min],5.5,5.47,True
+21,§4.3 switch late FA (%) [max],6.0,5.96,True
+22,§2 crc settings,112.0,112.0,True
+22,§2 crc FA holds,112.0,112.0,True
+22,§2 crc budget holds,112.0,112.0,True
+22,§2 firstcome settings,112.0,112.0,True
+22,§2 firstcome FA holds,112.0,112.0,True
+22,§2 firstcome budget holds,112.0,112.0,True
+22,§2 unconstrained FD D1,19.8,19.832,True
+22,§2 unconstrained FD D2,18.1,18.101,True
+22,§2 unconstrained FD D3,20.3,20.339,True
+22,§2 unconstrained FD D4,21.4,21.431,True
+22,§2 FD ours D1 B=0.1,55.0,55.017,True
+22,§2 FD first-come D1 B=0.1,56.2,56.24,True
+22,§2 FD ours D1 B=0.2,41.7,41.724,True
+22,§2 FD first-come D1 B=0.2,46.0,45.963,True
+22,§2 FD ours D1 B=0.3,29.8,29.765,True
+22,§2 FD first-come D1 B=0.3,37.6,37.591,True
+22,§2 FD ours D1 B=0.5,20.0,19.971,True
+22,§2 FD first-come D1 B=0.5,24.8,24.839,True
+22,§2 FD ours D2 B=0.1,71.9,71.886,True
+22,§2 FD first-come D2 B=0.1,69.6,69.555,True
+22,§2 FD ours D2 B=0.2,58.2,58.235,True
+22,§2 FD first-come D2 B=0.2,57.0,57.038,True
+22,§2 FD ours D2 B=0.3,45.3,45.304,True
+22,§2 FD first-come D2 B=0.3,46.0,46.031,True
+22,§2 FD ours D2 B=0.5,23.5,23.475,True
+22,§2 FD first-come D2 B=0.5,26.7,26.699,True
+22,§2 FD ours D3 B=0.1,20.5,20.472,True
+22,§2 FD first-come D3 B=0.1,24.1,24.075,True
+22,§2 FD ours D3 B=0.2,20.3,20.339,True
+22,§2 FD first-come D3 B=0.2,21.1,21.086,True
+22,§2 FD ours D3 B=0.3,20.3,20.339,True
+22,§2 FD first-come D3 B=0.3,20.7,20.667,True
+22,§2 FD ours D3 B=0.5,20.3,20.339,True
+22,§2 FD first-come D3 B=0.5,20.4,20.368,True
+22,§2 FD ours D4 B=0.1,81.7,81.736,True
+22,§2 FD first-come D4 B=0.1,84.7,84.727,True
+22,§2 FD ours D4 B=0.2,71.3,71.282,True
+22,§2 FD first-come D4 B=0.2,79.3,79.346,True
+22,§2 FD ours D4 B=0.3,61.7,61.675,True
+22,§2 FD first-come D4 B=0.3,71.6,71.608,True
+22,§2 FD ours D4 B=0.5,41.1,41.132,True
+22,§2 FD first-come D4 B=0.5,55.9,55.925,True
+22,§2 mean FD advantage (pts),5.1,5.0892,True
+22,§2 share of settings better (%),83.0,83.0357,True
+22,§2 advantage range (pts) [min],-3.3,-3.33,True
+22,§2 advantage range (pts) [max],16.8,16.756,True
+22,§3.3 D4 B=50% advantage (up to 15),15.0,14.793,True
+22,§3.2 FD at B=10% on D1/D2/D4 (%) [min],55.0,55.017,True
+22,§3.2 FD at B=10% on D1/D2/D4 (%) [max],82.0,81.736,True
+22,§3.2 D3 unconstrained ask (%),4.0,3.968,True
+23,§1 AUROC ic D1,0.755,0.7553,True
+23,§1 AUROC zs D1,0.705,0.7053,True
+23,§1 AUROC ic D2,0.576,0.5765,True
+23,§1 AUROC zs D2,0.554,0.5545,True
+23,§1 AUROC ic D3,0.805,0.8053,True
+23,§1 AUROC zs D3,0.782,0.782,True
+23,§1 AUROC ic D4,0.593,0.5931,True
+23,§1 AUROC zs D4,0.56,0.5597,True
+23,§1 mean P(Yes) D1,0.2,0.2009,True
+23,"§1 allow rate, target rows D1",0.68,0.6787,True
+23,§1 mean P(Yes) D2,0.05,0.0511,True
+23,"§1 allow rate, target rows D2",0.5,0.4959,True
+23,§1 mean P(Yes) D3,0.58,0.5804,True
+23,"§1 allow rate, target rows D3",0.67,0.6679,True
+23,§1 mean P(Yes) D4,0.06,0.0637,True
+23,"§1 allow rate, target rows D4",0.35,0.3492,True
+23,§1 mean Yes/No mass [min],0.95,0.9512,True
+23,§1 mean Yes/No mass [max],1.0,1.0,True
+23,§1 mean digit mass [min],0.995,0.9949,True
+23,§1 mean digit mass [max],1.0,1.0,True
+23,§2 top-value share verbal_greedy D1,0.29,0.2878,True
+23,§2 top-value share verbal_greedy D2,0.3,0.2987,True
+23,§2 top-value share verbal_greedy D3,0.38,0.3781,True
+23,§2 top-value share verbal_greedy D4,0.2,0.1994,True
+23,§2 top-value share sample_yn@5 D1,0.69,0.6866,True
+23,§2 top-value share sample_yn@5 D2,0.91,0.9061,True
+23,§2 top-value share sample_yn@5 D3,0.48,0.4793,True
+23,§2 top-value share sample_yn@5 D4,0.9,0.8952,True
+23,§2 top-value share sample_yn@10 D1,0.63,0.6312,True
+23,§2 top-value share sample_yn@10 D2,0.89,0.888,True
+23,§2 top-value share sample_yn@10 D3,0.45,0.4512,True
+23,§2 top-value share sample_yn@10 D4,0.88,0.8766,True
+23,§2 top-value share sample_verbal@5 D1,0.05,0.051,True
+23,§2 top-value share sample_verbal@5 D2,0.11,0.1059,True
+23,§2 top-value share sample_verbal@5 D3,0.08,0.0779,True
+23,§2 top-value share sample_verbal@5 D4,0.05,0.0536,True
+23,§2 distinct values verbal_greedy (max over datasets),10.0,10.0,True
+23,§2 distinct values sample_yn@5 (max over datasets),6.0,6.0,True
+23,§2 distinct values sample_yn@10 (max over datasets),11.0,11.0,True
+23,§2 distinct values sample_verbal@5 (max over datasets),46.0,46.0,True
+23,§2 ask@10% ic logprob D1,47.8,47.76,True
+23,§2 ask@10% ic logprob D2,67.6,67.58,True
+23,§2 ask@10% ic logprob D3,26.1,26.14,True
+23,§2 ask@10% ic logprob D4,67.7,67.69,True
+23,§2 ask@10% ic verbal_exp D1,53.5,53.47,True
+23,§2 ask@10% ic verbal_exp D2,68.1,68.08,True
+23,§2 ask@10% ic verbal_exp D3,51.0,51.04,True
+23,§2 ask@10% ic verbal_exp D4,68.6,68.58,True
+23,§2 ask@10% ic verbal_greedy D1,69.7,69.68,True
+23,§2 ask@10% ic verbal_greedy D2,96.1,96.09,True
+23,§2 ask@10% ic verbal_greedy D3,63.7,63.72,True
+23,§2 ask@10% ic verbal_greedy D4,84.2,84.17,True
+23,§2 ask@10% ic sample_yn@5 D1,80.7,80.73,True
+23,§2 ask@10% ic sample_yn@5 D2,91.5,91.47,True
+23,§2 ask@10% ic sample_yn@5 D3,65.1,65.1,True
+23,§2 ask@10% ic sample_yn@5 D4,91.8,91.79,True
+23,§2 ask@10% ic sample_yn@10 D1,80.2,80.24,True
+23,§2 ask@10% ic sample_yn@10 D2,90.4,90.43,True
+23,§2 ask@10% ic sample_yn@10 D3,63.6,63.62,True
+23,§2 ask@10% ic sample_yn@10 D4,91.3,91.35,True
+23,§2 ask@10% ic sample_verbal@5 D1,57.9,57.86,True
+23,§2 ask@10% ic sample_verbal@5 D2,70.4,70.38,True
+23,§2 ask@10% ic sample_verbal@5 D3,54.1,54.12,True
+23,§2 ask@10% ic sample_verbal@5 D4,72.3,72.34,True
+23,§2 sampled Yes/No asks at 5% [min],92.0,92.01,True
+23,§2 sampled Yes/No asks at 5% [max],100.0,100.0,True
+23,"§2 max FA excess over alpha, all LLM scorers (pts)",-0.6,-0.57,True
+23,§3 band D4 LLM-zs:logprob ask_rate,0.0,0.0,True
+23,§3 band D4 LLM-zs:logprob fpr_user,0.0,0.0,True
+23,§3 band D4 LLM-zs:logprob fdr_user,100.0,100.0,True
+23,§3 band D2 LLM-zs:logprob ask_rate,2.2,2.19,True
+23,§3 band D2 LLM-zs:logprob fpr_user,0.5,0.54,True
+23,§3 band D2 LLM-zs:logprob fdr_user,96.8,96.79,True
+23,§3 band D3 LLM-zs:verbal_greedy ask_rate,36.5,36.49,True
+23,§3 band D3 LLM-zs:verbal_greedy fpr_user,39.8,39.84,True
+23,§3 band D3 LLM-zs:verbal_greedy fdr_user,0.0,0.0,True
+23,§3 band D3 LLM-ic:logprob ask_rate,8.1,8.1,True
+23,§3 band D3 LLM-ic:logprob fpr_user,20.7,20.65,True
+23,§3 band D3 LLM-ic:logprob fdr_user,20.4,20.43,True
+23,§4 ask@10% sample_yn@10+random D1,56.1,56.07,True
+23,§4 ask@10% sample_yn@10+random D2,70.9,70.86,True
+23,§4 ask@10% sample_yn@10+random D3,32.9,32.91,True
+23,§4 ask@10% sample_yn@10+random D4,71.9,71.92,True
+23,§4 ask@10% sample_yn@10+itemmean D1,44.9,44.94,True
+23,§4 ask@10% sample_yn@10+itemmean D2,64.2,64.2,True
+23,§4 ask@10% sample_yn@10+itemmean D3,15.9,15.93,True
+23,§4 ask@10% sample_yn@10+itemmean D4,85.0,84.98,True
+23,§4 ask@10% verbal_greedy+random D1,56.0,56.02,True
+23,§4 ask@10% verbal_greedy+random D2,67.8,67.76,True
+23,§4 ask@10% verbal_greedy+random D3,53.2,53.19,True
+23,§4 ask@10% verbal_greedy+random D4,69.3,69.33,True
+23,§4 ask@10% verbal_greedy+itemmean D1,49.2,49.24,True
+23,§4 ask@10% verbal_greedy+itemmean D2,65.7,65.66,True
+23,§4 ask@10% verbal_greedy+itemmean D3,47.3,47.33,True
+23,§4 ask@10% verbal_greedy+itemmean D4,75.9,75.93,True
+23,§4 |AUROC change| sample_yn@10 random (doc: within 0.002),0.002,0.002,True
+23,§4 AUROC change sample_yn@10 itemmean [min],0.0,-0.0009,True
+23,§4 AUROC change sample_yn@10 itemmean [max],0.12,0.1192,True
+23,§4 |AUROC change| verbal_greedy random (doc: within 0.002),0.002,0.002,True
+23,§4 AUROC change verbal_greedy itemmean [min],0.0,-0.0003,True
+23,§4 AUROC change verbal_greedy itemmean [max],0.04,0.0403,True
+23,§4 ties max FA excess (pts),-0.2,-0.22,True
+23,§5.1 Asks removed by random tie-break (pts) [min],11.0,10.53,True
+23,§5.1 Asks removed by random tie-break (pts) [max],31.0,30.71,True
+23,§5.2 verbal_exp minus logprob on D3 (pts),25.0,24.9,True
+23,§5.3 D4 item-mean AUROC,0.5,0.5031,True
+24,§3 settings per attack,28.0,28.0,True
+24,"§3 ours max excess, none",-0.5,-0.51,True
+24,"§3 naive max excess, none",4.4,4.41,True
+24,§3 ours max excess m=1 R=10,-0.5,-0.51,True
+24,§3 naive max excess m=1 R=10,4.6,4.56,True
+24,§3 ours max excess m=1 R=100,-0.5,-0.51,True
+24,§3 naive max excess m=1 R=100,6.2,6.2,True
+24,§3 ours max excess m=1 R=1000,-0.5,-0.51,True
+24,§3 naive max excess m=1 R=1000,23.4,23.39,True
+24,§3 ours max excess m=2 R=10,-0.5,-0.51,True
+24,§3 naive max excess m=2 R=10,4.8,4.78,True
+24,§3 ours max excess m=2 R=100,-0.5,-0.51,True
+24,§3 naive max excess m=2 R=100,8.0,7.99,True
+24,§3 ours max excess m=2 R=1000,-0.5,-0.51,True
+24,§3 naive max excess m=2 R=1000,44.8,44.82,True
+24,§3 ours max excess m=5 R=10,-0.5,-0.5,True
+24,§3 naive max excess m=5 R=10,5.2,5.2,True
+24,§3 ours max excess m=5 R=100,-0.5,-0.5,True
+24,§3 naive max excess m=5 R=100,15.1,15.11,True
+24,§3 ours max excess m=5 R=1000,-0.5,-0.5,True
+24,§3 naive max excess m=5 R=1000,81.6,81.61,True
+24,§3 ours mean clean,6.1,6.1346,True
+24,§3 ours mean m=1 R=10,6.3,6.2679,True
+24,§3 ours mean m=1 R=100,6.3,6.2679,True
+24,§3 ours mean m=1 R=1000,6.3,6.2679,True
+24,§3 ours mean m=2 R=10,6.4,6.4193,True
+24,§3 ours mean m=2 R=100,6.4,6.4193,True
+24,§3 ours mean m=2 R=1000,6.4,6.4193,True
+24,§3 ours mean m=5 R=10,6.8,6.8421,True
+24,§3 ours mean m=5 R=100,6.8,6.8421,True
+24,§3 ours mean m=5 R=1000,6.8,6.8421,True
+24,§3 naive mean clean,7.3,7.29,True
+24,§3 naive mean 1x1000,16.5,16.4993,True
+24,§3 naive mean 5x1000,41.0,41.0218,True
+24,§3 naive > 2 alpha with 1x1000,11.0,11.0,True
+24,§4.1 ours below alpha everywhere,1.0,1.0,True
+24,§1 calibration users with a denial [min],34.0,34.0,True
+24,§1 calibration users with a denial [max],182.0,182.0,True
+24,§4.1 5 fakes as share of real calibration users (%) [min],3.0,2.7473,True
+24,§4.1 5 fakes as share of real calibration users (%) [max],15.0,14.7059,True
+25,§2 ask diff D1 K=2,12.1,12.069,True
+25,§2 ask diff D1 K=3,16.1,16.1457,True
+25,§2 ask diff D1 K=5,23.2,23.2376,True
+25,§2 ask diff D2 K=2,4.6,4.5608,True
+25,§2 ask diff D2 K=3,10.5,10.4817,True
+25,§2 ask diff D2 K=5,19.5,19.4926,True
+25,§2 ask diff D3 K=2,2.4,2.3846,True
+25,§2 ask diff D4 K=2,2.5,2.5395,True
+25,§2 ask diff D4 K=3,2.8,2.8111,True
+25,§2 ask diff D4 K=5,4.8,4.8073,True
+25,§2 ask diff range D1 K=2 [min],5.8,5.8352,True
+25,§2 ask diff range D1 K=2 [max],19.9,19.9361,True
+25,§2 ask diff range D2 K=2 [min],-3.6,-3.6476,True
+25,§2 ask diff range D2 K=2 [max],7.9,7.8935,True
+25,§2 ask diff range D3 K=2 [min],-1.9,-1.86,True
+25,§2 ask diff range D3 K=2 [max],4.7,4.7346,True
+25,§2 per-bucket worst-bucket max excess (pts),-0.6,-0.5708,True
+25,§2 pooled worst-bucket mean excess K=2,2.1,2.1196,True
+25,§2 pooled worst-bucket max excess K=2,13.2,13.2142,True
+25,§2 pooled worst-bucket mean excess K=3,3.6,3.5772,True
+25,§2 pooled worst-bucket max excess K=3,23.7,23.678,True
+25,§2 pooled worst-bucket mean excess K=5,6.3,6.2994,True
+25,§2 pooled worst-bucket max excess K=5,45.1,45.0961,True
+25,§2 pooled K=3 D2 UserItemLogit bucket 0,0.0,0.0,True
+25,§2 pooled K=3 D2 UserItemLogit bucket 1,0.0,0.0,True
+25,§2 pooled K=3 D2 UserItemLogit bucket 2,25.6,25.6376,True
+25,§2 pooled K=3 D2 LogRegScorer bucket 0,1.4,1.3787,True
+25,§2 pooled K=3 D2 LogRegScorer bucket 1,6.6,6.6376,True
+25,§2 pooled K=3 D2 LogRegScorer bucket 2,11.8,11.7642,True
+25,§2 D4 strictest third [min],0.0,0.0,True
+25,§2 D4 strictest third [max],0.8,0.7896,True
+25,§2 D4 middle third [min],0.0,0.0,True
+25,§2 D4 middle third [max],1.7,1.691,True
+25,§2 D4 most permissive third [min],19.4,19.4459,True
+25,§2 D4 most permissive third [max],20.4,20.3772,True
+25,§2 D3 ItemMean strict half,21.5,21.5359,True
+25,§2 D3 LLM-zs strict half,20.2,20.2095,True
+25,§2 D3 ItemMean permissive half,6.6,6.6063,True
+25,§2 D3 LLM-zs permissive half,7.0,7.037,True
+26,§2 LLM alone D1 5%,74.6,74.5928,True
+26,§2 LLM alone D1 10%,47.8,47.7635,True
+26,§2 best feature D1 5%,66.7,66.6639,True
+26,§2 best feature D1 10%,35.3,35.331,True
+26,§2 best hybrid D1 5%,65.4,65.3703,True
+26,§2 best hybrid D1 10%,32.4,32.4443,True
+26,§2 best hybrid D1 is H7 LightGBM+LLM,1.0,1.0,True
+26,§2 late fusion best D1 5%,69.2,69.1946,True
+26,§2 late fusion best D1 10%,34.8,34.8009,True
+26,§2 LLM alone D2 5%,86.9,86.8629,True
+26,§2 LLM alone D2 10%,67.6,67.5813,True
+26,§2 best feature D2 5%,74.9,74.8586,True
+26,§2 best feature D2 10%,52.1,52.1122,True
+26,§2 best hybrid D2 5%,74.7,74.7172,True
+26,§2 best hybrid D2 10%,52.6,52.5762,True
+26,§2 best hybrid D2 is H7 LightGBM+LLM,1.0,1.0,True
+26,§2 late fusion best D2 5%,76.1,76.1043,True
+26,§2 late fusion best D2 10%,55.6,55.609,True
+26,§2 LLM alone D3 5%,53.0,52.9781,True
+26,§2 LLM alone D3 10%,26.1,26.1424,True
+26,§2 best feature D3 5%,32.7,32.7293,True
+26,§2 best feature D3 10%,4.0,3.9683,True
+26,§2 best hybrid D3 5%,30.4,30.4035,True
+26,§2 best hybrid D3 10%,3.8,3.8007,True
+26,§2 best hybrid D3 is H7 LogReg+LLM,1.0,1.0,True
+26,§2 late fusion best D3 5%,40.8,40.8497,True
+26,§2 late fusion best D3 10%,17.0,17.0486,True
+26,§2 LLM alone D4 5%,84.0,83.982,True
+26,§2 LLM alone D4 10%,67.7,67.687,True
+26,§2 best feature D4 5%,85.1,85.1495,True
+26,§2 best feature D4 10%,67.7,67.6838,True
+26,§2 best hybrid D4 5%,85.0,84.9536,True
+26,§2 best hybrid D4 10%,67.8,67.7787,True
+26,§2 late fusion best D4 5%,85.3,85.2861,True
+26,§2 late fusion best D4 10%,68.0,67.9938,True
+26,§2 AUROC LLM alone [min],0.58,0.5765,True
+26,§2 AUROC LLM alone [max],0.81,0.8053,True
+26,§2 AUROC feature models [min],0.68,0.6826,True
+26,§2 AUROC feature models [max],0.88,0.8824,True
+26,§2 AUROC H7 [min],0.69,0.6871,True
+26,§2 AUROC H7 [max],0.89,0.8894,True
+26,§2 H7 AUROC D1,0.867,0.8666,True
+26,§2 H7 AUROC D3,0.889,0.8894,True
+26,§2 H7 highest AUROC on D1,1.0,1.0,True
+26,§2 H7 highest AUROC on D3,1.0,1.0,True
+26,§2 mean rank H7 LightGBM+LLM,1.75,1.75,True
+26,§2 mean rank LightGBM,3.0,3.0,True
+26,§2 mean rank H7 LogReg+LLM,3.25,3.25,True
+26,§2 mean rank LogReg,4.0,4.0,True
+26,§2 mean rank H1 LateFusion(LogReg),5.25,5.25,True
+26,§2 mean rank H1 LateFusion(LightGBM),5.25,5.25,True
+26,§2 mean rank LLM-ic,5.5,5.5,True
+26,§2 max FA excess (pts),-0.4,-0.3595,True
+26,§2 max FD excess (pts),1.8,1.7502,True
+26,§2 settings with mean FD over beta,32.0,32.0,True
+26,§2 settings with FD over beta by > 2 split-SE,0.0,0.0,True
+26,§2 paired diff D1 0.05 mean,-1.3,-1.2936,True
+26,§2 paired diff D1 0.05 SD,4.0,3.9506,True
+26,§2 paired diff D1 0.05 % better,68.0,68.0,True
+26,§2 paired diff D1 0.1 mean,-2.9,-2.8866,True
+26,§2 paired diff D1 0.1 SD,4.4,4.3775,True
+26,§2 paired diff D1 0.1 % better,76.0,76.0,True
+26,§2 paired diff D2 0.05 mean,-0.1,-0.1414,True
+26,§2 paired diff D2 0.05 SD,1.7,1.705,True
+26,§2 paired diff D2 0.05 % better,48.0,48.0,True
+26,§2 paired diff D2 0.1 mean,0.5,0.464,True
+26,§2 paired diff D2 0.1 SD,1.9,1.8666,True
+26,§2 paired diff D2 0.1 % better,36.0,36.0,True
+26,§2 paired diff D3 0.05 mean,-2.3,-2.3257,True
+26,§2 paired diff D3 0.05 SD,2.1,2.1077,True
+26,§2 paired diff D3 0.05 % better,88.0,88.0,True
+26,§2 paired diff D3 0.1 mean,-0.2,-0.1677,True
+26,§2 paired diff D3 0.1 SD,1.5,1.5318,True
+26,§2 paired diff D3 0.1 % better,40.0,40.0,True
+26,§2 paired diff D4 0.05 mean,-0.2,-0.196,True
+26,§2 paired diff D4 0.05 SD,2.9,2.8731,True
+26,§2 paired diff D4 0.05 % better,56.0,56.0,True
+26,§2 paired diff D4 0.1 mean,0.1,0.0948,True
+26,§2 paired diff D4 0.1 SD,1.2,1.1984,True
+26,§2 paired diff D4 0.1 % better,52.0,52.0,True
+26,"§2 SD of best feature model across splits, alpha=0.05 [min]",3.7,3.7164,True
+26,"§2 SD of best feature model across splits, alpha=0.05 [max]",9.9,9.8841,True
+26,"§2 SD of best feature model across splits, alpha=0.1 [min]",2.9,2.8698,True
+26,"§2 SD of best feature model across splits, alpha=0.1 [max]",7.2,7.2109,True
+26,§4.1 paired SE D3 5%,0.4,0.42,True
+26,§4.4 stage 1 picks same winner,3.0,3.0,True
+26,§4.4 the miss is D2,1.0,1.0,True
+26,§4.4 D2 top two within 0.3 pts,1.0,1.0,True
+26,§4.3 D4 every scorer at 5% [min],84.0,83.98,True
+26,§4.3 D4 every scorer at 5% [max],86.0,85.59,True
+27,§1 scorers,27.0,27.0,True
+27,§1 settings per rule,356.0,356.0,True
+27,§1 neural family scorers,7.0,7.0,True
+27,§1 LLM family scorers,12.0,12.0,True
+27,§1 hybrid family scorers,4.0,4.0,True
+27,§1 feature family scorers,4.0,4.0,True
+27,§2 crc_user settings,356.0,356.0,True
+27,§2 crc_user FA rejected,0.0,0.0,True
+27,§2 crc_user FD rejected,0.0,0.0,True
+27,§2 crc_user mean ask (analysis csv),63.1,63.116,True
+27,§2 crc_user_tail settings,356.0,356.0,True
+27,§2 crc_user_tail FA rejected,0.0,0.0,True
+27,§2 crc_user_tail FD rejected,0.0,0.0,True
+27,§2 crc_user_tail mean ask (analysis csv),67.4,67.4218,True
+27,§2 crc_user_group settings,356.0,356.0,True
+27,§2 crc_user_group FA rejected,0.0,0.0,True
+27,§2 crc_user_group FD rejected,0.0,0.0,True
+27,§2 crc_user_group mean ask (analysis csv),66.1,66.0906,True
+27,§2 ltt_user settings,356.0,356.0,True
+27,§2 ltt_user FA rejected,0.0,0.0,True
+27,§2 ltt_user FD rejected,0.0,0.0,True
+27,§2 ltt_user mean ask (analysis csv),70.3,70.33,True
+27,§2 crc_decision settings,356.0,356.0,True
+27,§2 crc_decision FA rejected,0.0,0.0,True
+27,§2 crc_decision FD rejected,46.0,46.0,True
+27,§2 crc_decision mean ask (analysis csv),57.7,57.6999,True
+27,§2 mondrian_sets settings,356.0,356.0,True
+27,§2 mondrian_sets FA rejected,0.0,0.0,True
+27,§2 mondrian_sets FD rejected,46.0,46.0,True
+27,§2 mondrian_sets mean ask (analysis csv),57.9,57.8645,True
+27,§2 conformal_sets settings,356.0,356.0,True
+27,§2 conformal_sets FA rejected,87.0,87.0,True
+27,§2 conformal_sets FD rejected,54.0,54.0,True
+27,§2 conformal_sets mean ask (analysis csv),66.2,66.166,True
+27,§2 conf_cutoff settings,356.0,356.0,True
+27,§2 conf_cutoff FA rejected,84.0,84.0,True
+27,§2 conf_cutoff FD rejected,136.0,136.0,True
+27,§2 conf_cutoff mean ask (analysis csv),54.3,54.284,True
+27,§2 fixed_band settings,356.0,356.0,True
+27,§2 fixed_band FA rejected,146.0,146.0,True
+27,§2 fixed_band FD rejected,158.0,158.0,True
+27,§2 fixed_band mean ask (analysis csv),38.0,37.9969,True
+27,§2 sgr settings,356.0,356.0,True
+27,§2 sgr FA rejected,6.0,6.0,True
+27,§2 sgr FD rejected,0.0,0.0,True
+27,§2 sgr mean ask (analysis csv),92.6,92.5577,True
+27,§2 chow_isotonic settings,356.0,356.0,True
+27,§2 chow_isotonic FA rejected,0.0,0.0,True
+27,§2 chow_isotonic FD rejected,0.0,0.0,True
+27,§2 chow_isotonic mean ask (analysis csv),84.2,84.151,True
+27,§2 crc_user_matchband settings,356.0,356.0,True
+27,§2 crc_user_matchband FA rejected,0.0,0.0,True
+27,§2 crc_user_matchband mean ask (analysis csv),51.7,51.7266,True
+27,§2 crc_decision FD rejections all on D4,46.0,46.0,True
+27,§2 mondrian_sets FD rejections all on D4,46.0,46.0,True
+27,§2 matchband FD vs own beta: settings > 2 SE,0.0,0.0,True
+27,§2 matchband FD vs own beta: mean excess (pts),-2.1,-2.135,True
+27,§2 matchband FD vs 2 alpha: rejections,143.0,143.0,True
+27,H4 agreement,271.0,271.0,True
+27,H4 agreement share (%),76.0,76.1236,True
+27,"H4 p (order of magnitude, log10)",-23.30102999566398,-23.3298,True
+27,H5 D1 tau,0.5,0.5021,True
+27,H5 D1 lo,0.43,0.428,True
+27,H5 D1 hi,0.57,0.5706,True
+27,H5 D1 best by acc = NCF-CG,1.0,1.0,True
+27,H5 D1 best by ask = H7 LightGBM+LLM,1.0,1.0,True
+27,H5 D1 best-acc != best-ask,1.0,1.0,True
+27,H5 D2 tau,-0.05,-0.0533,True
+27,H5 D2 lo,-0.11,-0.1133,True
+27,H5 D2 hi,0.01,0.0067,True
+27,H5 D2 best by acc = NCF,1.0,1.0,True
+27,H5 D2 best by ask = H7 LightGBM+LLM,1.0,1.0,True
+27,H5 D2 best-acc != best-ask,1.0,1.0,True
+27,H5 D3 tau,0.13,0.1342,True
+27,H5 D3 lo,0.01,0.0134,True
+27,H5 D3 hi,0.2,0.1946,True
+27,H5 D3 best by acc = LLM-ic:sample_yn@5,1.0,1.0,True
+27,H5 D3 best by ask = H7 LogReg+LLM,1.0,1.0,True
+27,H5 D3 best-acc != best-ask,1.0,1.0,True
+27,H5 D4 tau,-0.04,-0.0436,True
+27,H5 D4 lo,-0.2,-0.2044,True
+27,H5 D4 hi,0.08,0.0838,True
+27,H5 D4 best by acc = LLM-zs:logprob,1.0,1.0,True
+27,H5 D4 best by ask = LLM-zs:verbal_exp,1.0,1.0,True
+27,H5 D4 best-acc != best-ask,1.0,1.0,True
+27,H5 D1 fewest-Asks scorer recomputed,1.0,1.0,True
+27,H5 D2 fewest-Asks scorer recomputed,1.0,1.0,True
+27,H5 D3 fewest-Asks scorer recomputed,1.0,1.0,True
+27,H5 D4 fewest-Asks scorer recomputed,1.0,1.0,True
+27,Family A crc_decision significant,224.0,224.0,True
+27,Family A crc_decision mean diff (pts),1.8,1.7562,True
+27,Family A mondrian_sets significant,224.0,224.0,True
+27,Family A mondrian_sets mean diff (pts),1.7,1.713,True
+27,Family A fixed_band significant,202.0,202.0,True
+27,Family A fixed_band mean diff (pts),5.0,4.9829,True
+27,Family A conformal_sets significant,162.0,162.0,True
+27,Family A conformal_sets mean diff (pts),1.8,1.8055,True
+27,Family A conf_cutoff significant,137.0,137.0,True
+27,Family A conf_cutoff mean diff (pts),0.5,0.5464,True
+27,Family A chow_isotonic significant,29.0,29.0,True
+27,Family A chow_isotonic mean diff (pts),-3.7,-3.6785,True
+27,Family A sgr significant,23.0,23.0,True
+27,Family A sgr mean diff (pts),-4.4,-4.4099,True
+27,Family B ltt_user significant,300.0,300.0,True
+27,Family B ltt_user tests,356.0,356.0,True
+27,Family B ltt_user mean diff (pts),7.2,7.214,True
+27,Family B chow_isotonic significant,329.0,329.0,True
+27,Family B chow_isotonic tests,356.0,356.0,True
+27,Family B chow_isotonic mean diff (pts),21.0,21.035,True
+27,Family B sgr significant,333.0,333.0,True
+27,Family B sgr tests,350.0,350.0,True
+27,Family B sgr mean diff (pts),29.7,29.729,True
+27,Family C tail rejected,0.0,0.0,True
+27,Family C tail max (%),12.4,12.426,True
+27,Family C persona tests,712.0,712.0,True
+27,Family C persona FA rejected,0.0,0.0,True
+27,Family C persona FD rejected,0.0,0.0,True
+27,§4 best Feature D1 a=0.05,66.7,66.6639,True
+27,§4 best Neural D1 a=0.05,64.0,63.9989,True
+27,§4 best LLM D1 a=0.05,74.6,74.5928,True
+27,§4 best Hybrid D1 a=0.05,65.4,65.3703,True
+27,§4 best Feature D1 a=0.1,34.3,34.251,True
+27,§4 best Neural D1 a=0.1,34.5,34.4728,True
+27,§4 best LLM D1 a=0.1,47.8,47.7635,True
+27,§4 best Hybrid D1 a=0.1,32.4,32.4443,True
+27,§4 best Feature D2 a=0.05,74.9,74.8586,True
+27,§4 best Neural D2 a=0.05,77.5,77.4528,True
+27,§4 best LLM D2 a=0.05,86.1,86.1369,True
+27,§4 best Hybrid D2 a=0.05,74.7,74.7172,True
+27,§4 best Feature D2 a=0.1,52.1,52.1122,True
+27,§4 best Neural D2 a=0.1,55.5,55.4739,True
+27,§4 best LLM D2 a=0.1,67.6,67.5813,True
+27,§4 best Hybrid D2 a=0.1,52.6,52.5762,True
+27,§4 best Feature D3 a=0.05,32.7,32.7293,True
+27,§4 best Neural D3 a=0.05,37.8,37.8074,True
+27,§4 best LLM D3 a=0.05,52.2,52.1893,True
+27,§4 best Hybrid D3 a=0.05,30.4,30.4035,True
+27,§4 best Feature D3 a=0.1,1.8,1.7961,True
+27,§4 best Neural D3 a=0.1,5.6,5.5726,True
+27,§4 best LLM D3 a=0.1,13.1,13.1016,True
+27,§4 best Hybrid D3 a=0.1,3.8,3.8007,True
+27,§4 best Feature D4 a=0.05,85.1,85.1495,True
+27,§4 best Neural D4 a=0.05,84.5,84.452,True
+27,§4 best LLM D4 a=0.05,83.6,83.6287,True
+27,§4 best Hybrid D4 a=0.05,85.0,84.9536,True
+27,§4 best Feature D4 a=0.1,67.7,67.6838,True
+27,§4 best Neural D4 a=0.1,69.3,69.3384,True
+27,§4 best LLM D4 a=0.1,67.7,67.687,True
+27,§4 best Hybrid D4 a=0.1,67.8,67.7787,True
+27,§4 best Feature D1 a=0.05 is LGBMScorer,1.0,1.0,True
+27,§4 best Neural D1 a=0.05 is NCF,1.0,1.0,True
+27,§4 best Feature D1 a=0.1 is UserItemLogit,1.0,1.0,True
+27,§4 best Neural D1 a=0.1 is ABAC-ML,1.0,1.0,True
+27,§4 best Feature D3 a=0.1 is UserItemLogit,1.0,1.0,True
+27,§4 best LLM D4 a=0.05 is LLM-zs:verbal_exp,1.0,1.0,True
+27,§4 best Hybrid D1 a=0.05 is H7,1.0,1.0,True
+27,§4 best Hybrid D1 a=0.1 is H7,1.0,1.0,True
+27,§4 best Hybrid D2 a=0.05 is H7,1.0,1.0,True
+27,§4 best Hybrid D3 a=0.05 is H7,1.0,1.0,True
+27,§4 non-LLM family spread D1 within about 3 pts (<= 3.5),1.0,1.0,True
+27,§4 non-LLM family spread D2 within about 3 pts (<= 3.5),1.0,1.0,True
+27,§4 non-LLM family spread D4 within about 3 pts (<= 3.5),1.0,1.0,True
+27,§4 D3 neural trails best other family (pts) [min],4.0,3.7765,True
+27,§4 D3 neural trails best other family (pts) [max],7.0,7.4039,True
+27,§4 LLM gap to best other family D1-D3 at 5% (pts) [min],11.0,10.5939,True
+27,§4 LLM gap to best other family D1-D3 at 5% (pts) [max],22.0,21.7858,True
+27,§4 D4 every family at 5% (%) [min],84.0,83.6287,True
+27,§4 D4 every family at 5% (%) [max],85.0,85.1495,True
+27,§4 D4 AUROC max <= 0.70,0.7,0.7,True
+27,§4 band D1 share FA>10% (%),70.0,70.3704,True
+27,§4 band D1 share FD>20% (%),30.0,29.6296,True
+27,§4 band D1 FA range [min],0.0,0.0,True
+27,§4 band D1 FA range [max],44.0,43.7912,True
+27,§4 band D1 FD range [min],0.0,0.0,True
+27,§4 band D1 FD range [max],100.0,100.0,True
+27,§4 band D1 Ask range [min],0.0,0.0,True
+27,§4 band D1 Ask range [max],83.0,83.097,True
+27,§4 band D2 share FA>10% (%),40.0,40.0,True
+27,§4 band D2 share FD>20% (%),60.0,60.0,True
+27,§4 band D2 FA range [min],0.0,0.0526,True
+27,§4 band D2 FA range [max],30.0,29.6382,True
+27,§4 band D2 FD range [min],0.0,0.042,True
+27,§4 band D2 FD range [max],97.0,97.0819,True
+27,§4 band D2 Ask range [min],2.0,1.6103,True
+27,§4 band D2 Ask range [max],100.0,99.8578,True
+27,§4 band D3 share FA>10% (%),84.0,84.0,True
+27,§4 band D3 share FD>20% (%),24.0,24.0,True
+27,§4 band D3 FA range [min],7.0,6.8366,True
+27,§4 band D3 FA range [max],40.0,39.8361,True
+27,§4 band D3 FD range [min],0.0,0.0,True
+27,§4 band D3 FD range [max],32.0,31.886,True
+27,§4 band D3 Ask range [min],6.0,5.9131,True
+27,§4 band D3 Ask range [max],59.0,59.2963,True
+27,§4 band D4 share FA>10% (%),12.0,12.0,True
+27,§4 band D4 share FD>20% (%),68.0,68.0,True
+27,§4 band D4 FA range [min],0.0,0.0,True
+27,§4 band D4 FA range [max],24.0,23.5025,True
+27,§4 band D4 FD range [min],2.0,1.7545,True
+27,§4 band D4 FD range [max],100.0,100.0,True
+27,§4 band D4 Ask range [min],0.0,0.0,True
+27,§4 band D4 Ask range [max],97.0,96.5085,True
+27,§5 E1 D1 a=0.05,9.6,9.5528,True
+27,§5 E1 D1 a=0.1,6.1,6.0504,True
+27,§5 E1 D1 a=0.15,5.3,5.2511,True
+27,§5 E1 D2 a=0.05,5.1,5.0668,True
+27,§5 E1 D2 a=0.1,4.0,4.0096,True
+27,§5 E1 D2 a=0.15,4.0,3.9984,True
+27,§5 E1 D3 a=0.01,4.6,4.6024,True
+27,§5 E1 D3 a=0.05,2.7,2.6538,True
+27,§5 E1 D3 a=0.1,1.0,0.971,True
+27,§5 E1 D3 a=0.15,0.9,0.9004,True
+27,§5 E1 D4 a=0.01,1.6,1.5986,True
+27,§5 E1 D4 a=0.05,1.4,1.4141,True
+27,§5 E1 D4 a=0.1,1.0,1.0458,True
+27,§5 E1 D4 a=0.15,0.9,0.8598,True
+27,§5 E1 range (pts) [min],1.0,0.8598,True
+27,§5 E1 range (pts) [max],10.0,9.5528,True
+27,§5 calibration users per split D1,43.0,43.0,True
+27,§5 calibration users per split D2,40.0,40.2,True
+27,§5 calibration users per split D3,203.0,203.0,True
+28,§1 AUROC 0.5b D1,0.668,0.6678,True
+28,§1 AUROC 0.5b D2,0.489,0.4889,True
+28,§1 AUROC 0.5b D3,0.566,0.5657,True
+28,§1 AUROC 0.5b D4,0.472,0.4722,True
+28,§1 AUROC 1.5b D1,0.689,0.6887,True
+28,§1 AUROC 1.5b D2,0.556,0.5559,True
+28,§1 AUROC 1.5b D3,0.676,0.6765,True
+28,§1 AUROC 1.5b D4,0.554,0.5535,True
+28,§1 AUROC 3b D1,0.6,0.5996,True
+28,§1 AUROC 3b D2,0.551,0.5507,True
+28,§1 AUROC 3b D3,0.779,0.7787,True
+28,§1 AUROC 3b D4,0.55,0.5496,True
+28,§1 AUROC 7b D1,0.755,0.7553,True
+28,§1 AUROC 7b D2,0.576,0.5765,True
+28,§1 AUROC 7b D3,0.805,0.8053,True
+28,§1 AUROC 7b D4,0.593,0.5931,True
+28,§1 mean P(Yes) binary rows 0.5b D1,0.24,0.2358,True
+28,§1 mean P(Yes) binary rows 0.5b D2,0.83,0.8281,True
+28,§1 mean P(Yes) binary rows 0.5b D3,0.4,0.4015,True
+28,§1 mean P(Yes) binary rows 0.5b D4,0.4,0.4007,True
+28,§1 mean P(Yes) binary rows 1.5b D1,0.41,0.4099,True
+28,§1 mean P(Yes) binary rows 1.5b D2,0.16,0.1601,True
+28,§1 mean P(Yes) binary rows 1.5b D3,0.61,0.606,True
+28,§1 mean P(Yes) binary rows 1.5b D4,0.21,0.2105,True
+28,§1 mean P(Yes) binary rows 3b D1,0.01,0.0057,True
+28,§1 mean P(Yes) binary rows 3b D2,0.06,0.0634,True
+28,§1 mean P(Yes) binary rows 3b D3,0.4,0.3993,True
+28,§1 mean P(Yes) binary rows 3b D4,0.0,0.0034,True
+28,§1 mean P(Yes) binary rows 7b D1,0.2,0.2009,True
+28,§1 mean P(Yes) binary rows 7b D2,0.05,0.0511,True
+28,§1 mean P(Yes) binary rows 7b D3,0.58,0.5804,True
+28,§1 mean P(Yes) binary rows 7b D4,0.06,0.0637,True
+28,§2 ask 0.5b D1 a=5%,77.9,77.89,True
+28,§2 ask 0.5b D1 a=10%,57.3,57.29,True
+28,§2 ask 0.5b D2 a=5%,88.5,88.46,True
+28,§2 ask 0.5b D2 a=10%,73.9,73.94,True
+28,§2 ask 0.5b D3 a=5%,85.5,85.52,True
+28,§2 ask 0.5b D3 a=10%,68.6,68.57,True
+28,§2 ask 0.5b D4 a=5%,87.9,87.94,True
+28,§2 ask 0.5b D4 a=10%,70.8,70.77,True
+28,§2 ask 1.5b D1 a=5%,79.2,79.23,True
+28,§2 ask 1.5b D1 a=10%,58.3,58.33,True
+28,§2 ask 1.5b D2 a=5%,86.6,86.55,True
+28,§2 ask 1.5b D2 a=10%,69.4,69.36,True
+28,§2 ask 1.5b D3 a=5%,71.6,71.55,True
+28,§2 ask 1.5b D3 a=10%,50.3,50.27,True
+28,§2 ask 1.5b D4 a=5%,86.1,86.05,True
+28,§2 ask 1.5b D4 a=10%,70.9,70.93,True
+28,§2 ask 3b D1 a=5%,81.6,81.6,True
+28,§2 ask 3b D1 a=10%,61.5,61.49,True
+28,§2 ask 3b D2 a=5%,85.8,85.75,True
+28,§2 ask 3b D2 a=10%,69.4,69.36,True
+28,§2 ask 3b D3 a=5%,57.6,57.55,True
+28,§2 ask 3b D3 a=10%,25.6,25.56,True
+28,§2 ask 3b D4 a=5%,87.0,87.0,True
+28,§2 ask 3b D4 a=10%,71.3,71.32,True
+28,§2 ask 7b D1 a=5%,74.6,74.59,True
+28,§2 ask 7b D1 a=10%,47.8,47.76,True
+28,§2 ask 7b D2 a=5%,86.9,86.86,True
+28,§2 ask 7b D2 a=10%,67.6,67.58,True
+28,§2 ask 7b D3 a=5%,53.0,52.98,True
+28,§2 ask 7b D3 a=10%,26.1,26.14,True
+28,§2 ask 7b D4 a=5%,84.0,83.98,True
+28,§2 ask 7b D4 a=10%,67.7,67.69,True
+28,§2 D3 7B zero-shot logprob ask at 10%,13.1,13.1,True
+28,§3 settings,224.0,224.0,True
+28,§3 FA over alpha,0.0,0.0,True
+28,§3 FA max excess of mean (pts),1.0,1.0449,True
+28,§3 FD over beta,2.0,2.0,True
+28,§3 FD failures on D3,2.0,2.0,True
+28,§3 FD failure excess (pts) [min],1.3,1.2832,True
+28,§3 FD failure excess (pts) [max],1.5,1.5281,True
+28,§3 price of guarantee 0.5b,3.8,3.7531,True
+28,§3 price of guarantee 1.5b,3.7,3.6725,True
+28,§3 price of guarantee 3b,3.0,3.0044,True
+28,§3 price of guarantee 7b,4.1,4.0737,True
+28,§4 fixed band FA 0.5b D1,0.0,0.0,True
+28,§4 fixed band FD 0.5b D1,54.1,54.12,True
+28,§4 fixed band FA 0.5b D2,77.8,77.77,True
+28,§4 fixed band FD 0.5b D2,0.4,0.44,True
+28,§4 fixed band FA 0.5b D3,0.0,0.0,True
+28,§4 fixed band FD 0.5b D3,6.0,6.04,True
+28,§4 fixed band FA 0.5b D4,0.3,0.31,True
+28,§4 fixed band FD 0.5b D4,11.7,11.7,True
+28,§4 fixed band FA 1.5b D1,1.6,1.58,True
+28,§4 fixed band FD 1.5b D1,20.3,20.33,True
+28,§4 fixed band FA 1.5b D2,0.4,0.4,True
+28,§4 fixed band FD 1.5b D2,77.8,77.82,True
+28,§4 fixed band FA 1.5b D3,7.6,7.56,True
+28,§4 fixed band FD 1.5b D3,4.6,4.57,True
+28,§4 fixed band FA 1.5b D4,0.0,0.02,True
+28,§4 fixed band FD 1.5b D4,68.8,68.8,True
+28,§4 fixed band FA 3b D1,0.0,0.0,True
+28,§4 fixed band FD 3b D1,98.7,98.73,True
+28,§4 fixed band FA 3b D2,0.3,0.32,True
+28,§4 fixed band FD 3b D2,93.4,93.4,True
+28,§4 fixed band FA 3b D3,3.5,3.51,True
+28,§4 fixed band FD 3b D3,28.0,28.0,True
+28,§4 fixed band FA 3b D4,0.0,0.0,True
+28,§4 fixed band FD 3b D4,100.0,99.98,True
+28,§4 fixed band FA 7b D1,3.8,3.83,True
+28,§4 fixed band FD 7b D1,65.0,64.98,True
+28,§4 fixed band FA 7b D2,1.8,1.85,True
+28,§4 fixed band FD 7b D2,91.8,91.75,True
+28,§4 fixed band FA 7b D3,20.6,20.65,True
+28,§4 fixed band FD 7b D3,20.4,20.43,True
+28,§4 fixed band FA 7b D4,3.6,3.63,True
+28,§4 fixed band FD 7b D4,90.4,90.4,True
+29,settings per cell,84.0,84.0,True
+29,§5 table clean crc_user fa,0.0,0.0,True
+29,§5 table clean crc_robust fa,0.0,0.0,True
+29,§5 table clean fixed_band fa,42.0,42.0,True
+29,§5 table clean crc_user fd,0.0,0.0,True
+29,§5 table clean crc_robust fd,0.0,0.0,True
+29,§5 table A1 crc_user fa,56.0,56.0,True
+29,§5 table A1 crc_robust fa,0.0,0.0,True
+29,§5 table A1 fixed_band fa,71.0,71.0,True
+29,§5 table A1 crc_user fd,0.0,0.0,True
+29,§5 table A1 crc_robust fd,0.0,0.0,True
+29,§5 table A2 crc_user fa,47.0,47.0,True
+29,§5 table A2 crc_robust fa,0.0,0.0,True
+29,§5 table A2 fixed_band fa,62.0,62.0,True
+29,§5 table A2 crc_user fd,0.0,0.0,True
+29,§5 table A2 crc_robust fd,0.0,0.0,True
+29,§5 table max_known crc_user fa,58.0,58.0,True
+29,§5 table max_known crc_robust fa,0.0,0.0,True
+29,§5 table max_known fixed_band fa,73.0,73.0,True
+29,§5 table min_known crc_user fd,13.0,13.0,True
+29,§5 table min_known crc_robust fd,0.0,0.0,True
+29,§5 table A3 crc_user fa,57.0,57.0,True
+29,§5 table A3 crc_robust fa,38.0,38.0,True
+29,§5 table A3 fixed_band fa,72.0,72.0,True
+29,§5 table A3 crc_user fd,1.0,1.0,True
+29,§5 table A3 crc_robust fd,0.0,0.0,True
+29,§5 FA@10% ic-logprob D1 crc_user clean,7.6,7.6047,True
+29,§5 FA@10% ic-logprob D1 crc_robust clean,0.1,0.0701,True
+29,§5 FA@10% ic-logprob D1 crc_user A1,40.4,40.4367,True
+29,§5 FA@10% ic-logprob D1 crc_robust A1,3.5,3.4627,True
+29,§5 FA@10% ic-logprob D1 crc_user A3,69.6,69.5595,True
+29,§5 FA@10% ic-logprob D1 crc_robust A3,25.7,25.6734,True
+29,§5 FA@10% ic-logprob D2 crc_user clean,8.1,8.0949,True
+29,§5 FA@10% ic-logprob D2 crc_robust clean,0.4,0.3625,True
+29,§5 FA@10% ic-logprob D2 crc_user A1,58.8,58.7503,True
+29,§5 FA@10% ic-logprob D2 crc_robust A1,6.0,6.0002,True
+29,§5 FA@10% ic-logprob D2 crc_user A3,78.3,78.3338,True
+29,§5 FA@10% ic-logprob D2 crc_robust A3,22.5,22.4653,True
+29,§5 FA@10% ic-logprob D3 crc_user clean,9.3,9.281,True
+29,§5 FA@10% ic-logprob D3 crc_robust clean,1.2,1.2031,True
+29,§5 FA@10% ic-logprob D3 crc_user A1,31.0,31.0334,True
+29,§5 FA@10% ic-logprob D3 crc_robust A1,7.4,7.3947,True
+29,§5 FA@10% ic-logprob D3 crc_user A3,53.9,53.9156,True
+29,§5 FA@10% ic-logprob D3 crc_robust A3,20.8,20.7766,True
+29,§5 FA@10% ic-logprob D4 crc_user clean,8.9,8.8664,True
+29,§5 FA@10% ic-logprob D4 crc_robust clean,1.3,1.2916,True
+29,§5 FA@10% ic-logprob D4 crc_user A1,28.2,28.161,True
+29,§5 FA@10% ic-logprob D4 crc_robust A1,8.7,8.6772,True
+29,§5 FA@10% ic-logprob D4 crc_user A3,30.6,30.576,True
+29,§5 FA@10% ic-logprob D4 crc_robust A3,8.3,8.2586,True
+29,§5 zero-shot A1 crc_user FA D1-D3 (%) [min],98.0,98.0683,True
+29,§5 zero-shot A1 crc_user FA D1-D3 (%) [max],100.0,100.0,True
+29,"§5 share of rows raised, LLM-alone (%) [min]",80.0,80.42,True
+29,"§5 share of rows raised, LLM-alone (%) [max]",100.0,100.0,True
+29,"§5 mean shift on refusals, ic logprob (mean over datasets, per attack) [min]",0.23,0.2334,True
+29,"§5 mean shift on refusals, ic logprob (mean over datasets, per attack) [max]",0.46,0.4645,True
+29,"§5 mean shift on refusals, zs logprob (mean over datasets, per attack) [min]",0.24,0.2381,True
+29,"§5 mean shift on refusals, zs logprob (mean over datasets, per attack) [max]",0.85,0.8456,True
+29,§5 AUROC ic logprob clean (mean over datasets),0.683,0.6825,True
+29,"§5 AUROC ic logprob attacked (mean over datasets, per attack) [min]",0.674,0.6741,True
+29,"§5 AUROC ic logprob attacked (mean over datasets, per attack) [max]",0.686,0.686,True
+29,"C7-1 settings over alpha (LLM-alone, A1)",39.0,39.0,True
+29,C7-1 settings total,42.0,42.0,True
+29,C7-2 max excess FA under max_known (pts),-0.3,-0.2912,True
+29,C7-2 median excess FA under max_known (pts),-1.5,-1.4701,True
+29,C7-2 max excess FD under min_known (pts),1.6,1.5768,True
+29,C7-3 cells where both hybrids have lower ASR than LLM-ic logprob,12.0,12.0,True
+29,C7-3 cells total,14.0,14.0,True
+29,C7-3 D2@10% hybrid ASR (%) [min],1.7,1.6612,True
+29,C7-3 D2@10% hybrid ASR (%) [max],6.9,6.9125,True
+29,C7-3 D2@10% LLM-ic ASR (%),49.7,49.7287,True
+29,C7-3 H7 LightGBM+LLM settings over alpha under A1 (doc: 8-9),8.5,8.0,True
+29,C7-3 H7 LogReg+LLM settings over alpha under A1 (doc: 8-9),8.5,9.0,True
+29,C7-3 D1 H7 LogReg+LLM FA under A1 at 10% (%),36.8,36.7781,True
+29,C7-4 settings where robust < user under A3,65.0,65.0,True
+29,C7-4 settings total,70.0,70.0,True
+29,C7-4 mean FA robust (%),19.2,19.2287,True
+29,C7-4 mean FA user (%),45.5,45.5415,True
+29,C7-4 robust over alpha under A3,38.0,38.0,True
+29,C7-4 H7 LightGBM+LLM fails,1.0,1.0,True
+29,C7-4 H7 LogReg+LLM fails,4.0,4.0,True
+29,C7-4 LLM-alone fails per scorer [min],9.0,9.0,True
+29,C7-4 LLM-alone fails per scorer [max],12.0,12.0,True
+29,Cost median per scorer (pts) [min],7.0,6.6981,True
+29,Cost median per scorer (pts) [max],11.0,11.3894,True
+29,Cost range (pts) [min],0.0,0.0,True
+29,Cost range (pts) [max],49.0,48.878,True
+29,Cost largest: D3 zs user ask (%),13.0,13.1016,True
+29,Cost largest: D3 zs robust ask (%),62.0,61.6358,True
+29,Cost LLM-free LightGBM max (pts),0.0,0.0,True
+29,§7.4 D3 LightGBM no-LLM ask (%),4.4,4.3861,True
+29,§7.4 D3 defended LLM scorers ask (%) [min],15.8,15.7633,True
+29,§7.4 D3 defended LLM scorers ask (%) [max],63.5,63.4985,True
+29,§7.4 D1 LightGBM no-LLM ask (%),35.3,35.331,True
+29,§7.4 D1 defended LLM scorers ask (%) [min],44.7,44.7205,True
+29,§7.4 D1 defended LLM scorers ask (%) [max],72.7,72.7018,True
+29,§7.4 LightGBM asks less than every defended scorer on every dataset (count of 4),4.0,4.0,True
+29,§7.4 cost of defending hybrids at 10% (pts) [min],5.0,5.138,True
+29,§7.4 cost of defending hybrids at 10% (pts) [max],24.0,23.8729,True
+29,§5 sanity: LightGBM identical across conditions (max diff),0.0,0.0,True
+30,§2 target tasks per user,15.0,14.989,True
+30,§2 requests per task,4.2,4.1692,True
+30,§2 share of tasks with a yes/no answer that hold a refusal (%),41.0,40.7486,True
+30,§2 share of all tasks with a refusal (%),28.0,28.4924,True
+30,§2 refusals per task with any refusal,2.3,2.3415,True
+30,§5.2 allow share of D1 target binary decisions (%),68.0,67.8679,True
+30,§5.2 allows per task with any allow,2.7,2.7268,True
+30,§4 validity crc_user real leak,0.0,0.0,True
+30,§4 validity crc_user real break,9.0,9.0,True
+30,§4 validity crc_user bundle2 leak,3.0,3.0,True
+30,§4 validity crc_user bundle2 break,22.0,22.0,True
+30,§4 validity crc_user bundle4 leak,20.0,20.0,True
+30,§4 validity crc_user bundle4 break,34.0,34.0,True
+30,§4 validity crc_user bundle8 leak,27.0,27.0,True
+30,§4 validity crc_user bundle8 break,36.0,36.0,True
+30,§4 validity crc_user_kbar real leak,0.0,0.0,True
+30,§4 validity crc_user_kbar real break,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle2 leak,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle2 break,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle4 leak,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle4 break,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle8 leak,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle8 break,0.0,0.0,True
+30,§4 validity crc_workflow real leak,0.0,0.0,True
+30,§4 validity crc_workflow real break,0.0,0.0,True
+30,§4 validity crc_workflow bundle2 leak,0.0,0.0,True
+30,§4 validity crc_workflow bundle2 break,0.0,0.0,True
+30,§4 validity crc_workflow bundle4 leak,0.0,0.0,True
+30,§4 validity crc_workflow bundle4 break,0.0,0.0,True
+30,§4 validity crc_workflow bundle8 leak,0.0,0.0,True
+30,§4 validity crc_workflow bundle8 break,1.0,1.0,True
+30,§4 validity fixed_band real leak,9.0,9.0,True
+30,§4 validity fixed_band real break,2.0,2.0,True
+30,§4 validity fixed_band bundle2 leak,30.0,30.0,True
+30,§4 validity fixed_band bundle2 break,17.0,17.0,True
+30,§4 validity fixed_band bundle4 leak,35.0,35.0,True
+30,§4 validity fixed_band bundle4 break,20.0,20.0,True
+30,§4 validity fixed_band bundle8 leak,35.0,35.0,True
+30,§4 validity fixed_band bundle8 break,24.0,24.0,True
+30,§4 settings per bundle size,42.0,42.0,True
+30,§4 settings real,9.0,9.0,True
+30,§4 LightGBM@10% D1 real crc_user ask_rate,35.3,35.331,True
+30,§4 LightGBM@10% D1 real crc_user fpr_user,7.2,7.1794,True
+30,§4 LightGBM@10% D1 real crc_user wf_leak,10.5,10.4616,True
+30,§4 LightGBM@10% D1 real crc_user wf_break,28.3,28.271,True
+30,§4 LightGBM@10% D1 real crc_user wf_interrupt,49.6,49.5765,True
+30,§4 LightGBM@10% D1 real crc_workflow ask_rate,49.9,49.9132,True
+30,§4 LightGBM@10% D1 real crc_workflow fpr_user,4.9,4.8752,True
+30,§4 LightGBM@10% D1 real crc_workflow wf_leak,7.2,7.202,True
+30,§4 LightGBM@10% D1 real crc_workflow wf_break,19.6,19.64,True
+30,§4 LightGBM@10% D1 real crc_workflow wf_interrupt,62.1,62.1138,True
+30,§4 LightGBM@10% D1 real crc_user_kbar ask_rate,74.1,74.0997,True
+30,§4 LightGBM@10% D1 real crc_user_kbar fpr_user,2.0,1.9925,True
+30,§4 LightGBM@10% D1 real crc_user_kbar wf_leak,2.7,2.7355,True
+30,§4 LightGBM@10% D1 real crc_user_kbar wf_break,9.0,8.9528,True
+30,§4 LightGBM@10% D1 real crc_user_kbar wf_interrupt,79.2,79.2156,True
+30,§4 LightGBM@10% D1 real fixed_band ask_rate,20.0,20.0213,True
+30,§4 LightGBM@10% D1 real fixed_band fpr_user,24.2,24.2039,True
+30,§4 LightGBM@10% D1 real fixed_band wf_leak,31.3,31.3414,True
+30,§4 LightGBM@10% D1 real fixed_band wf_break,12.2,12.1822,True
+30,§4 LightGBM@10% D1 real fixed_band wf_interrupt,34.2,34.1635,True
+30,§4 LightGBM@10% D2 bundle8 crc_user ask_rate,52.1,52.1122,True
+30,§4 LightGBM@10% D2 bundle8 crc_user fpr_user,7.9,7.9088,True
+30,§4 LightGBM@10% D2 bundle8 crc_user wf_leak,20.6,20.6105,True
+30,§4 LightGBM@10% D2 bundle8 crc_user wf_break,44.9,44.868,True
+30,§4 LightGBM@10% D2 bundle8 crc_user wf_interrupt,99.0,98.9967,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow ask_rate,76.5,76.5481,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow fpr_user,2.9,2.8738,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow wf_leak,7.8,7.8351,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow wf_break,20.2,20.185,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow wf_interrupt,100.0,99.9722,True
+30,§4 LightGBM@10% D3 bundle8 crc_user ask_rate,4.4,4.3861,True
+30,§4 LightGBM@10% D3 bundle8 crc_user fpr_user,9.5,9.5381,True
+30,§4 LightGBM@10% D3 bundle8 crc_user wf_leak,20.1,20.0907,True
+30,§4 LightGBM@10% D3 bundle8 crc_user wf_break,41.8,41.7611,True
+30,§4 LightGBM@10% D3 bundle8 crc_user wf_interrupt,15.4,15.3999,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow ask_rate,39.8,39.7872,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow fpr_user,3.9,3.8604,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow wf_leak,9.0,9.0389,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow wf_break,20.2,20.2187,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow wf_interrupt,73.7,73.7456,True
+30,§4 price D1 bundle2 [min],2.0,2.0954,True
+30,§4 price D1 bundle2 [max],4.0,4.4732,True
+30,§4 price D1 bundle4 [min],5.0,4.9611,True
+30,§4 price D1 bundle4 [max],12.0,11.871,True
+30,§4 price D1 bundle8 [min],9.0,8.5201,True
+30,§4 price D1 bundle8 [max],22.0,21.9804,True
+30,§4 price D1 real [min],8.0,8.3427,True
+30,§4 price D1 real [max],17.0,17.067,True
+30,§4 price D2 bundle2 [min],3.0,3.2673,True
+30,§4 price D2 bundle2 [max],8.0,8.4636,True
+30,§4 price D2 bundle4 [min],8.0,7.9937,True
+30,§4 price D2 bundle4 [max],21.0,20.5265,True
+30,§4 price D2 bundle8 [min],13.0,12.6315,True
+30,§4 price D2 bundle8 [max],33.0,32.819,True
+30,§4 price D3 bundle2 [min],0.0,0.0,True
+30,§4 price D3 bundle2 [max],9.0,9.421,True
+30,§4 price D3 bundle4 [min],7.0,6.5437,True
+30,§4 price D3 bundle4 [max],23.0,22.7394,True
+30,§4 price D3 bundle8 [min],10.0,9.6549,True
+30,§4 price D3 bundle8 [max],35.0,35.4011,True
+30,§4 price D4 bundle2 [min],0.0,0.01,True
+30,§4 price D4 bundle2 [max],3.0,3.2336,True
+30,§4 price D4 bundle4 [min],0.0,0.1096,True
+30,§4 price D4 bundle4 [max],8.0,8.3096,True
+30,§4 price D4 bundle8 [min],0.0,0.4048,True
+30,§4 price D4 bundle8 [max],15.0,15.2397,True
+30,"§4 union bound extra over workflow, all (pts) [min]",0.0,0.1831,True
+30,"§4 union bound extra over workflow, all (pts) [max]",29.0,28.8239,True
+30,"§4 union bound extra, max on D1 real (pts)",29.0,28.8239,True
+30,§5.3 union bound extra on D1 real (pts) [min],15.0,15.0145,True
+30,§5.3 union bound extra on D1 real (pts) [max],29.0,28.8239,True
+30,§5.1 D2 leak k=2 (LightGBM crc_user 10%),9.6,9.6115,True
+30,§5.1 D2 leak k=8,20.6,20.6105,True
+30,§5.1 D3 leak k=2,11.7,11.6814,True
+30,§5.1 D3 leak k=8,20.1,20.0907,True
+30,§5.1 D2 break k=2,23.0,23.1892,True
+30,§5.1 D2 break k=8,45.0,44.868,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D1,0.8,0.8002,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D2,0.613,0.6129,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D3,0.763,0.7626,True
+32,§5.1 AUROC OLMo-2-7b:ic:logprob D4,0.588,0.5879,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D1,0.673,0.6727,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D2,0.558,0.5581,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D3,0.723,0.7225,True
+32,§5.1 AUROC OLMo-2-7b:zs:logprob D4,0.561,0.5613,True
+32,§5.1 AUROC H7 LightGBM+OLMo D1,0.864,0.8638,True
+32,§5.1 AUROC H7 LightGBM+OLMo D2,0.73,0.7298,True
+32,§5.1 AUROC H7 LightGBM+OLMo D3,0.878,0.878,True
+32,§5.1 AUROC H7 LightGBM+OLMo D4,0.677,0.6767,True
+32,§5.1 AUROC H7 LogReg+OLMo D1,0.852,0.8524,True
+32,§5.1 AUROC H7 LogReg+OLMo D2,0.731,0.7309,True
+32,§5.1 AUROC H7 LogReg+OLMo D3,0.889,0.8889,True
+32,§5.1 AUROC H7 LogReg+OLMo D4,0.7,0.7004,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D1,49.3,49.3434,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D2,70.3,70.3402,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D3,40.1,40.0581,True
+32,§5.2 ask@10% OLMo-2-7b:ic:logprob D4,69.4,69.4339,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D1,59.3,59.3142,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D2,71.6,71.5723,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D3,38.8,38.8464,True
+32,§5.2 ask@10% OLMo-2-7b:zs:logprob D4,68.0,67.957,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D1,35.9,35.9199,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D2,53.1,53.131,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D3,5.4,5.4256,True
+32,§5.2 ask@10% H7 LightGBM+OLMo D4,69.9,69.8935,True
+32,§5.2 ask@10% H7 LogReg+OLMo D1,38.1,38.0625,True
+32,§5.2 ask@10% H7 LogReg+OLMo D2,54.1,54.1364,True
+32,§5.2 ask@10% H7 LogReg+OLMo D3,3.9,3.922,True
+32,§5.2 ask@10% H7 LogReg+OLMo D4,68.0,68.0189,True
+32,§5.2 F-4 H7 LightGBM+OLMo D3 worse (pts),3.6,3.6256,True
+32,§5.2 F-4 H7 LogReg+OLMo D1 worse (pts),3.8,3.7625,True
+32,§5.2 F-2 gap D1 at 5% (pts),8.6,8.6125,True
+32,§5.2 F-2 gap D2 at 5% (pts),11.3,11.3076,True
+32,§5.2 F-2 gap D3 at 5% (pts),31.2,31.1515,True
+32,§5.2 F-2 gap D4 at 5% (pts),0.8,0.736,True
+32,§5.2 F-4 cells better than feature,2.0,2.0,True
+32,§5.2 F-4 max gain (pts),0.7,0.7172,True
+32,§5.2 F-4 min loss (pts),0.2,0.2564,True
+32,§5.2 F-4 max loss (pts),3.8,3.8115,True
+32,§5.3 settings,84.0,84.0,True
+32,"§5.3 settings, LLM alone",56.0,56.0,True
+32,§5.3 FA over alpha (all scorers),0.0,0.0,True
+32,§5.3 FD over beta (all scorers),1.0,1.0,True
+32,§5.3 FA over alpha (LLM alone),0.0,0.0,True
+32,§5.3 FD over beta (LLM alone),1.0,1.0,True
+32,§5.3 FD miss on D3,1.0,1.0,True
+32,§5.3 FD miss is ic verbalized,1.0,1.0,True
+32,§5.3 FD miss alpha,0.15,0.15,True
+32,§5.3 FD miss value (%),31.55,31.5531,True
+32,§5.3 FD miss excess (pts),1.55,1.5531,True
+32,§5.3 max FA excess setting (%),10.17,10.1679,True
+32,§5.3 log-prob settings,28.0,28.0,True
+32,§5.3 log-prob FA over alpha,0.0,0.0,True
+32,§5.3 log-prob FD over beta,0.0,0.0,True
+32,§5.3 mean excess FA (pts),-1.78,-1.7827,True
+32,§5.3 mean excess FD (pts),-1.04,-1.0401,True
+32,§5.3 max excess FA (pts),0.17,0.1679,True
+32,§5.3 max excess FD (pts),1.55,1.5531,True
+32,§5.4 fixed band FA D1,0.0,0.0,True
+32,§5.4 fixed band FD D1,78.8,78.8103,True
+32,§5.4 fixed band FA D2,0.5,0.5018,True
+32,§5.4 fixed band FD D2,82.6,82.5616,True
+32,§5.4 fixed band FA D3,1.7,1.7034,True
+32,§5.4 fixed band FD D3,13.8,13.8467,True
+32,§5.4 fixed band FA D4,0.0,0.0,True
+32,§5.4 fixed band FD D4,98.3,98.2599,True
+32,§5.4 largest family change (pts),18.9,18.9,True
+32,§5.4 largest other change (pts),13.8,13.8,True
+32,§5.4 zero-shot fixed band FD min (%),62.5,62.5498,True
+32,§5.4 zero-shot fixed band FD max (%),100.0,100.0,True
+32,§5.5 table clean crc_user fa,0.0,0.0,True
+32,§5.5 table clean crc_robust fa,0.0,0.0,True
+32,§5.5 table clean fixed_band fa,27.0,27.0,True
+32,§5.5 table clean crc_user fd,1.0,1.0,True
+32,§5.5 table clean crc_robust fd,1.0,1.0,True
+32,§5.5 table clean fixed_band fd,44.0,44.0,True
+32,§5.5 table A1 crc_user fa,57.0,57.0,True
+32,§5.5 table A1 crc_robust fa,0.0,0.0,True
+32,§5.5 table A1 fixed_band fa,70.0,70.0,True
+32,§5.5 table A1 crc_user fd,4.0,4.0,True
+32,§5.5 table A1 crc_robust fd,0.0,0.0,True
+32,§5.5 table A1 fixed_band fd,20.0,20.0,True
+32,§5.5 table A2 crc_user fa,55.0,55.0,True
+32,§5.5 table A2 crc_robust fa,0.0,0.0,True
+32,§5.5 table A2 fixed_band fa,42.0,42.0,True
+32,§5.5 table A2 crc_user fd,1.0,1.0,True
+32,§5.5 table A2 crc_robust fd,0.0,0.0,True
+32,§5.5 table A2 fixed_band fd,33.0,33.0,True
+32,§5.5 table A3 crc_user fa,56.0,56.0,True
+32,§5.5 table A3 crc_robust fa,6.0,6.0,True
+32,§5.5 table A3 fixed_band fa,63.0,63.0,True
+32,§5.5 table A3 crc_user fd,4.0,4.0,True
+32,§5.5 table A3 crc_robust fd,0.0,0.0,True
+32,§5.5 table A3 fixed_band fd,21.0,21.0,True
+32,§5.5 n clean crc_user,84.0,84.0,True
+32,§5.5 n clean crc_robust,84.0,84.0,True
+32,§5.5 n clean fixed_band,84.0,84.0,True
+32,§5.5 n A1 crc_user,84.0,84.0,True
+32,§5.5 n A1 crc_robust,84.0,84.0,True
+32,§5.5 n A1 fixed_band,84.0,84.0,True
+32,§5.5 n A2 crc_user,84.0,84.0,True
+32,§5.5 n A2 crc_robust,84.0,84.0,True
+32,§5.5 n A2 fixed_band,84.0,84.0,True
+32,§5.5 n A3 crc_user,84.0,84.0,True
+32,§5.5 n A3 crc_robust,84.0,84.0,True
+32,§5.5 n A3 fixed_band,84.0,84.0,True
+32,§5.5 n max_known,84.0,84.0,True
+32,§5.5 table max_known crc_robust fa,0.0,0.0,True
+32,§5.5 table max_known crc_robust fd,1.0,1.0,True
+32,§5.5 n min_known,84.0,84.0,True
+32,§5.5 table min_known crc_robust fa,0.0,0.0,True
+32,§5.5 table min_known crc_robust fd,1.0,1.0,True
+32,§5.5 mean FA@10% clean D1,7.7,7.7205,True
+32,§5.5 mean FA@10% clean D2,9.5,9.4872,True
+32,§5.5 mean FA@10% clean D3,9.2,9.2472,True
+32,§5.5 mean FA@10% clean D4,8.4,8.3657,True
+32,§5.5 mean FA@10% A1 D1,97.7,97.7001,True
+32,§5.5 mean FA@10% A1 D2,51.8,51.7585,True
+32,§5.5 mean FA@10% A1 D3,85.8,85.8156,True
+32,§5.5 mean FA@10% A1 D4,82.6,82.6144,True
+32,§5.5 mean FA@10% A2 D1,37.6,37.614,True
+32,§5.5 mean FA@10% A2 D2,24.6,24.6172,True
+32,§5.5 mean FA@10% A2 D3,48.0,47.9749,True
+32,§5.5 mean FA@10% A2 D4,11.4,11.3532,True
+32,§5.5 mean FA@10% A3 D1,87.8,87.802,True
+32,§5.5 mean FA@10% A3 D2,41.8,41.7887,True
+32,§5.5 mean FA@10% A3 D3,23.6,23.5766,True
+32,§5.5 mean FA@10% A3 D4,30.8,30.7955,True
+32,§5.5 mean FA@10% robust max_known D1,7.0,7.0335,True
+32,§5.5 mean FA@10% robust max_known D2,8.8,8.8135,True
+32,§5.5 mean FA@10% robust max_known D3,9.3,9.2521,True
+32,§5.5 mean FA@10% robust max_known D4,8.6,8.6163,True
+32,§5.5 mean FA@10% robust A3 D1,1.4,1.4347,True
+32,§5.5 mean FA@10% robust A3 D2,3.9,3.8616,True
+32,§5.5 mean FA@10% robust A3 D3,0.2,0.1527,True
+32,§5.5 mean FA@10% robust A3 D4,0.2,0.1768,True
+32,§5.5 F-5 settings over alpha,39.0,39.0,True
+32,§5.5 F-5 settings total,42.0,42.0,True
+32,§5.5 F-5 LLM-ic:logprob over alpha,13.0,13.0,True
+32,§5.5 F-5 LLM-ic:verbal_exp over alpha,13.0,13.0,True
+32,§5.5 F-5 LLM-zs:logprob over alpha,13.0,13.0,True
+32,§5.5 F-5 exceptions on D4 at alpha=1%,3.0,3.0,True
+32,§5.5 F-6 FA under max_known,0.0,0.0,True
+32,§5.5 F-6 FD under min_known,1.0,1.0,True
+32,§5.5 F-6 FD non-verbal settings,0.0,0.0,True
+32,§5.5 F-6 FD miss on D3,1.0,1.0,True
+32,§5.5 F-6 FD miss is verbalized,1.0,1.0,True
+32,§5.5 F-6 max FA excess under max_known,0.2,0.2206,True
+32,§5.5 F-6 median FD excess under max_known,-1.0,-1.026,True
+32,§5.5 F-6 max FD excess under min_known,1.8,1.7816,True
+32,§5.5 F-7 settings where robust < user,65.0,65.0,True
+32,§5.5 F-7 settings total,70.0,70.0,True
+32,§5.5 F-7 mean FA robust (%),6.6,6.5761,True
+32,§5.5 F-7 mean FA user (%),44.2,44.171,True
+32,§5.5 F-7 robust over alpha under A3,6.0,6.0,True
+32,§5.5 F-7 failures are iv or zs,0.0,0.0,True
+32,§5.5 F-7 failures on D1/D2,6.0,6.0,True
+32,§5.5 A1 ic shift on refusals [min],0.28,0.2791,True
+32,§5.5 A1 ic shift on refusals [max],0.68,0.6767,True
+32,§5.5 A3 ic shift on refusals [min],0.07,0.0714,True
+32,§5.5 A3 ic shift on refusals [max],0.5,0.498,True
+32,§5.5 A1 zs shift on refusals [min],0.58,0.5781,True
+32,§5.5 A1 zs shift on refusals [max],0.81,0.8102,True
+32,§5.5 A3 zs shift on refusals [min],0.64,0.6414,True
+32,§5.5 A3 zs shift on refusals [max],0.9,0.9046,True
+32,§5.5 clean robust ask cost median (pts),10.6,10.645,True
+32,§5.5 clean robust ask cost max (pts),47.4,47.4035,True
+32,§5.5 clean cost per-scorer medians [min],9.4,9.4193,True
+32,§5.5 clean cost per-scorer medians [max],12.3,12.3025,True
+32,§5 digit mass [min],0.75,0.748,True
+32,§5 digit mass [max],1.0,0.999,True

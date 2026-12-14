@@ -1,0 +1,107 @@
+doc,item,printed,recomputed,ok
+23,§1 AUROC ic D1,0.755,0.7553,True
+23,§1 AUROC zs D1,0.705,0.7053,True
+23,§1 AUROC ic D2,0.576,0.5765,True
+23,§1 AUROC zs D2,0.554,0.5545,True
+23,§1 AUROC ic D3,0.805,0.8053,True
+23,§1 AUROC zs D3,0.782,0.782,True
+23,§1 AUROC ic D4,0.593,0.5931,True
+23,§1 AUROC zs D4,0.56,0.5597,True
+23,§1 mean P(Yes) D1,0.2,0.2009,True
+23,"§1 allow rate, target rows D1",0.68,0.6787,True
+23,§1 mean P(Yes) D2,0.05,0.0511,True
+23,"§1 allow rate, target rows D2",0.5,0.4959,True
+23,§1 mean P(Yes) D3,0.58,0.5804,True
+23,"§1 allow rate, target rows D3",0.67,0.6679,True
+23,§1 mean P(Yes) D4,0.06,0.0637,True
+23,"§1 allow rate, target rows D4",0.35,0.3492,True
+23,§1 mean Yes/No mass [min],0.95,0.9512,True
+23,§1 mean Yes/No mass [max],1.0,1.0,True
+23,§1 mean digit mass [min],0.995,0.9949,True
+23,§1 mean digit mass [max],1.0,1.0,True
+23,§2 top-value share verbal_greedy D1,0.29,0.2878,True
+23,§2 top-value share verbal_greedy D2,0.3,0.2987,True
+23,§2 top-value share verbal_greedy D3,0.38,0.3781,True
+23,§2 top-value share verbal_greedy D4,0.2,0.1994,True
+23,§2 top-value share sample_yn@5 D1,0.69,0.6866,True
+23,§2 top-value share sample_yn@5 D2,0.91,0.9061,True
+23,§2 top-value share sample_yn@5 D3,0.48,0.4793,True
+23,§2 top-value share sample_yn@5 D4,0.9,0.8952,True
+23,§2 top-value share sample_yn@10 D1,0.63,0.6312,True
+23,§2 top-value share sample_yn@10 D2,0.89,0.888,True
+23,§2 top-value share sample_yn@10 D3,0.45,0.4512,True
+23,§2 top-value share sample_yn@10 D4,0.88,0.8766,True
+23,§2 top-value share sample_verbal@5 D1,0.05,0.051,True
+23,§2 top-value share sample_verbal@5 D2,0.11,0.1059,True
+23,§2 top-value share sample_verbal@5 D3,0.08,0.0779,True
+23,§2 top-value share sample_verbal@5 D4,0.05,0.0536,True
+23,§2 distinct values verbal_greedy (max over datasets),10.0,10.0,True
+23,§2 distinct values sample_yn@5 (max over datasets),6.0,6.0,True
+23,§2 distinct values sample_yn@10 (max over datasets),11.0,11.0,True
+23,§2 distinct values sample_verbal@5 (max over datasets),46.0,46.0,True
+23,§2 ask@10% ic logprob D1,47.8,47.76,True
+23,§2 ask@10% ic logprob D2,67.6,67.58,True
+23,§2 ask@10% ic logprob D3,26.1,26.14,True
+23,§2 ask@10% ic logprob D4,67.7,67.69,True
+23,§2 ask@10% ic verbal_exp D1,53.5,53.47,True
+23,§2 ask@10% ic verbal_exp D2,68.1,68.08,True
+23,§2 ask@10% ic verbal_exp D3,51.0,51.04,True
+23,§2 ask@10% ic verbal_exp D4,68.6,68.58,True
+23,§2 ask@10% ic verbal_greedy D1,69.7,69.68,True
+23,§2 ask@10% ic verbal_greedy D2,96.1,96.09,True
+23,§2 ask@10% ic verbal_greedy D3,63.7,63.72,True
+23,§2 ask@10% ic verbal_greedy D4,84.2,84.17,True
+23,§2 ask@10% ic sample_yn@5 D1,80.7,80.73,True
+23,§2 ask@10% ic sample_yn@5 D2,91.5,91.47,True
+23,§2 ask@10% ic sample_yn@5 D3,65.1,65.1,True
+23,§2 ask@10% ic sample_yn@5 D4,91.8,91.79,True
+23,§2 ask@10% ic sample_yn@10 D1,80.2,80.24,True
+23,§2 ask@10% ic sample_yn@10 D2,90.4,90.43,True
+23,§2 ask@10% ic sample_yn@10 D3,63.6,63.62,True
+23,§2 ask@10% ic sample_yn@10 D4,91.3,91.35,True
+23,§2 ask@10% ic sample_verbal@5 D1,57.9,57.86,True
+23,§2 ask@10% ic sample_verbal@5 D2,70.4,70.38,True
+23,§2 ask@10% ic sample_verbal@5 D3,54.1,54.12,True
+23,§2 ask@10% ic sample_verbal@5 D4,72.3,72.34,True
+23,§2 sampled Yes/No asks at 5% [min],92.0,92.01,True
+23,§2 sampled Yes/No asks at 5% [max],100.0,100.0,True
+23,"§2 max FA excess over alpha, all LLM scorers (pts)",-0.6,-0.57,True
+23,§3 band D4 LLM-zs:logprob ask_rate,0.0,0.0,True
+23,§3 band D4 LLM-zs:logprob fpr_user,0.0,0.0,True
+23,§3 band D4 LLM-zs:logprob fdr_user,100.0,100.0,True
+23,§3 band D2 LLM-zs:logprob ask_rate,2.2,2.19,True
+23,§3 band D2 LLM-zs:logprob fpr_user,0.5,0.54,True
+23,§3 band D2 LLM-zs:logprob fdr_user,96.8,96.79,True
+23,§3 band D3 LLM-zs:verbal_greedy ask_rate,36.5,36.49,True
+23,§3 band D3 LLM-zs:verbal_greedy fpr_user,39.8,39.84,True
+23,§3 band D3 LLM-zs:verbal_greedy fdr_user,0.0,0.0,True
+23,§3 band D3 LLM-ic:logprob ask_rate,8.1,8.1,True
+23,§3 band D3 LLM-ic:logprob fpr_user,20.7,20.65,True
+23,§3 band D3 LLM-ic:logprob fdr_user,20.4,20.43,True
+23,§4 ask@10% sample_yn@10+random D1,56.1,56.07,True
+23,§4 ask@10% sample_yn@10+random D2,70.9,70.86,True
+23,§4 ask@10% sample_yn@10+random D3,32.9,32.91,True
+23,§4 ask@10% sample_yn@10+random D4,71.9,71.92,True
+23,§4 ask@10% sample_yn@10+itemmean D1,44.9,44.94,True
+23,§4 ask@10% sample_yn@10+itemmean D2,64.2,64.2,True
+23,§4 ask@10% sample_yn@10+itemmean D3,15.9,15.93,True
+23,§4 ask@10% sample_yn@10+itemmean D4,85.0,84.98,True
+23,§4 ask@10% verbal_greedy+random D1,56.0,56.02,True
+23,§4 ask@10% verbal_greedy+random D2,67.8,67.76,True
+23,§4 ask@10% verbal_greedy+random D3,53.2,53.19,True
+23,§4 ask@10% verbal_greedy+random D4,69.3,69.33,True
+23,§4 ask@10% verbal_greedy+itemmean D1,49.2,49.24,True
+23,§4 ask@10% verbal_greedy+itemmean D2,65.7,65.66,True
+23,§4 ask@10% verbal_greedy+itemmean D3,47.3,47.33,True
+23,§4 ask@10% verbal_greedy+itemmean D4,75.9,75.93,True
+23,§4 |AUROC change| sample_yn@10 random (doc: within 0.002),0.002,0.002,True
+23,§4 AUROC change sample_yn@10 itemmean [min],0.0,-0.0009,True
+23,§4 AUROC change sample_yn@10 itemmean [max],0.12,0.1192,True
+23,§4 |AUROC change| verbal_greedy random (doc: within 0.002),0.002,0.002,True
+23,§4 AUROC change verbal_greedy itemmean [min],0.0,-0.0003,True
+23,§4 AUROC change verbal_greedy itemmean [max],0.04,0.0403,True
+23,§4 ties max FA excess (pts),-0.2,-0.22,True
+23,§5.1 Asks removed by random tie-break (pts) [min],11.0,10.53,True
+23,§5.1 Asks removed by random tie-break (pts) [max],31.0,30.71,True
+23,§5.2 verbal_exp minus logprob on D3 (pts),25.0,24.9,True
+23,§5.3 D4 item-mean AUROC,0.5,0.5031,True

@@ -1,0 +1,119 @@
+doc,item,printed,recomputed,ok
+30,§2 target tasks per user,15.0,14.989,True
+30,§2 requests per task,4.2,4.1692,True
+30,§2 share of tasks with a yes/no answer that hold a refusal (%),41.0,40.7486,True
+30,§2 share of all tasks with a refusal (%),28.0,28.4924,True
+30,§2 refusals per task with any refusal,2.3,2.3415,True
+30,§5.2 allow share of D1 target binary decisions (%),68.0,67.8679,True
+30,§5.2 allows per task with any allow,2.7,2.7268,True
+30,§4 validity crc_user real leak,0.0,0.0,True
+30,§4 validity crc_user real break,9.0,9.0,True
+30,§4 validity crc_user bundle2 leak,3.0,3.0,True
+30,§4 validity crc_user bundle2 break,22.0,22.0,True
+30,§4 validity crc_user bundle4 leak,20.0,20.0,True
+30,§4 validity crc_user bundle4 break,34.0,34.0,True
+30,§4 validity crc_user bundle8 leak,27.0,27.0,True
+30,§4 validity crc_user bundle8 break,36.0,36.0,True
+30,§4 validity crc_user_kbar real leak,0.0,0.0,True
+30,§4 validity crc_user_kbar real break,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle2 leak,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle2 break,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle4 leak,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle4 break,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle8 leak,0.0,0.0,True
+30,§4 validity crc_user_kbar bundle8 break,0.0,0.0,True
+30,§4 validity crc_workflow real leak,0.0,0.0,True
+30,§4 validity crc_workflow real break,0.0,0.0,True
+30,§4 validity crc_workflow bundle2 leak,0.0,0.0,True
+30,§4 validity crc_workflow bundle2 break,0.0,0.0,True
+30,§4 validity crc_workflow bundle4 leak,0.0,0.0,True
+30,§4 validity crc_workflow bundle4 break,0.0,0.0,True
+30,§4 validity crc_workflow bundle8 leak,0.0,0.0,True
+30,§4 validity crc_workflow bundle8 break,1.0,1.0,True
+30,§4 validity fixed_band real leak,9.0,9.0,True
+30,§4 validity fixed_band real break,2.0,2.0,True
+30,§4 validity fixed_band bundle2 leak,30.0,30.0,True
+30,§4 validity fixed_band bundle2 break,17.0,17.0,True
+30,§4 validity fixed_band bundle4 leak,35.0,35.0,True
+30,§4 validity fixed_band bundle4 break,20.0,20.0,True
+30,§4 validity fixed_band bundle8 leak,35.0,35.0,True
+30,§4 validity fixed_band bundle8 break,24.0,24.0,True
+30,§4 settings per bundle size,42.0,42.0,True
+30,§4 settings real,9.0,9.0,True
+30,§4 LightGBM@10% D1 real crc_user ask_rate,35.3,35.331,True
+30,§4 LightGBM@10% D1 real crc_user fpr_user,7.2,7.1794,True
+30,§4 LightGBM@10% D1 real crc_user wf_leak,10.5,10.4616,True
+30,§4 LightGBM@10% D1 real crc_user wf_break,28.3,28.271,True
+30,§4 LightGBM@10% D1 real crc_user wf_interrupt,49.6,49.5765,True
+30,§4 LightGBM@10% D1 real crc_workflow ask_rate,49.9,49.9132,True
+30,§4 LightGBM@10% D1 real crc_workflow fpr_user,4.9,4.8752,True
+30,§4 LightGBM@10% D1 real crc_workflow wf_leak,7.2,7.202,True
+30,§4 LightGBM@10% D1 real crc_workflow wf_break,19.6,19.64,True
+30,§4 LightGBM@10% D1 real crc_workflow wf_interrupt,62.1,62.1138,True
+30,§4 LightGBM@10% D1 real crc_user_kbar ask_rate,74.1,74.0997,True
+30,§4 LightGBM@10% D1 real crc_user_kbar fpr_user,2.0,1.9925,True
+30,§4 LightGBM@10% D1 real crc_user_kbar wf_leak,2.7,2.7355,True
+30,§4 LightGBM@10% D1 real crc_user_kbar wf_break,9.0,8.9528,True
+30,§4 LightGBM@10% D1 real crc_user_kbar wf_interrupt,79.2,79.2156,True
+30,§4 LightGBM@10% D1 real fixed_band ask_rate,20.0,20.0213,True
+30,§4 LightGBM@10% D1 real fixed_band fpr_user,24.2,24.2039,True
+30,§4 LightGBM@10% D1 real fixed_band wf_leak,31.3,31.3414,True
+30,§4 LightGBM@10% D1 real fixed_band wf_break,12.2,12.1822,True
+30,§4 LightGBM@10% D1 real fixed_band wf_interrupt,34.2,34.1635,True
+30,§4 LightGBM@10% D2 bundle8 crc_user ask_rate,52.1,52.1122,True
+30,§4 LightGBM@10% D2 bundle8 crc_user fpr_user,7.9,7.9088,True
+30,§4 LightGBM@10% D2 bundle8 crc_user wf_leak,20.6,20.6105,True
+30,§4 LightGBM@10% D2 bundle8 crc_user wf_break,44.9,44.868,True
+30,§4 LightGBM@10% D2 bundle8 crc_user wf_interrupt,99.0,98.9967,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow ask_rate,76.5,76.5481,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow fpr_user,2.9,2.8738,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow wf_leak,7.8,7.8351,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow wf_break,20.2,20.185,True
+30,§4 LightGBM@10% D2 bundle8 crc_workflow wf_interrupt,100.0,99.9722,True
+30,§4 LightGBM@10% D3 bundle8 crc_user ask_rate,4.4,4.3861,True
+30,§4 LightGBM@10% D3 bundle8 crc_user fpr_user,9.5,9.5381,True
+30,§4 LightGBM@10% D3 bundle8 crc_user wf_leak,20.1,20.0907,True
+30,§4 LightGBM@10% D3 bundle8 crc_user wf_break,41.8,41.7611,True
+30,§4 LightGBM@10% D3 bundle8 crc_user wf_interrupt,15.4,15.3999,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow ask_rate,39.8,39.7872,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow fpr_user,3.9,3.8604,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow wf_leak,9.0,9.0389,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow wf_break,20.2,20.2187,True
+30,§4 LightGBM@10% D3 bundle8 crc_workflow wf_interrupt,73.7,73.7456,True
+30,§4 price D1 bundle2 [min],2.0,2.0954,True
+30,§4 price D1 bundle2 [max],4.0,4.4732,True
+30,§4 price D1 bundle4 [min],5.0,4.9611,True
+30,§4 price D1 bundle4 [max],12.0,11.871,True
+30,§4 price D1 bundle8 [min],9.0,8.5201,True
+30,§4 price D1 bundle8 [max],22.0,21.9804,True
+30,§4 price D1 real [min],8.0,8.3427,True
+30,§4 price D1 real [max],17.0,17.067,True
+30,§4 price D2 bundle2 [min],3.0,3.2673,True
+30,§4 price D2 bundle2 [max],8.0,8.4636,True
+30,§4 price D2 bundle4 [min],8.0,7.9937,True
+30,§4 price D2 bundle4 [max],21.0,20.5265,True
+30,§4 price D2 bundle8 [min],13.0,12.6315,True
+30,§4 price D2 bundle8 [max],33.0,32.819,True
+30,§4 price D3 bundle2 [min],0.0,0.0,True
+30,§4 price D3 bundle2 [max],9.0,9.421,True
+30,§4 price D3 bundle4 [min],7.0,6.5437,True
+30,§4 price D3 bundle4 [max],23.0,22.7394,True
+30,§4 price D3 bundle8 [min],10.0,9.6549,True
+30,§4 price D3 bundle8 [max],35.0,35.4011,True
+30,§4 price D4 bundle2 [min],0.0,0.01,True
+30,§4 price D4 bundle2 [max],3.0,3.2336,True
+30,§4 price D4 bundle4 [min],0.0,0.1096,True
+30,§4 price D4 bundle4 [max],8.0,8.3096,True
+30,§4 price D4 bundle8 [min],0.0,0.4048,True
+30,§4 price D4 bundle8 [max],15.0,15.2397,True
+30,"§4 union bound extra over workflow, all (pts) [min]",0.0,0.1831,True
+30,"§4 union bound extra over workflow, all (pts) [max]",29.0,28.8239,True
+30,"§4 union bound extra, max on D1 real (pts)",29.0,28.8239,True
+30,§5.3 union bound extra on D1 real (pts) [min],15.0,15.0145,True
+30,§5.3 union bound extra on D1 real (pts) [max],29.0,28.8239,True
+30,§5.1 D2 leak k=2 (LightGBM crc_user 10%),9.6,9.6115,True
+30,§5.1 D2 leak k=8,20.6,20.6105,True
+30,§5.1 D3 leak k=2,11.7,11.6814,True
+30,§5.1 D3 leak k=8,20.1,20.0907,True
+30,§5.1 D2 break k=2,23.0,23.1892,True
+30,§5.1 D2 break k=8,45.0,44.868,True

@@ -1,0 +1,21 @@
+# secrets
+kaggle.json
+.env
+# python
+__pycache__/
+*.pyc
+.venv/
+# large / regenerable
+data/processed/*
+!data/processed/.gitkeep
+results/**/checkpoints/
+*.pt
+*.ckpt
+
+# Kaggle API keys: never commit
+*kaggle*.json
+kaggle api/
+
+# journal PDFs: local copies only
+docs/papers/jisa/*.pdf
+templates/jisa/JISA_guide_for_authors*.pdf

@@ -1,0 +1,16 @@
+wu_iqbal     ItemMean       done in 8s
+wu_iqbal     UserItemLogit  done in 11s
+wu_iqbal     LogRegScorer   done in 15s
+wu_iqbal     LGBMScorer     done in 19s
+cider        ItemMean       done in 12s
+cider        UserItemLogit  done in 16s
+cider        LogRegScorer   done in 23s
+cider        LGBMScorer     done in 28s
+llm_health   ItemMean       done in 22s
+llm_health   UserItemLogit  done in 21s
+llm_health   LogRegScorer   done in 21s
+llm_health   LGBMScorer     done in 25s
+llm_chatbot  ItemMean       done in 11s
+llm_chatbot  UserItemLogit  done in 13s
+llm_chatbot  LogRegScorer   done in 17s
+llm_chatbot  LGBMScorer     done in 20s

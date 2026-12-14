@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":36.195839799,"data":"cider CF                             21s AUROC=0.603 crc_user@5%: fpr_user=0.063 ask=0.829\n"}
+,{"stream_name":"stdout","time":42.687135789,"data":"cider NCF                             6s AUROC=0.655 crc_user@5%: fpr_user=0.055 ask=0.768\n"}
+,{"stream_name":"stdout","time":82.517673108,"data":"cider LightGCN                       40s AUROC=0.645 crc_user@5%: fpr_user=0.074 ask=0.754\n"}
+,{"stream_name":"stdout","time":110.713779649,"data":"cider NGCF                           28s AUROC=0.614 crc_user@5%: fpr_user=0.046 ask=0.861\n"}
+,{"stream_name":"stdout","time":122.925729817,"data":"cider NCF-CG (no gate)               12s AUROC=0.593 crc_user@5%: fpr_user=0.095 ask=0.790\n"}
+,{"stream_name":"stdout","time":124.085986123,"data":"smoke ok 120s\n"}
+,{"stream_name":"stdout","time":566.078428803,"data":"cider CF                            439s AUROC=0.634 crc_user@5%: fpr_user=0.027 ask=0.853\n"}
+,{"stream_name":"stdout","time":727.527945701,"data":"cider NCF                           161s AUROC=0.714 crc_user@5%: fpr_user=0.029 ask=0.775\n"}
+,{"stream_name":"stdout","time":1930.873297246,"data":"cider LightGCN                     1203s AUROC=0.684 crc_user@5%: fpr_user=0.030 ask=0.808\n"}
+,{"stream_name":"stdout","time":2940.732885743,"data":"cider NGCF                         1010s AUROC=0.627 crc_user@5%: fpr_user=0.033 ask=0.846\n"}
+,{"stream_name":"stdout","time":3252.820441428,"data":"cider NCF-CG (no gate)              312s AUROC=0.652 crc_user@5%: fpr_user=0.037 ask=0.842\n"}
+,{"stream_name":"stdout","time":3253.885847794,"data":"DONE 3249s\n"}
+,{"stream_name":"stderr","time":3256.72349339,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3256.723532842,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3257.099733145,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3257.099762863,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3258.166836725,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3259.470216959,"data":"[NbConvertApp] Writing 279387 bytes to __results__.html\n"}
+]

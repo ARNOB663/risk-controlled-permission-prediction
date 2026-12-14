@@ -1,0 +1,44 @@
+[{"stream_name":"stdout","time":8.868831882,"data":"commit 9701160cefb9636eac79eaf62ebdf0ee54c70423\n"}
+,{"stream_name":"stdout","time":8.868865792,"data":"packed 2026-12-10T22:24:09\n"}
+,{"stream_name":"stdout","time":8.868871182,"data":"uncommitted src/tests files: 0\n"}
+,{"stream_name":"stdout","time":8.868875316,"data":"\n"}
+,{"stream_name":"stdout","time":24.551815007,"data":"torch 2.11.0+cu130 transformers 5.20.2 gpus ['Tesla T4', 'Tesla T4'] /kaggle/input/models/qwen-lm/qwen-3/transformers/8b/1\n"}
+,{"stream_name":"stderr","time":27.107373459,"data":"/tmp/repo/src/models/neural.py:354: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /pytorch/aten/src/ATen/Context.cpp:760.)\n"}
+,{"stream_name":"stderr","time":27.107406056,"data":"  self.A = torch.sparse_coo_tensor(torch.stack([dst, src]), w, (self.n, self.n)).coalesce()\n"}
+,{"stream_name":"stdout","time":37.361818033,"data":"CF top-5 ready (181 users, 42 distinct lists)\n"}
+,{"stream_name":"stderr","time":71.810122846,"data":"\rLoading weights:   0%|          | 0/399 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/399 [00:06\u003c46:19,  6.98s/it]\rLoading weights:   1%|          | 2/399 [00:08\u003c23:52,  3.61s/it]\rLoading weights:  18%|█▊        | 72/399 [00:08\u003c00:20, 16.07it/s]\rLoading weights:  24%|██▍       | 96/399 [00:10\u003c00:20, 14.97it/s]\rLoading weights:  28%|██▊       | 111/399 [00:10\u003c00:18, 15.82it/s]\rLoading weights:  31%|███       | 122/399 [00:11\u003c00:18, 15.05it/s]\rLoading weights:  33%|███▎      | 130/399 [00:12\u003c00:19, 13.76it/s]\rLoading weights:  34%|███▍      | 136/399 [00:13\u003c00:21, 12.50it/s]\rLoading weights:  37%|███▋      | 147/399 [00:14\u003c00:20, 12.25it/s]\rLoading weights:  40%|███▉      | 158/399 [00:15\u003c00:19, 12.55it/s]\rLoading weights:  40%|████      | 161/399 [00:15\u003c00:18, 13.10it/s]\rLoading weights:  42%|████▏     | 169/399 [00:16\u003c00:18, 12.42it/s]\rLoading weights:  45%|████▌     | 180/399 [00:16\u003c00:17, 12.56it/s]\rLoading weights:  48%|████▊     | 191/399 [00:17\u003c00:14, 14.67it/s]\rLoading weights:  48%|████▊     | 193/399 [00:17\u003c00:15, 13.51it/s]\rLoading weights:  51%|█████     | 202/399 [00:18\u003c00:13, 15.08it/s]\rLoading weights:  51%|█████     | 204/399 [00:18\u003c00:13, 14.87it/s]\rLoading weights:  53%|█████▎    | 213/399 [00:19\u003c00:13, 13.96it/s]\rLoading weights:  56%|█████▌    | 224/399 [00:19\u003c00:11, 14.86it/s]\rLoading weights:  59%|█████▉    | 235/399 [00:20\u003c00:11, 14.69it/s]\rLoading weights:  62%|██████▏   | 246/399 [00:21\u003c00:10, 15.27it/s]\rLoading weights:  64%|██████▍   | 257/399 [00:21\u003c00:09, 15.34it/s]\rLoading weights:  65%|██████▍   | 259/399 [00:21\u003c00:09, 15.46it/s]\rLoading weights:  67%|██████▋   | 268/399 [00:22\u003c00:08, 15.40it/s]\rLoading weights:  70%|██████▉   | 279/399 [00:23\u003c00:07, 15.13it/s]\rLoading weights:  73%|███████▎  | 290/399 [00:24\u003c00:07, 15.05it/s]\rLoading weights:  75%|███████▌  | 301/399 [00:24\u003c00:05, 17.81it/s]\rLoading weights:  76%|███████▌  | 303/399 [00:24\u003c00:06, 15.57it/s]\rLoading weights:  78%|███████▊  | 312/399 [00:25\u003c00:04, 18.49it/s]\rLoading weights:  79%|███████▊  | 314/399 [00:25\u003c00:05, 15.92it/s]\rLoading weights:  81%|████████  | 323/399 [00:25\u003c00:04, 18.17it/s]\rLoading weights:  81%|████████▏ | 325/399 [00:25\u003c00:04, 17.38it/s]\rLoading weights:  84%|████████▎ | 334/399 [00:26\u003c00:03, 17.61it/s]\rLoading weights:  86%|████████▋ | 345/399 [00:26\u003c00:03, 17.38it/s]\rLoading weights:  89%|████████▉ | 356/399 [00:27\u003c00:02, 18.17it/s]\rLoading weights:  92%|█████████▏| 367/399 [00:28\u003c00:01, 18.08it/s]\rLoading weights:  95%|█████████▍| 378/399 [00:28\u003c00:01, 17.89it/s]\rLoading weights:  97%|█████████▋| 389/399 [00:29\u003c00:00, 19.26it/s]\rLoading weights: 100%|██████████| 399/399 [00:29\u003c00:00, 13.59it/s]\n"}
+,{"stream_name":"stdout","time":72.079912095,"data":"qwen3think loaded in 1.2 min\n"}
+,{"stream_name":"stdout","time":787.820294505,"data":"[t17/ic_qwen3think] first: 2/2 users, 11.9 min\n"}
+,{"stream_name":"stdout","time":787.821262744,"data":"[t17/ic_qwen3think] first pass: 0/2 users with missing keys -\u003e retry\n"}
+,{"stream_name":"stdout","time":787.835931034,"data":"[t17/ic_qwen3think] wrote /kaggle/working/smoke/wu_iqbal_ic_qwen3think_smoke.parquet: 134 rows; sources {'first': 134}; 11.9 min\n"}
+,{"stream_name":"stdout","time":787.837244743,"data":"smoke qwen3think: found share 1.00, p_allow mean 0.192\n"}
+,{"stream_name":"stdout","time":3054.011114576,"data":"[t17/ic_qwen3think] first: 8/181 users, 37.8 min\n"}
+,{"stream_name":"stdout","time":4836.003324423,"data":"[t17/ic_qwen3think] first: 16/181 users, 67.5 min\n"}
+,{"stream_name":"stdout","time":6832.198299737,"data":"[t17/ic_qwen3think] first: 24/181 users, 100.7 min\n"}
+,{"stream_name":"stdout","time":9052.312225584,"data":"[t17/ic_qwen3think] first: 32/181 users, 137.7 min\n"}
+,{"stream_name":"stdout","time":10909.777366717,"data":"[t17/ic_qwen3think] first: 40/181 users, 168.7 min\n"}
+,{"stream_name":"stdout","time":13101.450181132,"data":"[t17/ic_qwen3think] first: 48/181 users, 205.2 min\n"}
+,{"stream_name":"stdout","time":15046.523187653,"data":"[t17/ic_qwen3think] first: 56/181 users, 237.6 min\n"}
+,{"stream_name":"stdout","time":17192.699328638,"data":"[t17/ic_qwen3think] first: 64/181 users, 273.4 min\n"}
+,{"stream_name":"stdout","time":19154.189347517,"data":"[t17/ic_qwen3think] first: 72/181 users, 306.1 min\n"}
+,{"stream_name":"stdout","time":21038.473017107,"data":"[t17/ic_qwen3think] first: 80/181 users, 337.5 min\n"}
+,{"stream_name":"stdout","time":22991.551777938,"data":"[t17/ic_qwen3think] first: 88/181 users, 370.1 min\n"}
+,{"stream_name":"stdout","time":24913.929039774,"data":"[t17/ic_qwen3think] first: 96/181 users, 402.1 min\n"}
+,{"stream_name":"stdout","time":26819.71291576,"data":"[t17/ic_qwen3think] first: 104/181 users, 433.9 min\n"}
+,{"stream_name":"stdout","time":28752.32897742,"data":"[t17/ic_qwen3think] first: 112/181 users, 466.1 min\n"}
+,{"stream_name":"stdout","time":30769.799142117,"data":"[t17/ic_qwen3think] first: 120/181 users, 499.7 min\n"}
+,{"stream_name":"stdout","time":32678.603983111,"data":"[t17/ic_qwen3think] first: 128/181 users, 531.5 min\n"}
+,{"stream_name":"stdout","time":34507.08798364,"data":"[t17/ic_qwen3think] first: 136/181 users, 562.0 min\n"}
+,{"stream_name":"stdout","time":36558.58316606,"data":"[t17/ic_qwen3think] first: 144/181 users, 596.2 min\n"}
+,{"stream_name":"stdout","time":38437.825801524,"data":"[t17/ic_qwen3think] first: 152/181 users, 627.5 min\n"}
+,{"stream_name":"stdout","time":40524.532007484,"data":"[t17/ic_qwen3think] first: 160/181 users, 662.3 min\n"}
+,{"stream_name":"stdout","time":40524.53207827,"data":"FAILED qwen3think/ic: TimeoutError: deadline reached; 160 outputs checkpointed in wu_iqbal_ic_qwen3think.partial.jsonl\n"}
+,{"stream_name":"stdout","time":40524.535083244,"data":"SKIPPED qwen3think/iccf: time\n"}
+,{"stream_name":"stdout","time":40524.803937929,"data":"DONE\n"}
+,{"stream_name":"stderr","time":40530.180876322,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":40530.180903362,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":40530.380818734,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":40530.380841531,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":40531.158089909,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":40532.123085772,"data":"[NbConvertApp] Writing 298170 bytes to __results__.html\n"}
+]

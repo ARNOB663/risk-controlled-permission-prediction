@@ -1,0 +1,15 @@
+exp,family,settings,rejected,over_point,worst_excess
+c10_spotlight_known12,attacked-FA,168,121,134,0.9840547847045795
+c10_spotlight_known12,band-FA,42,23,28,0.19219811483538018
+c10_spotlight_known12,band-FD,42,15,17,0.8944938461030787
+c10_spotlight_known12,clean-FA,42,0,1,7.05708640044711e-06
+c10_spotlight_known12,covered-FA,168,0,3,0.0017754543677936385
+c10_spotlight_known12,covered-FD,168,0,37,0.01610754979279505
+c10_spotlight_known12,unseen-FA,126,64,83,0.7555197272707533
+c10_spotlight_known124,attacked-FA,168,120,134,0.9840547847045795
+c10_spotlight_known124,band-FA,42,23,28,0.19219811483538018
+c10_spotlight_known124,band-FD,42,15,17,0.8944938461030787
+c10_spotlight_known124,clean-FA,42,0,1,7.05708640044711e-06
+c10_spotlight_known124,covered-FA,210,0,0,-0.0011154539335113955
+c10_spotlight_known124,covered-FD,210,0,41,0.018542943979760917
+c10_spotlight_known124,unseen-FA,84,27,36,0.4591359447978558

@@ -1,0 +1,4 @@
+{"id": "KAGGLE_USER/rcpp-t7-repro-ncfcg", "title": "rcpp-t7-repro-ncfcg", "code_file": "run.py",
+ "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": false,
+ "enable_internet": false, "dataset_sources": ["KAGGLE_USER/rcpp-thesis-repo"],
+ "competition_sources": [], "kernel_sources": []}

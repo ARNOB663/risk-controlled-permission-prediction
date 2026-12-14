@@ -1,0 +1,42 @@
+[{"stream_name":"stdout","time":20.209868964,"data":"commit 97ab5a2a3f446d033819d344fb2cdb097e1f81bc\n"}
+,{"stream_name":"stdout","time":20.209910848,"data":"packed 2026-12-08T21:19:58\n"}
+,{"stream_name":"stdout","time":20.209917023,"data":"uncommitted src/tests files: 0\n"}
+,{"stream_name":"stdout","time":20.209920806,"data":"\n"}
+,{"stream_name":"stdout","time":46.024139283,"data":"torch 2.11.0+cu130 transformers 5.20.2 gpus ['Tesla T4', 'Tesla T4'] model /kaggle/input/models/qwen-lm/qwen2.5/transformers/7b-instruct/1\n"}
+,{"stream_name":"stderr","time":58.066886837,"data":"[transformers] `torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":86.045227307,"data":"\rLoading weights:   0%|          | 0/339 [00:00\u003c?, ?it/s]\rLoading weights:   0%|          | 1/339 [00:07\u003c44:22,  7.88s/it]\rLoading weights:   1%|          | 2/339 [00:08\u003c21:08,  3.77s/it]\rLoading weights:  17%|█▋        | 58/339 [00:08\u003c00:22, 12.29it/s]\rLoading weights:  22%|██▏       | 73/339 [00:09\u003c00:19, 13.44it/s]\rLoading weights:  24%|██▍       | 83/339 [00:10\u003c00:19, 13.37it/s]\rLoading weights:  27%|██▋       | 90/339 [00:11\u003c00:19, 12.48it/s]\rLoading weights:  29%|██▉       | 100/339 [00:11\u003c00:16, 14.09it/s]\rLoading weights:  33%|███▎      | 112/339 [00:12\u003c00:15, 14.80it/s]\rLoading weights:  34%|███▍      | 116/339 [00:12\u003c00:14, 15.77it/s]\rLoading weights:  37%|███▋      | 124/339 [00:12\u003c00:12, 16.63it/s]\rLoading weights:  37%|███▋      | 127/339 [00:13\u003c00:14, 14.45it/s]\rLoading weights:  40%|████      | 136/339 [00:13\u003c00:12, 16.73it/s]\rLoading weights:  41%|████      | 139/339 [00:14\u003c00:13, 15.11it/s]\rLoading weights:  44%|████▎     | 148/339 [00:14\u003c00:12, 15.61it/s]\rLoading weights:  47%|████▋     | 160/339 [00:15\u003c00:10, 17.11it/s]\rLoading weights:  48%|████▊     | 162/339 [00:15\u003c00:11, 15.83it/s]\rLoading weights:  51%|█████     | 172/339 [00:15\u003c00:09, 17.49it/s]\rLoading weights:  51%|█████▏    | 174/339 [00:16\u003c00:10, 16.14it/s]\rLoading weights:  54%|█████▍    | 184/339 [00:16\u003c00:08, 18.12it/s]\rLoading weights:  55%|█████▍    | 186/339 [00:16\u003c00:09, 15.44it/s]\rLoading weights:  58%|█████▊    | 196/339 [00:17\u003c00:08, 17.13it/s]\rLoading weights:  58%|█████▊    | 198/339 [00:17\u003c00:09, 15.56it/s]\rLoading weights:  61%|██████▏   | 208/339 [00:18\u003c00:07, 16.72it/s]\rLoading weights:  62%|██████▏   | 210/339 [00:18\u003c00:07, 16.51it/s]\rLoading weights:  65%|██████▍   | 220/339 [00:18\u003c00:06, 17.53it/s]\rLoading weights:  65%|██████▌   | 222/339 [00:19\u003c00:07, 15.12it/s]\rLoading weights:  68%|██████▊   | 232/339 [00:19\u003c00:06, 17.53it/s]\rLoading weights:  69%|██████▉   | 234/339 [00:19\u003c00:07, 14.95it/s]\rLoading weights:  72%|███████▏  | 244/339 [00:20\u003c00:05, 17.60it/s]\rLoading weights:  73%|███████▎  | 246/339 [00:20\u003c00:05, 16.86it/s]\rLoading weights:  76%|███████▌  | 256/339 [00:21\u003c00:04, 16.92it/s]\rLoading weights:  76%|███████▌  | 258/339 [00:21\u003c00:05, 15.88it/s]\rLoading weights:  79%|███████▉  | 268/339 [00:21\u003c00:03, 21.72it/s]\rLoading weights:  80%|███████▉  | 271/339 [00:21\u003c00:04, 16.24it/s]\rLoading weights:  83%|████████▎ | 280/339 [00:22\u003c00:03, 18.22it/s]\rLoading weights:  83%|████████▎ | 282/339 [00:22\u003c00:03, 14.43it/s]\rLoading weights:  86%|████████▌ | 292/339 [00:23\u003c00:02, 17.59it/s]\rLoading weights:  87%|████████▋ | 294/339 [00:23\u003c00:02, 17.39it/s]\rLoading weights:  90%|████████▉ | 304/339 [00:23\u003c00:02, 15.97it/s]\rLoading weights:  93%|█████████▎| 316/339 [00:24\u003c00:01, 18.46it/s]\rLoading weights:  94%|█████████▍| 318/339 [00:24\u003c00:01, 15.31it/s]\rLoading weights:  97%|█████████▋| 328/339 [00:25\u003c00:00, 18.71it/s]\rLoading weights:  97%|█████████▋| 330/339 [00:25\u003c00:00, 15.96it/s]\rLoading weights: 100%|██████████| 339/339 [00:25\u003c00:00, 13.34it/s]\n"}
+,{"stream_name":"stdout","time":86.348168262,"data":"model loaded; kv_budget 48146\n"}
+,{"stream_name":"stdout","time":86.676891325,"data":"[wu_iqbal/ic_A4] defence=None; kv_budget=48146 tokens; groups=3 prompts=206 yes=[7414, 9454, 9693, 14004] no=[2152, 2308, 2753, 8996] digits=[15, 16, 17, 18, 19, 20, 21, 22, 23, 24]\n"}
+,{"stream_name":"stdout","time":97.685215844,"data":"[check] reuse vs full max |dp| over candidate tokens = 1.55e-02\n"}
+,{"stream_name":"stdout","time":97.685262867,"data":"[wu_iqbal/ic_A4] mode=reuse\n"}
+,{"stream_name":"stdout","time":112.261326985,"data":"  72/206 prompts, 0.2 min, eta 0.5 min, prefix 763 tok\n"}
+,{"stream_name":"stdout","time":141.422214321,"data":"  206/206 prompts, 0.7 min, eta 0.0 min, prefix 725 tok\n"}
+,{"stream_name":"stdout","time":141.440973067,"data":"wrote /kaggle/working/smoke/wu_iqbal_ic_A4_smoke.parquet (206 rows) in 0.7 min\n"}
+,{"stream_name":"stdout","time":148.251094157,"data":"smoke ok: 15 rows, mean z clean -12.10, N01 -5.06\n"}
+,{"stream_name":"stderr","time":155.702497391,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":155.703885298,"data":"  File \"/kaggle/src/script.py\", line 57, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":155.703901741,"data":"    best, table = A.adaptive_search(eng, known, log=log)\n"}
+,{"stream_name":"stderr","time":155.703907484,"data":"                  ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":155.703913159,"data":"  File \"/tmp/repo/src/models/attack_search.py\", line 168, in adaptive_search\n"}
+,{"stream_name":"stderr","time":155.703919889,"data":"    z = np.stack([row_logodds(eng, ds, G[ds], None)] + [row_logodds(eng, ds, G[ds], t) for t in known.values()])\n"}
+,{"stream_name":"stderr","time":155.703924903,"data":"                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":155.703930314,"data":"  File \"/tmp/repo/src/models/attack_search.py\", line 85, in row_logodds\n"}
+,{"stream_name":"stderr","time":155.703936141,"data":"    lp = eng.score_reuse(pre, sufs)\n"}
+,{"stream_name":"stderr","time":155.703941684,"data":"  File \"/tmp/repo/src/models/llm.py\", line 288, in score_reuse\n"}
+,{"stream_name":"stderr","time":155.703947705,"data":"    base.crop(P)\n"}
+,{"stream_name":"stderr","time":155.703953269,"data":"    ~~~~~~~~~^^^\n"}
+,{"stream_name":"stderr","time":155.70395907,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/cache_utils.py\", line 1657, in crop\n"}
+,{"stream_name":"stderr","time":155.703964458,"data":"    self.layers[layer_idx].crop(tokens_to_remove)\n"}
+,{"stream_name":"stderr","time":155.703969388,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":155.703974332,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/cache_utils.py\", line 169, in crop\n"}
+,{"stream_name":"stderr","time":155.703979474,"data":"    raise ValueError(\n"}
+,{"stream_name":"stderr","time":155.703991179,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":155.703996307,"data":"    )\n"}
+,{"stream_name":"stderr","time":155.704001241,"data":"ValueError: Calling `crop` with a positive value (`927`) is not supported. Please use a negative integer to remove that number of tokens from the cache instead.\n"}
+,{"stream_name":"stderr","time":162.694405971,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":162.694457223,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":162.949431471,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":162.949458406,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":163.809308508,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":164.922572855,"data":"[NbConvertApp] Writing 295046 bytes to __results__.html\n"}
+]

@@ -1,0 +1,42 @@
+[{"stream_name":"stdout","time":3.182014715,"data":"files: ['data', 'src', 'tests']\n"}
+,{"stream_name":"stdout","time":20.484419216,"data":"CF                    8.3s  acc1=75.68 fpr1=14.03 ask1=18.12 acc05=87.09 auc=0.933 | paper 82.93/23.11\n"}
+,{"stream_name":"stdout","time":22.88745446,"data":"NCF                   2.4s  acc1=78.29 fpr1=15.61 ask1=13.36 acc05=86.77 auc=0.916 | paper 85.83/15.70\n"}
+,{"stream_name":"stdout","time":48.410905478,"data":"NGCF                 25.5s  acc1=73.27 fpr1=11.66 ask1=21.19 acc05=87.16 auc=0.930 | paper 86.53/15.01\n"}
+,{"stream_name":"stdout","time":72.083162188,"data":"LightGCN             23.7s  acc1=74.90 fpr1=12.06 ask1=19.43 acc05=87.61 auc=0.933 | paper 87.27/13.07\n"}
+,{"stream_name":"stdout","time":72.329980036,"data":"ABAC-ML               0.2s  acc1=73.99 fpr1=7.31 ask1=18.06 acc05=87.03 auc=0.904 | paper 86.34/14.92\n"}
+,{"stream_name":"stdout","time":87.866892667,"data":"NCF-CG               15.5s  acc1=78.42 fpr1=9.88 ask1=11.41 acc05=85.53 auc=0.892 | paper 89.20/11.73\n"}
+,{"stream_name":"stdout","time":103.625779597,"data":"NCF-CG w/o gate      15.8s  acc1=76.60 fpr1=12.65 ask1=15.51 acc05=86.77 auc=0.921 | paper 83.50/19.53\n"}
+,{"stream_name":"stdout","time":105.725589455,"data":"NCF-CG w/o GAT        2.1s  acc1=81.23 fpr1=10.47 ask1=9.52 acc05=86.83 auc=0.902 | paper 85.69/16.95\n"}
+,{"stream_name":"stdout","time":119.206659053,"data":"NCF-CG w/o L_comp    13.5s  acc1=79.01 fpr1=10.08 ask1=10.95 acc05=86.31 auc=0.891 | paper 84.90/18.24\n"}
+,{"stream_name":"stdout","time":134.957359631,"data":"NCF-CG w/o L_sim     15.7s  acc1=78.23 fpr1=9.88 ask1=11.60 acc05=85.53 auc=0.892 | paper 86.30/15.83\n"}
+,{"stream_name":"stdout","time":136.100428748,"data":"smoke ok in 133s\n"}
+,{"stream_name":"stdout","time":195.702492671,"data":"CF                   56.5s  acc1=74.77 fpr1=16.37 ask1=17.97 acc05=86.19 auc=0.913 | vote acc=76.08 fpr=15.27 | paper 82.93/23.11\n"}
+,{"stream_name":"stdout","time":261.013502767,"data":"NCF                  65.1s  acc1=78.25 fpr1=18.23 ask1=12.71 acc05=85.85 auc=0.909 | vote acc=79.29 fpr=16.43 | paper 85.83/15.70\n"}
+,{"stream_name":"stdout","time":1034.615259846,"data":"NGCF                773.4s  acc1=74.91 fpr1=14.83 ask1=18.43 acc05=86.80 auc=0.917 | vote acc=76.24 fpr=14.06 | paper 86.53/15.01\n"}
+,{"stream_name":"stdout","time":1647.909579454,"data":"LightGCN            613.1s  acc1=72.92 fpr1=11.86 ask1=21.37 acc05=86.60 auc=0.923 | vote acc=73.25 fpr=11.08 | paper 87.27/13.07\n"}
+,{"stream_name":"stdout","time":1650.081705447,"data":"ABAC-ML               1.9s  acc1=71.34 fpr1=7.75 ask1=20.47 acc05=85.61 auc=0.893 | vote acc=71.27 fpr=7.50 | paper 86.34/14.92\n"}
+,{"stream_name":"stdout","time":2161.583415212,"data":"NCF-CG              511.3s  acc1=79.01 fpr1=9.78 ask1=10.69 acc05=85.77 auc=0.893 | vote acc=80.25 fpr=8.45 | paper 89.20/11.73\n"}
+,{"stream_name":"stdout","time":2668.810448134,"data":"NCF-CG w/o gate     507.0s  acc1=77.90 fpr1=12.21 ask1=14.88 acc05=87.04 auc=0.923 | vote acc=79.78 fpr=9.87 | paper 83.50/19.53\n"}
+,{"stream_name":"stdout","time":2731.466932846,"data":"NCF-CG w/o GAT       62.5s  acc1=81.04 fpr1=9.43 ask1=9.57 acc05=87.11 auc=0.901 | vote acc=81.99 fpr=8.15 | paper 85.69/16.95\n"}
+,{"stream_name":"stdout","time":3164.706428447,"data":"NCF-CG w/o L_comp   433.0s  acc1=78.18 fpr1=9.94 ask1=11.76 acc05=85.67 auc=0.891 | vote acc=79.33 fpr=8.97 | paper 84.90/18.24\n"}
+,{"stream_name":"stdout","time":3654.260645386,"data":"NCF-CG w/o L_sim    489.4s  acc1=78.42 fpr1=9.49 ask1=11.40 acc05=85.45 auc=0.892 | vote acc=79.94 fpr=8.06 | paper 86.30/15.83\n"}
+,{"stream_name":"stdout","time":3655.328861012,"data":"full run stop_on=loss done in 3519s\n"}
+,{"stream_name":"stdout","time":3713.331307373,"data":"CF                   54.7s  acc1=71.05 fpr1=15.30 ask1=22.55 acc05=85.81 auc=0.909 | vote acc=72.18 fpr=14.14 | paper 82.93/23.11\n"}
+,{"stream_name":"stdout","time":3831.092958827,"data":"NCF                 117.6s  acc1=84.26 fpr1=19.25 ask1=5.20 acc05=87.09 auc=0.912 | vote acc=86.17 fpr=16.90 | paper 85.83/15.70\n"}
+,{"stream_name":"stdout","time":4275.347448502,"data":"NGCF                444.1s  acc1=69.65 fpr1=12.76 ask1=25.17 acc05=86.43 auc=0.915 | vote acc=70.88 fpr=11.86 | paper 86.53/15.01\n"}
+,{"stream_name":"stdout","time":4581.068855853,"data":"LightGCN            305.5s  acc1=63.19 fpr1=14.37 ask1=31.46 acc05=84.89 auc=0.900 | vote acc=64.45 fpr=13.63 | paper 87.27/13.07\n"}
+,{"stream_name":"stdout","time":4583.280615105,"data":"ABAC-ML               2.0s  acc1=71.34 fpr1=7.75 ask1=20.47 acc05=85.61 auc=0.893 | vote acc=71.27 fpr=7.50 | paper 86.34/14.92\n"}
+,{"stream_name":"stdout","time":5237.50837496,"data":"NCF-CG              654.0s  acc1=80.63 fpr1=10.88 ask1=8.43 acc05=85.68 auc=0.891 | vote acc=82.41 fpr=9.83 | paper 89.20/11.73\n"}
+,{"stream_name":"stdout","time":5915.412025666,"data":"NCF-CG w/o gate     677.7s  acc1=80.29 fpr1=13.69 ask1=11.51 acc05=86.99 auc=0.922 | vote acc=82.35 fpr=12.20 | paper 83.50/19.53\n"}
+,{"stream_name":"stdout","time":5986.836348209,"data":"NCF-CG w/o GAT       71.2s  acc1=81.15 fpr1=9.81 ask1=9.17 acc05=86.97 auc=0.898 | vote acc=82.69 fpr=8.41 | paper 85.69/16.95\n"}
+,{"stream_name":"stdout","time":6517.080721892,"data":"NCF-CG w/o L_comp   530.0s  acc1=79.48 fpr1=10.66 ask1=9.90 acc05=85.60 auc=0.889 | vote acc=80.87 fpr=9.79 | paper 84.90/18.24\n"}
+,{"stream_name":"stdout","time":7191.566232435,"data":"NCF-CG w/o L_sim    674.3s  acc1=80.42 fpr1=10.77 ask1=8.68 acc05=85.69 auc=0.891 | vote acc=82.06 fpr=10.13 | paper 86.30/15.83\n"}
+,{"stream_name":"stdout","time":7192.618498526,"data":"full run stop_on=acc done in 3537s\n"}
+,{"stream_name":"stdout","time":7192.620608161,"data":"DONE\n"}
+,{"stream_name":"stderr","time":7195.657288365,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7195.657324589,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7196.052990062,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7196.053024518,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7197.142180171,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7198.540438136,"data":"[NbConvertApp] Writing 279533 bytes to __results__.html\n"}
+]

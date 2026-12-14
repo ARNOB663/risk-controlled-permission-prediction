@@ -1,0 +1,19 @@
+heavy=easy,ncal=43,alpha=0.05 {'user': (0.0303, 0.125), 'decision': (0.0899, 0.914), 'ltt': (0.0, 0.0)}
+heavy=easy,ncal=43,alpha=0.1 {'user': (0.0818, 0.247), 'decision': (0.1689, 0.945), 'ltt': (0.0195, 0.001)}
+heavy=easy,ncal=72,alpha=0.05 {'user': (0.0352, 0.132), 'decision': (0.0831, 0.928), 'ltt': (0.006, 0.0)}
+heavy=easy,ncal=72,alpha=0.1 {'user': (0.0856, 0.246), 'decision': (0.1625, 0.975), 'ltt': (0.0305, 0.0)}
+heavy=easy,ncal=203,alpha=0.05 {'user': (0.0457, 0.317), 'decision': (0.0856, 0.997), 'ltt': (0.0192, 0.0)}
+heavy=easy,ncal=203,alpha=0.1 {'user': (0.0949, 0.338), 'decision': (0.1648, 0.999), 'ltt': (0.0575, 0.0)}
+heavy=hard,ncal=43,alpha=0.05 {'user': (0.0285, 0.091), 'decision': (0.0356, 0.176), 'ltt': (0.0, 0.0)}
+heavy=hard,ncal=43,alpha=0.1 {'user': (0.0786, 0.203), 'decision': (0.0679, 0.107), 'ltt': (0.0177, 0.0)}
+heavy=hard,ncal=72,alpha=0.05 {'user': (0.0353, 0.145), 'decision': (0.0321, 0.102), 'ltt': (0.005, 0.0)}
+heavy=hard,ncal=72,alpha=0.1 {'user': (0.086, 0.244), 'decision': (0.0651, 0.055), 'ltt': (0.0299, 0.0)}
+heavy=hard,ncal=203,alpha=0.05 {'user': (0.044, 0.245), 'decision': (0.0314, 0.009), 'ltt': (0.0192, 0.0)}
+heavy=hard,ncal=203,alpha=0.1 {'user': (0.0918, 0.256), 'decision': (0.063, 0.0), 'ltt': (0.0552, 0.0)}
+heavy=none,ncal=43,alpha=0.05 {'user': (0.0303, 0.131), 'decision': (0.0569, 0.583), 'ltt': (0.0, 0.0)}
+heavy=none,ncal=43,alpha=0.1 {'user': (0.0828, 0.25), 'decision': (0.1076, 0.538), 'ltt': (0.019, 0.0)}
+heavy=none,ncal=72,alpha=0.05 {'user': (0.0353, 0.115), 'decision': (0.0499, 0.442), 'ltt': (0.0057, 0.0)}
+heavy=none,ncal=72,alpha=0.1 {'user': (0.0863, 0.254), 'decision': (0.1, 0.467), 'ltt': (0.0302, 0.0)}
+heavy=none,ncal=203,alpha=0.05 {'user': (0.045, 0.274), 'decision': (0.0506, 0.476), 'ltt': (0.0185, 0.0)}
+heavy=none,ncal=203,alpha=0.1 {'user': (0.0922, 0.252), 'decision': (0.0975, 0.408), 'ltt': (0.0565, 0.0)}
+group-conditional: {'alpha=0.05': {'pooled': {'easy': 0.0059245029672727245, 'hard': 0.1387282798084107}, 'group': {'easy': 0.045489408951128185, 'hard': 0.04410654915294991}}, 'alpha=0.1': {'pooled': {'easy': 0.02220023597818374, 'hard': 0.27145706740978026}, 'group': {'easy': 0.09841106284003834, 'hard': 0.09523629949207617}}}

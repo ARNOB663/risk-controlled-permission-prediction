@@ -1,0 +1,16 @@
+                          settings  rejected  over_point  worst_excess
+exp          family                                                   
+c9_a5_known  attacked-FA       420       271         296      0.990000
+             band-FA            84        38          48      0.196339
+             band-FD            84        41          48      0.980000
+             clean-FA           84         0           0     -0.003789
+             covered-FA        504         0           0     -0.000614
+             covered-FD        504         0          60      0.018013
+             unseen-FA         168         0           2      0.002366
+c9_a5_unseen attacked-FA       420       269         296      0.990000
+             band-FA            84        38          48      0.196339
+             band-FD            84        41          48      0.980000
+             clean-FA           84         0           0     -0.003789
+             covered-FA        420         0           0     -0.003057
+             covered-FD        420         0          55      0.021463
+             unseen-FA         252        99         123      0.950000

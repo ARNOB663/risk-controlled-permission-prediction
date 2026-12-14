@@ -1,0 +1,35 @@
+wu_iqbal     ItemMean       done in 5s
+wu_iqbal     UserItemLogit  done in 8s
+wu_iqbal     LogRegScorer   done in 11s
+wu_iqbal     LGBMScorer     done in 16s
+cider        ItemMean       done in 5s
+cider        UserItemLogit  done in 8s
+cider        LogRegScorer   done in 15s
+cider        LGBMScorer     done in 18s
+llm_health   ItemMean       done in 8s
+llm_health   UserItemLogit  done in 10s
+llm_health   LogRegScorer   done in 12s
+llm_health   LGBMScorer     done in 16s
+llm_chatbot  ItemMean       done in 6s
+llm_chatbot  UserItemLogit  done in 8s
+llm_chatbot  LogRegScorer   done in 12s
+llm_chatbot  LGBMScorer     done in 15s
+                           auroc         acc05       
+                            mean    std   mean    std
+dataset     scorer                                   
+cider       ItemMean       0.649  0.016  0.605  0.015
+            LGBMScorer     0.728  0.024  0.666  0.021
+            LogRegScorer   0.733  0.025  0.672  0.021
+            UserItemLogit  0.668  0.024  0.623  0.021
+llm_chatbot ItemMean       0.502  0.013  0.648  0.030
+            LGBMScorer     0.683  0.023  0.666  0.025
+            LogRegScorer   0.702  0.020  0.675  0.021
+            UserItemLogit  0.689  0.020  0.659  0.029
+llm_health  ItemMean       0.845  0.015  0.812  0.014
+            LGBMScorer     0.877  0.010  0.818  0.010
+            LogRegScorer   0.882  0.009  0.821  0.010
+            UserItemLogit  0.873  0.012  0.807  0.015
+wu_iqbal    ItemMean       0.758  0.033  0.736  0.046
+            LGBMScorer     0.861  0.031  0.809  0.027
+            LogRegScorer   0.852  0.032  0.802  0.033
+            UserItemLogit  0.859  0.037  0.762  0.042
