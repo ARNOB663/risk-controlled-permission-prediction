@@ -1,6 +1,6 @@
-# Per-user risk control for AI agent permission decisions
+# Allow, ask or deny: per-user risk control for AI agent permission decisions
 
-Code, data splits and results for the paper *Per-user risk control for AI agent permission decisions under prompt injection* (under review).
+Code, data splits and results for the paper *Allow, ask or deny: per-user risk control for AI agent permission decisions* (under review).
 
 An AI agent that acts for a user must decide, for each request to share personal data, whether to **allow** it, **deny** it, or **ask** the user. This repository calibrates two score thresholds with conformal risk control, treating the **user** as the unit. Each new user's expected false-allow rate is then at most α, and the expected false-deny rate is at most β. The method wraps any scorer: feature models, collaborative filtering, graph models, LLM token probabilities, or hybrids.
 
