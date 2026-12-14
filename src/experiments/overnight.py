@@ -268,7 +268,7 @@ def final():
     sh([PY, "-W", "ignore", "-m", "src.experiments.audit_numbers"], tag="audit")
     subprocess.run(["git", "add", "-A"], cwd=ROOT)
     subprocess.run(["git", "commit", "-q", "-m", "Overnight run: T16 OLMo caches and analyses, C7b fetch and analyses, "
-                    "precision checks\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"], cwd=ROOT)
+                    "precision checks"], cwd=ROOT)
     return "tests + audit passed; committed"
 
 
